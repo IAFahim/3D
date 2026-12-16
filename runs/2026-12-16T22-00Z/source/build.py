@@ -1,0 +1,239 @@
+"""Delta: four-post do-chala homestead. Dimensions in metres; Z-up here, Y-up in export."""
+from mesh import Mesh, BASE
+import random, json
+W,D=3.60,2.70
+FLOOR,SILL,HEAD=.51,1.39,2.56
+RIDGE,EAVE,RUN=4.74,3.395,2.99
+POSTS=[-3.54,-1.50,1.50,3.54]
+FRONT=-4.235
+ROOF=((-RUN,0,EAVE,RIDGE,3.995),(0,RUN,RIDGE,EAVE,3.995),(-4.425,-D,2.895,3.35,3.85))
+def height(y):return RIDGE-(RIDGE-EAVE)*abs(y)/RUN
+def canopy(y):return 3.35+(y+D)*.455/1.725
+
+def palette(m):
+    for key,c in dict(cement='a39989',cap='b7ae9c',post='c0b8a6',edge='948774',
+        mortar='9a816e',terra='ad684b',red='a75b3c',deep='965336',fired='af7353',
+        bond='a46445',green='2b4f37',ivy='284833',leaf='2c4e36',rib='325438',
+        timber='814925',frame='995c34',shade='442610',slat='a26238',dark='693a1d',
+        panel='89502c',strip='824927',rafter='694729',iron='463d30').items():
+        m.tint(key,c)
+    for key,c in dict(roof='686e74',tin='6b7178',zinc='5d636a',fold='7a8087',white='7b838c',light='878e97',medium='777e87',nut='a89776').items():
+        m.tint(key,c,True)
+
+def base(m,lod):
+    m.part('Plinth and entry')
+    box=m.box
+    end=-4.35
+    if not lod:
+        box(-3.77,3.77,end,2.80,0,.445,'cement')
+        box(-3.79,3.79,end,2.82,.445,FLOOR,'cap')
+    else:box(-3.79,3.79,end,2.82,0,FLOOR,'cement')
+    for i in range(3):
+        y=end-.30*(3-i); z=(i+1)*FLOOR/3
+        box(-1,1,y,y+.30,0,z,'cement')
+        if lod==0:
+            box(-1.01,1.01,y-.014,y+.016,z-.035,z+.001,'cap')
+
+# Facades run left-to-right viewed from outside; v increases inward.
+class Wall:
+    def __init__(self,m,side,lod):
+        self.m,self.lod=m,lod
+        self.side=side
+        self.long=side%2==0
+        self.limit=W if self.long else D
+        self.inset=D if self.long else W
+        self.rng=random.Random(271+side)
+        self.t=.14
+    def p(self,u,v,z):
+        t=self.inset-v
+        return [(u,-t,z),(t,u,z),(-u,t,z),(-t,-u,z)][self.side]
+    def b(self,u,v,a,b,c,d,mat):
+        p=self.p
+        self.m.prism([p(u,a,c),p(v,a,c),p(v,b,c),p(u,b,c)],(0,0,d-c),mat)
+    def panel(self,u,v,y,a,b,mat):
+        p=self.p
+        self.m.face([p(u,y,a),p(v,y,a),p(v,y,b),p(u,y,b)],mat)
+    def masonry(self,l,r):
+        if not self.lod:
+            self.b(l,r,0,self.t,FLOOR,SILL,'mortar')
+            if not self.long:l,r=-D,D
+            h=(SILL-FLOOR)/10
+            for i in range(10):
+                z=FLOOR+i*h
+                u=l-.121*(i%2)
+                while u<r-.01:
+                    a,b=max(u,l),min(u+.242,r)
+                    if b-a>.014:self.panel(a+.005,b-.005,-.003,z+.005,z+h-.005,self.rng.choice(['terra','red','deep','fired','bond','bond']))
+                    u+=.242
+        else:self.b(l,r,0,self.t,FLOOR,SILL,'bond')
+    def sheet(self,l,r,bottom,top):
+        end=top(l),top(r)
+        if r-l<.001 or min(end)<bottom-.001:return
+        p=self.p
+        m=self.m
+        m.prism([p(l,0,bottom),p(r,0,bottom),p(r,0,end[1]),p(l,0,end[0])],
+              tuple(a-b for a,b in zip(p(0,self.t,0),p(0,0,0))),'green')
+        if self.lod==0:
+            n=max(1,round((r-l)/.111))
+            for k in range(n):
+                a=l+(r-l)*k/n;b=l+(r-l)*(k+1)/n;u=(a+b)/2
+                for j,t,q,v,mat in [(a,0,u,-.014,'rib'),(u,-.014,b,0,'ivy')]:
+                    m.face([p(j,t,bottom),p(q,v,bottom),p(q,v,top(q)),p(j,t,top(j))],mat)
+    def window(self,u):
+        b=self.b; front=self.panel
+        w=.535 if self.long else .606
+        l,r=u-w,u+w
+        if self.lod==2:
+            b(l,r,-.04,self.t,SILL,HEAD,'panel')
+            front(u-.033,u+.033,-.045,SILL,HEAD,'dark')
+            return
+        b(l,l+.07,-.071,self.t,SILL,HEAD,'frame')
+        b(r-.07,r,-.071,self.t,SILL,HEAD,'frame')
+        b(l+.07,r-.07,-.071,self.t,HEAD-.07,HEAD,'frame')
+        b(l+.07,r-.07,-.075,self.t,SILL,SILL+.065,'frame')
+        b(u-.036,u+.036,-.067,.066,SILL+.065,HEAD-.07,'frame')
+        if self.lod==0:
+            pitch=(HEAD-SILL-.135)/8
+            for i in range(8):
+                z=SILL+.065+i*pitch
+                for a,c in [(l+.067,u-.033),(u+.033,r-.067)]:
+                    p=self.p
+                    self.m.prism([p(a,-.048,z),p(c,-.048,z),p(c,.045,z+pitch*.91),p(a,.045,z+pitch*.91)],(0,0,.019),'slat')
+        else:
+            for a,c in [(l+.07,u-.036),(u+.036,r-.07)]:
+                b(a,c,-.021,.026,SILL+.065,HEAD-.07,'panel')
+                for i in range(1,8):
+                    z=SILL+.065+i*(HEAD-SILL-.135)/8
+                    front(a,c,-.027,z,z+.026,'dark')
+    def door(self):
+        b=self.b
+        if self.lod==2:
+            b(-.79,.79,-.04,.14,FLOOR,HEAD+.055,'timber')
+            self.panel(-.015,.015,-.046,FLOOR,HEAD+.055,'shade')
+            return
+        b(-.79,-.705,-.067,.14,FLOOR,HEAD+.055,'frame')
+        b(.705,.79,-.067,.14,FLOOR,HEAD+.055,'frame')
+        b(-.705,.705,-.067,.14,HEAD-.025,HEAD+.055,'frame')
+        for s in (-1,1):
+            a,c=sorted((s*.704,s*.001))
+            b(a,c,-.033,.013,FLOOR+.006,HEAD-.026,'timber')
+            if self.lod==0:
+                for x in [a,c-.083]:
+                    b(x,x+.083,-.057,-.033,FLOOR+.006,HEAD-.026,'panel')
+                for z in (FLOOR+.006,1.44,HEAD-.143):
+                    b(a+.083,c-.083,-.057,-.033,z,z+.117,'panel')
+                for z0,z1 in [(FLOOR+.123,1.44),(1.557,HEAD-.143)]:
+                    for i in range(5):
+                        x=a+.09+i*(c-a-.18)/5
+                        self.panel(x,x+(c-a-.18)/5-.006,-.035,z0+.012,z1-.012,['timber','strip','panel','timber','strip'][i])
+                for z in [1.39,1.57]:
+                    b(s*.073-.023,s*.073+.023,-.09,-.055,z,z+.036,'nut')
+                b(s*.073-.013,s*.073+.013,-.116,-.09,1.39,1.606,'iron')
+                for z in [.74,1.57,2.27]:
+                    b(s*.705-.017,s*.705+.017,.01,.045,z,z+.09,'iron')
+    def make(self):
+        self.m.part(['Veranda wall','East gable','Courtyard wall','West gable'][self.side])
+        l=-self.limit+(0 if self.long else self.t)
+        r=-l
+        openings=([-2.31,2.31] if self.long else [0.])
+        spans=[(u-(.535 if self.long else .606),u+(.535 if self.long else .606),HEAD) for u in openings]
+        if self.side==0:
+            self.masonry(l,-.79);self.masonry(.79,r)
+            self.door()
+            spans.append((-.79,.79,HEAD+.055))
+        else:self.masonry(l,r)
+        for u in openings:self.window(u)
+        spans.sort()
+        top=lambda u: height(self.inset if self.long else u)-.042
+        if not self.long:
+            for s in (-1,1):
+                a,b=sorted((s*D,s*(D-self.t)))
+                h=height(D)-.042
+                self.m.prism([self.p(a,0,h),self.p(b,0,h),self.p(s*(D-self.t),0,top(s*(D-self.t)))], tuple(x-y for x,y in zip(self.p(0,self.t,0),self.p(0,0,0))),'green')
+        def fill(a,b,z):
+            if a<0<b:
+                self.sheet(a,0,z,top);self.sheet(0,b,z,top)
+            else:self.sheet(a,b,z,top)
+        a=l
+        for u,v,z in spans:
+            fill(a,u,SILL);fill(u,v,z);a=v
+        fill(a,r,SILL)
+        if self.lod<2:
+            if self.long:
+                for u in [l,r]:
+                    self.b(u-.024,u+.024,-.036,.017,SILL,top(u),'leaf')
+
+def roof(m,lod):
+    box=m.box
+    m.part('Four-post veranda and roof framing')
+    for x in POSTS:
+        box(x-.076,x+.076,FRONT-.076,FRONT+.076,FLOOR,2.68 if lod==0 else 2.72,'post')
+        if not lod:
+            box(x-.089,x+.089,FRONT-.084,FRONT+.084,2.68,2.72,'rafter')
+    box(-3.81,3.81,FRONT-.085,FRONT+.085,2.72,2.89 if lod==2 else 2.854,'rafter')
+    if lod<2:
+        box(-3.81,3.81,-D-.10,-D,3.135,3.23,'rafter')
+        for x in POSTS+[0.]:
+            m.beam((x,FRONT-.10,canopy(FRONT-.10)-.098),(x,-D,canopy(-D)-.098),.085,.088,'rafter')
+        for x in [-3.89,-1.80,0.,1.80,3.89]:
+            for sign in (-1,1):
+                m.beam((x,0,RIDGE-.11),(x,sign*2.935,height(2.935)-.11),.075,.117,'rafter')
+        for y in (-2.71,-1.35,0,1.35,2.71):
+            z=height(y)
+            box(-3.96,3.96,y-.048,y+.048,z-.19,z-.067,'rafter')
+    m.part('Folded zinc: main pitches and lean-to')
+    for y0,y1,h0,h1,w in ROOF:
+        lean=y1==-D
+        m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.054),'white' if lean else 'roof')
+        if not lod:
+            n=round(w*2/.109)
+            for i in range(n):
+                x=-w+2*w*i/n
+                a=x+w/n;b=x+2*w/n
+                for l,r,lift,rise,k in [(x,a,0,.014,'tin'),(a,b,.014,0,'zinc')]:
+                    if lean:k='light' if k=='tin' else 'medium'
+                    m.face([(l,y0,h0+lift),(r,y0,h0+rise),(r,y1,h1+rise),(l,y1,h1+lift)],k)
+                for y,h,order in [(y0,h0,1),(y1,h1,-1)]:
+                    m.face([(x,y,h),(b,y,h),(a,y,h+.014)][::order],'tin')
+        if lod<2:
+            for s in (-1,1):
+                m.beam((s*w,y0,h0-.026),(s*w,y1,h1-.026),.044,.086,'zinc')
+    for s in (-1,1):
+        y=s*.102
+        m.prism([(-4.009,0,RIDGE+.044),(4.009,0,RIDGE+.044),(4.009,y,height(y)+.027),(-4.009,y,height(y)+.027)],(0,0,-.03),'fold')
+
+def collider(m):
+    base(m,3)
+    m.part('Shell with passable portal')
+    b=m.box
+    b(-W,W,2.56,D,FLOOR,height(D),'cement')
+    for s in [-1,1]:
+        b(*sorted((s*.704,s*W)),-D,-D+.14,FLOOR,height(D),'cement')
+        b(*sorted((s*(W-.14),s*W)),-D+.14,D-.14,FLOOR,height(D),'cement')
+    b(-.704,.704,-D,-D+.14,HEAD-.025,height(D),'cement')
+    m.part('Closed door: remove this component when leaves swing inward')
+    b(-.704,.704,-D-.057,-D+.013,FLOOR,HEAD-.025,'cement')
+    m.part('Posts and roof')
+    for x in POSTS:b(x-.08,x+.08,FRONT-.08,FRONT+.08,FLOOR,2.82,'cement')
+    for y0,y1,h0,h1,w in ROOF:
+        m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.08),'cement')
+
+if __name__=='__main__':
+    for lod in range(4):
+        m=Mesh();palette(m)
+        if lod==3:collider(m)
+        else:
+            base(m,lod)
+            for side in range(4):Wall(m,side,lod).make()
+            roof(m,lod)
+        m.write(f'LOD{lod}' if lod<3 else 'collision')
+    rig=dict(units='metres, Blender X right, Y toward back, Z up; GLB x,z,-y',
+        illumination=dict(sky=[.54,.57,.6],lights=[
+          dict(directionToLight=[-5,-3,8],angle=17,energy=1.65,color=[1,.90,.79]),
+          dict(directionToLight=[5,2,4],angle=30,energy=.79,color=[.84,.92,1]),
+          dict(directionToLight=[1,-10,1],angle=35,energy=.63,color=[1,.89,.74])]),
+        orthographic={},orbit=dict(target=[0,-.83,2.13],span=12.0,size=[464,336],frames=48,elevation=18),
+        impostor=dict(target=[0,-.83,2.13],span=12.,size=[256,256],frames=8,elevation=13))
+    for name,eye,target in [('front',[0,-22,2.40],[0,0,2.40]),('right',[22,-1.13,2.4],[0,-1.13,2.4]),('top',[0,-1.13,22],[0,-1.13,0])]:
+        rig['orthographic'][name]=dict(eye=eye,target=target,span=9.,size=[810,810])
+    (BASE/'cameras.json').write_text(json.dumps(rig,indent=2)+'\n')

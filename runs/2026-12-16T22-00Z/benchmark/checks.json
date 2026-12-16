@@ -1,0 +1,791 @@
+{
+  "files": {
+    "LOD0": {
+      "file": "LOD0.glb",
+      "sha256": "05509cbe1a08b68b48c64655d5c6e79be953694f1b2bb94f38af84d6a3535ae1",
+      "bytes": 568652,
+      "texBytes": 21849,
+      "triangles": 7096,
+      "vertices": 13942,
+      "materialSlots": 1,
+      "drawCalls": 1,
+      "usedPaletteCells": 21,
+      "minimumNormalAlignment": 0.9999998807907104,
+      "bounds": [
+        [
+          -4.017000198364258,
+          0.0,
+          -3.0076401233673096
+        ],
+        [
+          4.017000198364258,
+          4.783999919891357,
+          5.263999938964844
+        ]
+      ]
+    },
+    "LOD1": {
+      "file": "LOD1.glb",
+      "sha256": "a35c438b3ac0a87cd74c6c3c172e2377c74855693d3b61f175e8fe81969d0938",
+      "bytes": 143056,
+      "texBytes": 21849,
+      "triangles": 1628,
+      "vertices": 3032,
+      "materialSlots": 1,
+      "drawCalls": 1,
+      "usedPaletteCells": 12,
+      "minimumNormalAlignment": 0.9999998807907104,
+      "bounds": [
+        [
+          -4.017000198364258,
+          0.0,
+          -3.0076401233673096
+        ],
+        [
+          4.017000198364258,
+          4.783999919891357,
+          5.25
+        ]
+      ]
+    },
+    "LOD2": {
+      "file": "LOD2.glb",
+      "sha256": "89995203531c71d435171f975bdc09f845c20cf35072e60968d78fe506a904c8",
+      "bytes": 67460,
+      "texBytes": 21849,
+      "triangles": 622,
+      "vertices": 1100,
+      "materialSlots": 1,
+      "drawCalls": 1,
+      "usedPaletteCells": 11,
+      "minimumNormalAlignment": 0.9999998807907104,
+      "bounds": [
+        [
+          -4.008999824523926,
+          0.0,
+          -2.990000009536743
+        ],
+        [
+          4.008999824523926,
+          4.783999919891357,
+          5.25
+        ]
+      ]
+    },
+    "collision": {
+      "file": "collision.glb",
+      "sha256": "46091b34116ac51068d54434506344c883a68ea9e69a71ef26403db77ad83520",
+      "bytes": 11804,
+      "vertices": 396,
+      "triangles": 216,
+      "materialSlots": 0,
+      "drawCalls": 0,
+      "texBytes": 0,
+      "minimumNormalAlignment": 1.0,
+      "bounds": [
+        [
+          -3.994999885559082,
+          0.0,
+          -2.990000009536743
+        ],
+        [
+          3.994999885559082,
+          4.739999771118164,
+          5.25
+        ]
+      ]
+    }
+  },
+  "orthos": {
+    "front": {
+      "iou": 0.912282,
+      "coveragePixels": [
+        278851,
+        294757
+      ],
+      "extentPixels": [
+        [
+          43,
+          190,
+          767,
+          630
+        ],
+        [
+          43,
+          190,
+          766,
+          620
+        ]
+      ],
+      "meanAbsoluteRGB": 29.958
+    },
+    "right": {
+      "iou": 0.850653,
+      "coveragePixels": [
+        195555,
+        199539
+      ],
+      "extentPixels": [
+        [
+          37,
+          189,
+          771,
+          621
+        ],
+        [
+          33,
+          191,
+          776,
+          620
+        ]
+      ],
+      "meanAbsoluteRGB": 16.11
+    },
+    "top": {
+      "iou": 0.962219,
+      "coveragePixels": [
+        474979,
+        493545
+      ],
+      "extentPixels": [
+        [
+          43,
+          37,
+          768,
+          773
+        ],
+        [
+          43,
+          33,
+          766,
+          776
+        ]
+      ],
+      "meanAbsoluteRGB": 24.473
+    }
+  },
+  "orbit": {
+    "uniqueFrames": 48,
+    "stepDegrees": 7.5,
+    "durationMs": 4320,
+    "seamDifference": 10.1616,
+    "otherDifferences": [
+      7.6033,
+      11.89
+    ],
+    "sha256": "bcac08ca821e2771f19521f22dbd9a152a4f219eab289a42155c0679dbbb66c5"
+  },
+  "transitions": {
+    "LOD0-LOD1.png": {
+      "azimuthStep": 45,
+      "nominalFootprintPixels": 320,
+      "samples": [
+        {
+          "iou": 0.999515,
+          "coveragePixels": [
+            65937,
+            65969
+          ],
+          "extentPixels": [
+            [
+              77,
+              125,
+              386,
+              350
+            ],
+            [
+              77,
+              125,
+              386,
+              350
+            ]
+          ],
+          "meanAbsoluteRGB": 5.037
+        },
+        {
+          "iou": 0.998844,
+          "coveragePixels": [
+            75145,
+            75228
+          ],
+          "extentPixels": [
+            [
+              28,
+              102,
+              446,
+              356
+            ],
+            [
+              28,
+              102,
+              446,
+              356
+            ]
+          ],
+          "meanAbsoluteRGB": 5.15
+        },
+        {
+          "iou": 0.99933,
+          "coveragePixels": [
+            59701,
+            59693
+          ],
+          "extentPixels": [
+            [
+              61,
+              97,
+              379,
+              344
+            ],
+            [
+              61,
+              97,
+              379,
+              344
+            ]
+          ],
+          "meanAbsoluteRGB": 5.71
+        },
+        {
+          "iou": 0.997906,
+          "coveragePixels": [
+            70084,
+            70203
+          ],
+          "extentPixels": [
+            [
+              28,
+              113,
+              446,
+              357
+            ],
+            [
+              28,
+              113,
+              446,
+              357
+            ]
+          ],
+          "meanAbsoluteRGB": 5.765
+        },
+        {
+          "iou": 0.99946,
+          "coveragePixels": [
+            61111,
+            61144
+          ],
+          "extentPixels": [
+            [
+              77,
+              139,
+              386,
+              343
+            ],
+            [
+              77,
+              139,
+              386,
+              343
+            ]
+          ],
+          "meanAbsoluteRGB": 6.706
+        },
+        {
+          "iou": 0.997921,
+          "coveragePixels": [
+            70089,
+            70207
+          ],
+          "extentPixels": [
+            [
+              17,
+              112,
+              435,
+              357
+            ],
+            [
+              17,
+              112,
+              435,
+              357
+            ]
+          ],
+          "meanAbsoluteRGB": 4.094
+        },
+        {
+          "iou": 0.999364,
+          "coveragePixels": [
+            59701,
+            59693
+          ],
+          "extentPixels": [
+            [
+              84,
+              97,
+              402,
+              344
+            ],
+            [
+              84,
+              97,
+              402,
+              344
+            ]
+          ],
+          "meanAbsoluteRGB": 4.795
+        },
+        {
+          "iou": 0.998937,
+          "coveragePixels": [
+            75147,
+            75223
+          ],
+          "extentPixels": [
+            [
+              17,
+              102,
+              435,
+              356
+            ],
+            [
+              17,
+              102,
+              435,
+              356
+            ]
+          ],
+          "meanAbsoluteRGB": 5.754
+        }
+      ]
+    },
+    "LOD1-LOD2.png": {
+      "azimuthStep": 45,
+      "nominalFootprintPixels": 88,
+      "samples": [
+        {
+          "iou": 0.999605,
+          "coveragePixels": [
+            5064,
+            5062
+          ],
+          "extentPixels": [
+            [
+              21,
+              34,
+              106,
+              96
+            ],
+            [
+              21,
+              34,
+              106,
+              96
+            ]
+          ],
+          "meanAbsoluteRGB": 0.67
+        },
+        {
+          "iou": 0.994764,
+          "coveragePixels": [
+            5730,
+            5700
+          ],
+          "extentPixels": [
+            [
+              8,
+              28,
+              122,
+              97
+            ],
+            [
+              8,
+              28,
+              120,
+              97
+            ]
+          ],
+          "meanAbsoluteRGB": 0.895
+        },
+        {
+          "iou": 0.991398,
+          "coveragePixels": [
+            4534,
+            4495
+          ],
+          "extentPixels": [
+            [
+              17,
+              27,
+              104,
+              94
+            ],
+            [
+              17,
+              27,
+              104,
+              94
+            ]
+          ],
+          "meanAbsoluteRGB": 1.308
+        },
+        {
+          "iou": 0.993286,
+          "coveragePixels": [
+            5362,
+            5326
+          ],
+          "extentPixels": [
+            [
+              8,
+              31,
+              122,
+              98
+            ],
+            [
+              8,
+              31,
+              122,
+              98
+            ]
+          ],
+          "meanAbsoluteRGB": 1.134
+        },
+        {
+          "iou": 0.999572,
+          "coveragePixels": [
+            4674,
+            4672
+          ],
+          "extentPixels": [
+            [
+              21,
+              38,
+              106,
+              94
+            ],
+            [
+              21,
+              38,
+              106,
+              94
+            ]
+          ],
+          "meanAbsoluteRGB": 0.843
+        },
+        {
+          "iou": 0.993286,
+          "coveragePixels": [
+            5362,
+            5326
+          ],
+          "extentPixels": [
+            [
+              5,
+              31,
+              119,
+              98
+            ],
+            [
+              5,
+              31,
+              119,
+              98
+            ]
+          ],
+          "meanAbsoluteRGB": 1.194
+        },
+        {
+          "iou": 0.991619,
+          "coveragePixels": [
+            4534,
+            4496
+          ],
+          "extentPixels": [
+            [
+              23,
+              27,
+              110,
+              94
+            ],
+            [
+              23,
+              27,
+              110,
+              94
+            ]
+          ],
+          "meanAbsoluteRGB": 1.33
+        },
+        {
+          "iou": 0.994592,
+          "coveragePixels": [
+            5732,
+            5701
+          ],
+          "extentPixels": [
+            [
+              5,
+              28,
+              119,
+              97
+            ],
+            [
+              7,
+              28,
+              119,
+              97
+            ]
+          ],
+          "meanAbsoluteRGB": 0.969
+        }
+      ]
+    },
+    "LOD2-impostor.png": {
+      "azimuthStep": 45,
+      "nominalFootprintPixels": 16,
+      "samples": [
+        {
+          "iou": 0.987879,
+          "coveragePixels": [
+            163,
+            165
+          ],
+          "extentPixels": [
+            [
+              4,
+              6,
+              18,
+              16
+            ],
+            [
+              4,
+              6,
+              18,
+              16
+            ]
+          ],
+          "meanAbsoluteRGB": 2.943
+        },
+        {
+          "iou": 1.0,
+          "coveragePixels": [
+            182,
+            182
+          ],
+          "extentPixels": [
+            [
+              2,
+              5,
+              20,
+              17
+            ],
+            [
+              2,
+              5,
+              20,
+              17
+            ]
+          ],
+          "meanAbsoluteRGB": 4.163
+        },
+        {
+          "iou": 0.985915,
+          "coveragePixels": [
+            140,
+            142
+          ],
+          "extentPixels": [
+            [
+              3,
+              5,
+              18,
+              16
+            ],
+            [
+              3,
+              5,
+              18,
+              16
+            ]
+          ],
+          "meanAbsoluteRGB": 4.84
+        },
+        {
+          "iou": 0.976608,
+          "coveragePixels": [
+            168,
+            170
+          ],
+          "extentPixels": [
+            [
+              2,
+              6,
+              20,
+              17
+            ],
+            [
+              2,
+              6,
+              21,
+              17
+            ]
+          ],
+          "meanAbsoluteRGB": 4.459
+        },
+        {
+          "iou": 0.973333,
+          "coveragePixels": [
+            146,
+            150
+          ],
+          "extentPixels": [
+            [
+              4,
+              7,
+              18,
+              16
+            ],
+            [
+              4,
+              7,
+              18,
+              16
+            ]
+          ],
+          "meanAbsoluteRGB": 1.806
+        },
+        {
+          "iou": 0.982456,
+          "coveragePixels": [
+            168,
+            171
+          ],
+          "extentPixels": [
+            [
+              2,
+              6,
+              20,
+              17
+            ],
+            [
+              1,
+              6,
+              20,
+              17
+            ]
+          ],
+          "meanAbsoluteRGB": 2.427
+        },
+        {
+          "iou": 0.985915,
+          "coveragePixels": [
+            140,
+            142
+          ],
+          "extentPixels": [
+            [
+              4,
+              5,
+              19,
+              16
+            ],
+            [
+              4,
+              5,
+              19,
+              16
+            ]
+          ],
+          "meanAbsoluteRGB": 3.36
+        },
+        {
+          "iou": 1.0,
+          "coveragePixels": [
+            182,
+            182
+          ],
+          "extentPixels": [
+            [
+              2,
+              5,
+              20,
+              17
+            ],
+            [
+              2,
+              5,
+              20,
+              17
+            ]
+          ],
+          "meanAbsoluteRGB": 4.211
+        }
+      ]
+    }
+  },
+  "sweeps": {
+    "LOD0-LOD1": {
+      "consecutiveMeanAbsoluteRGB": [
+        4.1635823569626815,
+        4.788206149759935,
+        3.9514211398980015,
+        4.495410861485026,
+        4.396369158474583,
+        3.581612406390218,
+        4.054083468885798,
+        4.004261062259836,
+        3.2359418342409456,
+        3.6676980441154514,
+        3.69764924522816,
+        2.976767486267946,
+        3.4066279261651617,
+        3.4681039156981543,
+        2.7806662894771996,
+        3.203617482731795
+      ],
+      "method": "Smoothstep, filtered coverage; screen size +/-8%; azimuth 45"
+    },
+    "LOD1-LOD2": {
+      "consecutiveMeanAbsoluteRGB": [
+        1.696902356902357,
+        1.5173737373737373,
+        2.181683501683502,
+        1.6235420875420876,
+        2.147919191919192,
+        1.4593400673400674,
+        1.5533872053872053,
+        2.0655218855218855,
+        1.3965925925925926,
+        1.4632053872053872,
+        1.9354478114478115,
+        1.4386127946127947,
+        1.32610101010101,
+        1.8944646464646464,
+        1.3843232323232324,
+        1.303959595959596
+      ],
+      "method": "Smoothstep, filtered coverage; screen size +/-8%; azimuth 45"
+    },
+    "LOD2-impostor": {
+      "consecutiveMeanAbsoluteRGB": [
+        0.005764309764309764,
+        0.0,
+        0.2155959595959596,
+        0.001723905723905724,
+        0.0023434343434343436,
+        0.002383838383838384,
+        0.1528754208754209,
+        0.002249158249158249,
+        0.0034208754208754208,
+        0.0038383838383838384,
+        0.0018316498316498315,
+        0.18795959595959597,
+        0.0014141414141414141,
+        0.00026936026936026934,
+        2.6936026936026937e-05,
+        0.13225589225589227
+      ],
+      "method": "Smoothstep, filtered coverage; screen size +/-8%; azimuth 45"
+    }
+  }
+}
