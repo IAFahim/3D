@@ -4,6 +4,7 @@ import random, json
 W,D=3.60,2.70
 FLOOR,SILL,HEAD=.51,1.39,2.56
 RIDGE,EAVE,RUN=4.74,3.395,2.99
+JAMB,LEAF_GAP,HINGE_IN=.705,.0045,.023
 POSTS=[-3.54,-1.50,1.50,3.54]
 FRONT=-4.235
 ROOF=((-RUN,0,EAVE,RIDGE,3.995),(0,RUN,RIDGE,EAVE,3.995),(-4.425,-D,2.895,3.35,3.85))
@@ -115,11 +116,12 @@ class Wall:
         b(.705,.79,-.067,.14,FLOOR,HEAD+.055,'frame')
         b(-.705,.705,-.067,.14,HEAD-.025,HEAD+.055,'frame')
         for s in (-1,1):
-            a,c=sorted((s*.704,s*.001))
+            self.m.part('Door leaf L' if s<0 else 'Door leaf R')
+            a,c=sorted((s*(JAMB-.007),s*LEAF_GAP))
             b(a,c,-.033,.013,FLOOR+.006,HEAD-.026,'timber')
             if self.lod==0:
-                for x in [a,c-.083]:
-                    b(x,x+.083,-.057,-.033,FLOOR+.006,HEAD-.026,'panel')
+                for x,y in [(a+(.012 if s>0 else 0),a+.083),(c-.083,c-(.012 if s<0 else 0))]:
+                    b(x,y,-.057,-.033,FLOOR+.006,HEAD-.026,'panel')
                 for z in (FLOOR+.006,1.44,HEAD-.143):
                     b(a+.083,c-.083,-.057,-.033,z,z+.117,'panel')
                 for z0,z1 in [(FLOOR+.123,1.44),(1.557,HEAD-.143)]:
@@ -130,7 +132,7 @@ class Wall:
                     b(s*.073-.023,s*.073+.023,-.09,-.055,z,z+.036,'nut')
                 b(s*.073-.013,s*.073+.013,-.116,-.09,1.39,1.606,'iron')
                 for z in [.74,1.57,2.27]:
-                    b(s*.705-.017,s*.705+.017,.01,.045,z,z+.09,'iron')
+                    b(*sorted((s*(JAMB-.018),s*(JAMB-.006))),.011,.021,z,z+.09,'iron')
     def make(self):
         self.m.part(['Veranda wall','East gable','Courtyard wall','West gable'][self.side])
         l=-self.limit+(0 if self.long else self.t)
@@ -140,6 +142,7 @@ class Wall:
         if self.side==0:
             self.masonry(l,-.79);self.masonry(.79,r)
             self.door()
+            self.m.part('Facade infill around door')
             spans.append((-.79,.79,HEAD+.055))
         else:self.masonry(l,r)
         for u in openings:self.window(u)
@@ -163,6 +166,11 @@ class Wall:
                 for u in [l,r]:
                     self.b(u-.024,u+.024,-.036,.017,SILL,top(u),'leaf')
 
+def porch_beam(m):
+    y0,y1=FRONT-.085,FRONT+.085
+    m.prism([(-3.81,y0,2.72),(-3.81,y1,2.72),(-3.81,y1,canopy(y1)-.055),
+             (-3.81,y0,canopy(y0)-.055)],(7.62,0,0),'rafter')
+
 def roof(m,lod):
     box=m.box
     m.part('Four-post veranda and roof framing')
@@ -170,7 +178,7 @@ def roof(m,lod):
         box(x-.076,x+.076,FRONT-.076,FRONT+.076,FLOOR,2.68 if lod==0 else 2.72,'post')
         if not lod:
             box(x-.089,x+.089,FRONT-.084,FRONT+.084,2.68,2.72,'rafter')
-    box(-3.81,3.81,FRONT-.085,FRONT+.085,2.72,2.89 if lod==2 else 2.854,'rafter')
+    porch_beam(m)
     if lod<2:
         box(-3.81,3.81,-D-.10,-D,3.135,3.23,'rafter')
         for x in POSTS+[0.]:
@@ -194,6 +202,7 @@ def roof(m,lod):
                     if lean:k='light' if k=='tin' else 'medium'
                     m.face([(l,y0,h0+lift),(r,y0,h0+rise),(r,y1,h1+rise),(l,y1,h1+lift)],k)
                 for y,h,order in [(y0,h0,1),(y1,h1,-1)]:
+                    if y==0: continue
                     m.face([(x,y,h),(b,y,h),(a,y,h+.014)][::order],'tin')
         if lod<2:
             for s in (-1,1):
@@ -211,10 +220,21 @@ def collider(m):
         b(*sorted((s*.704,s*W)),-D,-D+.14,FLOOR,height(D),'cement')
         b(*sorted((s*(W-.14),s*W)),-D+.14,D-.14,FLOOR,height(D),'cement')
     b(-.704,.704,-D,-D+.14,HEAD-.025,height(D),'cement')
-    m.part('Closed door: remove this component when leaves swing inward')
-    b(-.704,.704,-D-.057,-D+.013,FLOOR,HEAD-.025,'cement')
-    m.part('Posts and roof')
-    for x in POSTS:b(x-.08,x+.08,FRONT-.08,FRONT+.08,FLOOR,2.82,'cement')
+    m.part('Infill to underside of both gable slopes')
+    for s in [-1,1]:
+        for a,c in [(-D+.14,0),(0,D-.14)]:
+            low=height(D)
+            m.prism([(s*W,a,low),(s*W,c,low),(s*W,c,height(c)-.062),(s*W,a,height(a)-.062)],(-s*.14,0,0),'cement')
+        for a,c in [(-D,-D+.14),(D-.14,D)]:
+            ai=a if abs(a)<abs(c) else c
+            m.prism([(s*W,a,height(D)),(s*W,c,height(D)),(s*W,ai,height(ai)-.018)],(-s*.14,0,0),'cement')
+    for s in [-1,1]:
+        m.part('Door leaf L' if s<0 else 'Door leaf R')
+        b(*sorted((s*(JAMB-.007),s*LEAF_GAP)),-D-.033,-D+.013,FLOOR+.006,HEAD-.026,'cement')
+        b(*sorted((s*(JAMB-.007),s*(LEAF_GAP+.012))),-D-.057,-D-.033,FLOOR+.006,HEAD-.026,'cement')
+    m.part('Posts, veranda beam and roof')
+    for x in POSTS:b(x-.076,x+.076,FRONT-.076,FRONT+.076,FLOOR,2.72,'cement')
+    porch_beam(m)
     for y0,y1,h0,h1,w in ROOF:
         m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.08),'cement')
 
@@ -233,7 +253,7 @@ if __name__=='__main__':
           dict(directionToLight=[5,2,4],angle=30,energy=.79,color=[.84,.92,1]),
           dict(directionToLight=[1,-10,1],angle=35,energy=.63,color=[1,.89,.74])]),
         orthographic={},orbit=dict(target=[0,-.83,2.13],span=12.0,size=[464,336],frames=48,elevation=18),
-        impostor=dict(target=[0,-.83,2.13],span=12.,size=[256,256],frames=8,elevation=13))
+        impostor=dict(target=[0,-.83,2.13],span=12.,size=[256,256],frames=16,elevation=13,highElevation=55))
     for name,eye,target in [('front',[0,-22,2.40],[0,0,2.40]),('right',[22,-1.13,2.4],[0,-1.13,2.4]),('top',[0,-1.13,22],[0,-1.13,0])]:
         rig['orthographic'][name]=dict(eye=eye,target=target,span=9.,size=[810,810])
     (BASE/'cameras.json').write_text(json.dumps(rig,indent=2)+'\n')

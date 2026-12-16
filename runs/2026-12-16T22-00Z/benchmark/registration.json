@@ -1,0 +1,563 @@
+{
+  "front": {
+    "source": "reference/raw/ortho-sheet.png",
+    "crop": [
+      0,
+      0,
+      727,
+      724
+    ],
+    "isotropicScale": 1.09161662,
+    "unalteredScaleX": 1.09391596,
+    "unalteredScaleY": 1.08426532,
+    "translation": [
+      6,
+      -5
+    ],
+    "rmsPixels": 4.282,
+    "maxPixels": 6.491,
+    "distances": [
+      5.793463385575161,
+      4.865705498691839,
+      2.8979775706516433,
+      3.348163825143567,
+      2.1535795782835607,
+      1.8219640501392995,
+      4.59693909030781,
+      4.872683039147939,
+      3.39252266020435,
+      3.42303052863979,
+      4.995748692638572,
+      6.490775762572607
+    ],
+    "landmarks": {
+      "ridge left": {
+        "source": [
+          39,
+          181
+        ],
+        "target": [
+          43,
+          191
+        ],
+        "residualPx": [
+          5.573,
+          1.583
+        ]
+      },
+      "ridge right": {
+        "source": [
+          692,
+          181
+        ],
+        "target": [
+          766,
+          191
+        ],
+        "residualPx": [
+          -4.601,
+          1.583
+        ]
+      },
+      "edge of main roof": {
+        "source": [
+          363,
+          294
+        ],
+        "target": [
+          405,
+          315
+        ],
+        "residualPx": [
+          -2.743,
+          0.935
+        ]
+      },
+      "veranda beam underside": {
+        "source": [
+          365,
+          346
+        ],
+        "target": [
+          405,
+          376
+        ],
+        "residualPx": [
+          -0.56,
+          -3.301
+        ]
+      },
+      "left outside post center": {
+        "source": [
+          72,
+          509
+        ],
+        "target": [
+          86,
+          549
+        ],
+        "residualPx": [
+          -1.404,
+          1.633
+        ]
+      },
+      "right outside post center": {
+        "source": [
+          657,
+          509
+        ],
+        "target": [
+          724,
+          549
+        ],
+        "residualPx": [
+          -0.808,
+          1.633
+        ]
+      },
+      "door top left": {
+        "source": [
+          300,
+          354
+        ],
+        "target": [
+          334,
+          386
+        ],
+        "residualPx": [
+          -0.515,
+          -4.568
+        ]
+      },
+      "door top right": {
+        "source": [
+          429,
+          354
+        ],
+        "target": [
+          476,
+          386
+        ],
+        "residualPx": [
+          -1.696,
+          -4.568
+        ]
+      },
+      "left shutter sill": {
+        "source": [
+          174,
+          456
+        ],
+        "target": [
+          197,
+          496
+        ],
+        "residualPx": [
+          -1.059,
+          -3.223
+        ]
+      },
+      "right shutter sill": {
+        "source": [
+          555,
+          456
+        ],
+        "target": [
+          613,
+          496
+        ],
+        "residualPx": [
+          -1.153,
+          -3.223
+        ]
+      },
+      "plinth bottom left": {
+        "source": [
+          53,
+          577
+        ],
+        "target": [
+          65,
+          620
+        ],
+        "residualPx": [
+          -1.144,
+          4.863
+        ]
+      },
+      "plinth bottom right": {
+        "source": [
+          680,
+          577
+        ],
+        "target": [
+          744,
+          620
+        ],
+        "residualPx": [
+          4.299,
+          4.863
+        ]
+      }
+    }
+  },
+  "right": {
+    "source": "reference/raw/right.png",
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "isotropicScale": 0.64305735,
+    "unalteredScaleX": 0.64306096,
+    "unalteredScaleY": 0.64304163,
+    "translation": [
+      1,
+      1
+    ],
+    "rmsPixels": 2.426,
+    "maxPixels": 5.537,
+    "distances": [
+      0.910864424598963,
+      1.3504702884550996,
+      0.9052303574229048,
+      0.6031931697226022,
+      2.6248809496813372,
+      5.536950785405267,
+      3.901817525205401,
+      1.1495320787172492,
+      0.3664000545851488,
+      3.001086636536839,
+      1.44275188442088,
+      1.2067580536296412
+    ],
+    "landmarks": {
+      "ridge apex": {
+        "source": [
+          784,
+          296
+        ],
+        "target": [
+          506,
+          191
+        ],
+        "residualPx": [
+          -0.843,
+          0.345
+        ]
+      },
+      "main rear eave": {
+        "source": [
+          1204,
+          485
+        ],
+        "target": [
+          776,
+          314
+        ],
+        "residualPx": [
+          -0.759,
+          -1.117
+        ]
+      },
+      "main front eave": {
+        "source": [
+          366,
+          487
+        ],
+        "target": [
+          236,
+          315
+        ],
+        "residualPx": [
+          0.359,
+          -0.831
+        ]
+      },
+      "lean-to lip": {
+        "source": [
+          164,
+          553
+        ],
+        "target": [
+          106,
+          357
+        ],
+        "residualPx": [
+          0.461,
+          -0.389
+        ]
+      },
+      "post center": {
+        "source": [
+          195,
+          717
+        ],
+        "target": [
+          124,
+          461
+        ],
+        "residualPx": [
+          2.396,
+          1.072
+        ]
+      },
+      "wall front at sill": {
+        "source": [
+          399,
+          768
+        ],
+        "target": [
+          263,
+          496
+        ],
+        "residualPx": [
+          -5.42,
+          -1.132
+        ]
+      },
+      "wall back at sill": {
+        "source": [
+          1169,
+          768
+        ],
+        "target": [
+          749,
+          496
+        ],
+        "residualPx": [
+          3.734,
+          -1.132
+        ]
+      },
+      "window sill": {
+        "source": [
+          785,
+          768
+        ],
+        "target": [
+          506,
+          496
+        ],
+        "residualPx": [
+          -0.2,
+          -1.132
+        ]
+      },
+      "window header": {
+        "source": [
+          785,
+          606
+        ],
+        "target": [
+          506,
+          391
+        ],
+        "residualPx": [
+          -0.2,
+          -0.307
+        ]
+      },
+      "plinth top front": {
+        "source": [
+          178,
+          888
+        ],
+        "target": [
+          115,
+          575
+        ],
+        "residualPx": [
+          0.464,
+          -2.965
+        ]
+      },
+      "plinth base rear": {
+        "source": [
+          1177,
+          964
+        ],
+        "target": [
+          759,
+          620
+        ],
+        "residualPx": [
+          -1.122,
+          0.907
+        ]
+      },
+      "stair start": {
+        "source": [
+          51,
+          964
+        ],
+        "target": [
+          33,
+          620
+        ],
+        "residualPx": [
+          0.796,
+          0.907
+        ]
+      }
+    }
+  },
+  "top": {
+    "source": "reference/raw/top.png",
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "isotropicScale": 0.64479096,
+    "unalteredScaleX": 0.64507744,
+    "unalteredScaleY": 0.64448977,
+    "translation": [
+      1,
+      0
+    ],
+    "rmsPixels": 0.76,
+    "maxPixels": 1.315,
+    "distances": [
+      0.9682752707778919,
+      0.5469232121605372,
+      1.0331335828439612,
+      0.6549297672269906,
+      0.29249957264926046,
+      0.5593281684306629,
+      0.48413324612135444,
+      1.3145463095684382,
+      0.3285665838152139
+    ],
+    "landmarks": {
+      "rear left": {
+        "source": [
+          68,
+          52
+        ],
+        "target": [
+          44,
+          34
+        ],
+        "residualPx": [
+          0.846,
+          -0.471
+        ]
+      },
+      "rear right": {
+        "source": [
+          1186,
+          52
+        ],
+        "target": [
+          766,
+          34
+        ],
+        "residualPx": [
+          -0.278,
+          -0.471
+        ]
+      },
+      "ridge left": {
+        "source": [
+          68,
+          469
+        ],
+        "target": [
+          44,
+          303
+        ],
+        "residualPx": [
+          0.846,
+          -0.593
+        ]
+      },
+      "ridge right": {
+        "source": [
+          1186,
+          469
+        ],
+        "target": [
+          766,
+          303
+        ],
+        "residualPx": [
+          -0.278,
+          -0.593
+        ]
+      },
+      "main roof front edge": {
+        "source": [
+          627,
+          887
+        ],
+        "target": [
+          405,
+          572
+        ],
+        "residualPx": [
+          0.284,
+          -0.07
+        ]
+      },
+      "veranda left": {
+        "source": [
+          86,
+          1087
+        ],
+        "target": [
+          57,
+          701
+        ],
+        "residualPx": [
+          -0.548,
+          -0.112
+        ]
+      },
+      "veranda right": {
+        "source": [
+          1167,
+          1087
+        ],
+        "target": [
+          753,
+          701
+        ],
+        "residualPx": [
+          0.471,
+          -0.112
+        ]
+      },
+      "stair left": {
+        "source": [
+          485,
+          1203
+        ],
+        "target": [
+          315,
+          776
+        ],
+        "residualPx": [
+          -1.276,
+          -0.316
+        ]
+      },
+      "stair right": {
+        "source": [
+          766,
+          1203
+        ],
+        "target": [
+          495,
+          776
+        ],
+        "residualPx": [
+          -0.09,
+          -0.316
+        ]
+      }
+    }
+  }
+}

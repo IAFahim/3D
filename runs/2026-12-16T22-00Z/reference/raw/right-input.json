@@ -1,0 +1,8 @@
+{"sha256":"83a9a170a56dee5492a63bb4005f2ebfa2791fa08f1e8790a45c54f0c86e805b",
+ "crop":[0,0,1254,1254],
+ "landmarks":[["ridge apex",[784,296],[506,191]],["main rear eave",[1204,485],[776,314]],
+  ["main front eave",[366,487],[236,315]],["lean-to lip",[164,553],[106,357]],
+  ["post center",[195,717],[124,461]],["wall front at sill",[399,768],[263,496]],
+  ["wall back at sill",[1169,768],[749,496]],["window sill",[785,768],[506,496]],
+  ["window header",[785,606],[506,391]],["plinth top front",[178,888],[115,575]],
+  ["plinth base rear",[1177,964],[759,620]],["stair start",[51,964],[33,620]]]}

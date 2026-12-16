@@ -66,11 +66,11 @@ def shot(s,location,focus,span,w,h,path,samples):
     path.parent.mkdir(exist_ok=True,parents=True)
     s.render.filepath=str(path)
     bpy.ops.render.render(write_still=True)
-def ring(s,rig,count,out,samples):
+def ring(s,rig,count,out,samples,azimuth_offset=0.):
     target=Vector(rig['target'])
     phi=math.radians(rig['elevation'])
     for i in range(count):
-        a=i*math.tau/count
+        a=(i+azimuth_offset)*math.tau/count
         offset=Vector((math.sin(a)*math.cos(phi),-math.cos(a)*math.cos(phi),math.sin(phi)))*20.
         shot(s,target+offset,target,rig['span'],*rig['size'],out/f'{i:02d}.png',samples)
 if 'checks' in jobs:
@@ -85,12 +85,20 @@ if 'orbit' in jobs:
 if 'billboard' in jobs:
     rig=settings['impostor']
     ring(s,rig,rig['frames'],base/'billboard',32)
+    ring(s,dict(rig,elevation=rig['highElevation']),rig['frames'],base/'billboard'/'high',32)
     target=Vector(rig['target'])
     shot(s,target+Vector((0,0,20)),target,rig['span'],*rig['size'],base/'billboard'/'top.png',16)
 if 'lod' in jobs:
     rig=settings['impostor']
     for lod in ['LOD0','LOD1','LOD2']:
-        ring(scene_for(lod),dict(rig,size=[512,512]),8,scratch/'.checks'/lod,14)
+        s=scene_for(lod)
+        ring(s,dict(rig,size=[512,512]),8,scratch/'.checks'/lod,14)
+        if lod=='LOD2':
+            ring(s,rig,rig['frames'],scratch/'.checks'/lod/'mid',16,.5)
+            high=dict(rig,elevation=rig['highElevation'])
+            ring(s,high,rig['frames'],scratch/'.checks'/lod/'high',16,.5)
+            target=Vector(rig['target'])
+            shot(s,target+Vector((0,0,20)),target,rig['span'],*rig['size'],scratch/'.checks'/lod/'top.png',16)
 if 'beauty' in jobs:
     target=Vector(settings['orbit']['target'])
     shot(s,target+Vector((8.,-14.,5.4)),target,11.4,1000,720,base/'render'/'perspective.png',32)
@@ -105,6 +113,20 @@ if 'shell' in jobs:
     s=scene_for('LOD0')
     obj=next(x for x in s.objects if x.type=='MESH')
     assert 0<cut<len(obj.data.polygons)
+    # Open real leaf groups around their pivots on the otherwise unaltered shell.
+    leaf_names=['Door leaf L','Door leaf R']
+    for n, sign in zip(leaf_names,[-1,1]):
+        group_names=list(groups)
+        a=groups[n]//3;b=groups[group_names[group_names.index(n)+1]]//3
+        ids=set(v for p in list(obj.data.polygons)[a:b] for v in p.vertices)
+        from mathutils import Matrix
+        opToWorld=obj.matrix_world
+        pivot=Vector((sign*.705,-2.7+.023,.51))
+        worldRotation=Matrix.Rotation(-sign*math.pi/2,3,'Z')
+        for i in ids:
+            pt=opToWorld@obj.data.vertices[i].co
+            obj.data.vertices[i].co=opToWorld.inverted()@(pivot+worldRotation@(pt-pivot))
+
     bm=bmesh.new()
     bm.from_mesh(obj.data)
     bm.faces.ensure_lookup_table()

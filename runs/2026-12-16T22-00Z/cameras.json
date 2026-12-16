@@ -129,7 +129,8 @@
       256,
       256
     ],
-    "frames": 8,
-    "elevation": 13
+    "frames": 16,
+    "elevation": 13,
+    "highElevation": 55
   }
 }

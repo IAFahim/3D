@@ -72,7 +72,7 @@ def pairs():
     for name,rig in settings['orthographic'].items():
         a,b=(png(BASE/folder/(name+'.png'),rig['size']) for folder in ['reference','render'])
         data[name]=pair(a,b)
-    for name in ['top']+[f'{i:02d}' for i in range(settings['impostor']['frames'])]:
+    for name in ['top']+[f'{pre}{i:02d}' for i in range(settings['impostor']['frames']) for pre in ('','high/')]:
         png(BASE/'billboard'/(name+'.png'),settings['impostor']['size'])
     return data
 
@@ -126,7 +126,8 @@ def switches():
             images=[]
             for j,lod in enumerate([start,end]):
                 folder=BASE/'billboard' if lod=='impostor' else scratch/'.checks'/lod
-                im=Image.open(folder/f'{i:02d}.png').resize((size,size),Image.Resampling.LANCZOS)
+                slot=i*(settings['impostor']['frames']//8) if lod=='impostor' else i
+                im=Image.open(folder/f'{slot:02d}.png').resize((size,size),Image.Resampling.LANCZOS)
                 images.append(im)
                 y=(size-h)//2
                 grid.paste(im.crop((0,y,w,y+h)),(col*w,(2*row+j)*h))
@@ -143,7 +144,8 @@ def fade_sweep():
         pair=[]
         for lod in [start,end]:
             folder=BASE/'billboard' if lod=='impostor' else scratch/'.checks'/lod
-            pair.append(Image.open(folder/'01.png').convert('RGBa'))
+            slot=settings['impostor']['frames']//8 if lod=='impostor' else 1
+            pair.append(Image.open(folder/f'{slot:02d}.png').convert('RGBa'))
         rendered=[]
         for i in range(17):
             t=i/16; d=t*t*(3-2*t)
@@ -165,9 +167,38 @@ def fade_sweep():
     imgs[0].save(out/'switch.gif',save_all=True,append_images=imgs[1:]+imgs[-2:0:-1],duration=80,loop=0,optimize=False)
     return data
 
+def view_continuity():
+    result={}
+    rig=settings['impostor'];n=rig['frames'];size=round(16*12./8.27)
+    root=scratch/'.checks'/'LOD2'
+    def load(folder,name):
+        return Image.open(folder/(name+'.png')).convert('RGBa').resize((size,size),Image.Resampling.LANCZOS)
+    draw=Image.new('RGB',(256,112),'#232927')
+    for j,bucket in enumerate(['mid','high']):
+        bill=BASE/'billboard'
+        if bucket=='high':bill=bill/'high'
+        stats=[]
+        for i in range(n):
+            gold=load(root/bucket,f'{i:02d}').convert('RGBA')
+            a,b=load(bill,f'{i:02d}'),load(bill,f'{(i+1)%n:02d}')
+            between=Image.blend(a,b,.5).convert('RGBA')
+            stats.append(pair(gold,between))
+            for k,im in enumerate([gold,between]):
+                im=im.resize((28,28),Image.Resampling.NEAREST)
+                x,y=32*(i%8),56*(i//8)+28*k
+                draw.paste(im,(x,y),im)
+        draw.save(out/f'impostor-azimuth-{bucket}.png',optimize=True)
+        result[bucket]=stats
+    top=load(root,'top').convert('RGBA');bill=load(BASE/'billboard','top').convert('RGBA')
+    result['overhead']=pair(top,bill)
+    top_check=Image.new('RGBA',(size*2,size))
+    top_check.paste(top,(0,0));top_check.paste(bill,(size,0))
+    top_check.resize((size*12,size*6),Image.Resampling.NEAREST).save(out/'impostor-overhead.png')
+    return result
+
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Assertions are required')
-    data={'files':inspect_glbs(),'orthos':pairs(),'orbit':loop(),'transitions':switches(),'sweeps':fade_sweep()}
+    data={'files':inspect_glbs(),'orthos':pairs(),'orbit':loop(),'transitions':switches(),'sweeps':fade_sweep(),'impostorViews':view_continuity()}
     timings=json.loads((out/'timings.json').read_text())
     assert len(timings['modes'])==2
     for mode in timings['modes']:
