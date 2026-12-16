@@ -18,13 +18,19 @@
     "leafSweep": [
       {
         "name": "Door leaf L",
-        "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceExceptHingeContactM": 1.6689300497141346e-08
+        "minMidlineClearanceM": 0.0022263360891418005,
+        "minJambClearanceM": 0.0029999390407342563,
+        "minPlateClearanceM": 0.0009999390407342545,
+        "angularRadialClearanceM": 0.00012596631704063195,
+        "earAxisGapM": 0.001
       },
       {
         "name": "Door leaf R",
-        "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceExceptHingeContactM": 1.6689300497141346e-08
+        "minMidlineClearanceM": 0.0022263360891418005,
+        "minJambClearanceM": 0.0029999390407342563,
+        "minPlateClearanceM": 0.0009999390407342545,
+        "angularRadialClearanceM": 0.00012596631704063195,
+        "earAxisGapM": 0.001
       }
     ],
     "closedVsOpenLongitudinalRays": [
@@ -339,6 +345,74 @@
         "clearanceBehindGripM": 0.019
       }
     ],
+    "hingeWitnesses": [
+      {
+        "side": -1,
+        "heightM": 0.74,
+        "firstExposedPlateM": 0.0015000090599059934,
+        "neighborWoodM": 0.00349998331069945,
+        "exposedHeadAndKnucklesM": [
+          0.020199972226633674,
+          0.015999990536570936,
+          0.01599999053657094
+        ]
+      },
+      {
+        "side": -1,
+        "heightM": 1.57,
+        "firstExposedPlateM": 0.0015000090599059934,
+        "neighborWoodM": 0.00349998331069945,
+        "exposedHeadAndKnucklesM": [
+          0.020199972226633674,
+          0.015999990536570936,
+          0.015999990536570936
+        ]
+      },
+      {
+        "side": -1,
+        "heightM": 2.27,
+        "firstExposedPlateM": 0.0015000090599059934,
+        "neighborWoodM": 0.00349998331069945,
+        "exposedHeadAndKnucklesM": [
+          0.02019997222663367,
+          0.015999990536570936,
+          0.015999990536570936
+        ]
+      },
+      {
+        "side": 1,
+        "heightM": 0.74,
+        "firstExposedPlateM": 0.0015000090599059934,
+        "neighborWoodM": 0.00349998331069945,
+        "exposedHeadAndKnucklesM": [
+          0.020199972226633674,
+          0.015999990536570936,
+          0.01599999053657094
+        ]
+      },
+      {
+        "side": 1,
+        "heightM": 1.57,
+        "firstExposedPlateM": 0.0015000090599059934,
+        "neighborWoodM": 0.00349998331069945,
+        "exposedHeadAndKnucklesM": [
+          0.020199972226633674,
+          0.015999990536570936,
+          0.015999990536570936
+        ]
+      },
+      {
+        "side": 1,
+        "heightM": 2.27,
+        "firstExposedPlateM": 0.0015000090599059934,
+        "neighborWoodM": 0.00349998331069945,
+        "exposedHeadAndKnucklesM": [
+          0.02019997222663367,
+          0.01599999053657094,
+          0.015999990536570936
+        ]
+      }
+    ],
     "shortRoofMedianEndCaps": 0
   },
   "collision": {
@@ -360,13 +434,13 @@
     "leafSweep": [
       {
         "name": "Door leaf L",
-        "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceExceptHingeContactM": 0.006999986171722372
+        "minMidlineClearanceM": 0.0022263360891418005,
+        "minJambClearanceM": 0.006999986171722372
       },
       {
         "name": "Door leaf R",
-        "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceExceptHingeContactM": 0.006999986171722372
+        "minMidlineClearanceM": 0.0022263360891418005,
+        "minJambClearanceM": 0.006999986171722372
       }
     ],
     "closedVsOpenLongitudinalRays": [
@@ -661,6 +735,7 @@
     ],
     "mainTimberSeparationAlongGLBZ_M": {},
     "recessedInsidePulls": [],
+    "hingeWitnesses": [],
     "shortRoofMedianEndCaps": 0
   }
 }

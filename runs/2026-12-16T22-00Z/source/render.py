@@ -66,10 +66,10 @@ def shot(s,location,focus,span,w,h,path,samples):
     path.parent.mkdir(exist_ok=True,parents=True)
     s.render.filepath=str(path)
     bpy.ops.render.render(write_still=True)
-def ring(s,rig,count,out,samples,azimuth_offset=0.):
+def ring(s,rig,count,out,samples,azimuth_offset=0.,start=0,end=None):
     target=Vector(rig['target'])
     phi=math.radians(rig['elevation'])
-    for i in range(count):
+    for i in range(start,count if end is None else end):
         a=(i+azimuth_offset)*math.tau/count
         offset=Vector((math.sin(a)*math.cos(phi),-math.cos(a)*math.cos(phi),math.sin(phi)))*20.
         shot(s,target+offset,target,rig['span'],*rig['size'],out/f'{i:02d}.png',samples)
@@ -81,7 +81,7 @@ if 'ortho' in jobs or 'quick' in jobs:
         shot(s,rig['eye'],rig['target'],rig['span'],*rig['size'],base/'render'/(name+'.png'),3 if 'quick' in jobs else 80)
 if 'orbit' in jobs:
     rig=settings['orbit']
-    ring(s,rig,rig['frames'],scratch/'.frames',22)
+    ring(s,rig,rig['frames'],scratch/'.frames',22,start=int(os.getenv('DELTA_ORBIT_START','0')),end=int(os.getenv('DELTA_ORBIT_END',rig['frames'])))
 if 'billboard' in jobs:
     rig=settings['impostor']
     ring(s,rig,rig['frames'],base/'billboard',32)
@@ -121,7 +121,7 @@ if 'shell' in jobs:
         ids=set(v for p in list(obj.data.polygons)[a:b] for v in p.vertices)
         from mathutils import Matrix
         opToWorld=obj.matrix_world
-        pivot=Vector((sign*.705,-2.7+.023,.51))
+        pivot=Vector((sign*settings['doors']['axisX'],settings['doors']['axisAuthorY'],.51))
         worldRotation=Matrix.Rotation(-sign*math.pi/2,3,'Z')
         for i in ids:
             pt=opToWorld@obj.data.vertices[i].co
@@ -141,3 +141,13 @@ if 'pulls' in jobs:
     area=bpy.context.object;area.data.energy=105;area.data.shape='DISK';area.data.size=1.1
     area.rotation_euler=(Vector((0,-2.69,1.50))-area.location).to_track_quat('-Z','Y').to_euler()
     shot(s,(.19,-.14,1.62),(0,-2.69,1.47),1.83,640,480,base/'render'/'pulls.png',56)
+
+if 'hinges' in jobs:
+    for sign,name in [(-1,'left'),(1,'right')]:
+        s=scene_for('LOD0')
+        hinge=settings['doors']
+        target=(sign*hinge['axisX'],hinge['axisAuthorY']+.004,hinge['hardwareZ'][1]+.045)
+        bpy.ops.object.light_add(type='AREA',location=(sign*.17,-1.84,1.93))
+        area=bpy.context.object;area.data.energy=45;area.data.shape='DISK';area.data.size=.75
+        area.rotation_euler=(Vector(target)-area.location).to_track_quat('-Z','Y').to_euler()
+        shot(s,(sign*.105,-1.41,1.83),target,.38,540,480,base/'render'/('hinge-'+name+'.png'),52)

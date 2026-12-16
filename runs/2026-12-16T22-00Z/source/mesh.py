@@ -91,10 +91,6 @@ class Mesh:
         if across is None:across=[0,0,1] if abs(d[2])<.999 else [0,1,0]
         u=np.cross(d,across);u*=w/(2*np.linalg.norm(u));v=np.cross(d,u);v*=h/(2*np.linalg.norm(v))
         self.prism([a+u+v,a-u+v,a-u-v,a+u-v],b-a,m)
-    def ribbon(self,p,q,m,close=False):
-        for i in range(len(p) if close else len(p)-1):
-            j=(i+1)%len(p)
-            self.face([p[i],p[j],q[j],q[i]],edge_ink.get(i,m) if edge_ink else m)
     def write(self,name):
         blob=bytearray()
         doc={'asset':{'version':'2.0','generator':'Delta / 3D Workshop'},'scene':0,

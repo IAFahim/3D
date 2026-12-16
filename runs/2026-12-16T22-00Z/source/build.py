@@ -1,10 +1,13 @@
 """Delta: four-post do-chala homestead. Dimensions in metres; Z-up here, Y-up in export."""
 from mesh import Mesh, BASE
 import random, json
+from math import cos, sin, tau
 W,D=3.60,2.70
 FLOOR,SILL,HEAD=.51,1.39,2.56
 RIDGE,EAVE,RUN=4.74,3.395,2.99
 JAMB,LEAF_GAP,HINGE_IN=.705,.0045,.023
+HINGE_X, KNUCKLE_R, BORE_R, PIN_R=.693,.009,.0036,.0032
+HINGE_HEIGHTS=(.74,1.57,2.27)
 POSTS=[-3.54,-1.50,1.50,3.54]
 FRONT=-4.235
 ROOF=((-RUN,0,EAVE,RIDGE,3.995),(0,RUN,RIDGE,EAVE,3.995),(-4.425,-D,2.895,3.35,3.85))
@@ -18,7 +21,7 @@ def palette(m):
         timber='a25c33',frame='ae6a3d',shade='4e2c17',slat='b07146',dark='703b24',
         panel='a5673c',strip='95512c',slatLight='c4854f',slatDusk='985a37',slatEdge='d39965',pocket='53351f',pull='846547',rafter='694729',iron='463d30').items():
         m.tint(key,c)
-    for key,c in dict(roof='686e74',tin='6b7178',zinc='5d636a',fold='7a8087',white='7b838c',light='878e97',medium='777e87',nut='a89776').items():
+    for key,c in dict(roof='686e74',tin='6b7178',zinc='5d636a',fold='7a8087',white='7b838c',light='878e97',medium='777e87',nut='a89776',hinge='766b5f',pin='b99563').items():
         m.tint(key,c,True)
 
 def base(m,lod):
@@ -34,6 +37,30 @@ def base(m,lod):
         box(-1,1,y,y+.30,0,z,'cement')
         if lod==0:
             box(-1.01,1.01,y-.014,y+.016,z-.035,z+.001,'cap')
+
+def cylinder(m,x,y,z0,z1,r,ink,bore=0.):
+    n=8
+    ring=lambda radius,z:[(x+radius*cos(tau*i/n),y+radius*sin(tau*i/n),z) for i in range(n)]
+    lo,hi=ring(r,z0),ring(r,z1)
+    if not bore:
+        m.prism(lo,(0,0,z1-z0),ink)
+        return
+    il,ih=ring(bore,z0),ring(bore,z1)
+    for i in range(n):
+        j=(i+1)%n
+        m.face([lo[i],lo[j],hi[j],hi[i]],ink)
+        m.face([il[j],il[i],ih[i],ih[j]],ink)
+        m.face([ih[i],hi[i],hi[j],ih[j]],ink)
+        m.face([il[j],lo[j],lo[i],il[i]],ink)
+
+def hinge_pin(m,x,y,z):
+    steps=[(-.010,.0045),(-.005,.0045),(-.005,PIN_R),(.096,PIN_R),(.096,.0048),(.101,.0048)]
+    loops=[[(x+r*cos(tau*i/8),y+r*sin(tau*i/8),z+h) for i in range(8)] for h,r in steps]
+    m.face(loops[0][::-1],'pin');m.face(loops[-1],'pin')
+    for a,b in zip(loops,loops[1:]):
+        for i in range(8):
+            j=(i+1)%8
+            m.face([a[i],a[j],b[j],b[i]],'pin')
 
 # Facades run left-to-right viewed from outside; v increases inward.
 class Wall:
@@ -116,14 +143,21 @@ class Wall:
         b(.705,.79,-.067,.14,FLOOR,HEAD+.055,'frame')
         b(-.705,.705,-.067,.14,HEAD-.025,HEAD+.055,'frame')
         if not self.lod:
-            self.m.part('Frame-side hinge mates')
+            self.m.part('Surface-mounted jamb hinge plates and fixed knuckles')
             for s in [-1,1]:
-                a,c=sorted((s*JAMB,s*(JAMB+.024)))
-                for z in [.74,1.57,2.27]:
-                    # Interleaved fixed hinge ears are vertically separated
-                    # from the rotating tongue. The pin center is on the jamb.
-                    for zl,zh in [(z,z+.018),(z+.072,z+.090)]:
-                        b(a,c,.015,.035,zl,zh,'iron')
+                ax=s*HINGE_X;cy=-D+HINGE_IN
+                a,c=sorted((s*.703,s*.712))
+                u,v=sorted((s*(HINGE_X+.006),s*.705))
+                for z in HINGE_HEIGHTS:
+                    b(a,c,.002,.054,z-.012,z+.102,'hinge')
+                    for zl,zh in [(z,z+.022),(z+.068,z+.090)]:
+                        b(u,v,.019,.027,zl,zh,'hinge')
+                        cylinder(self.m,ax,cy,zl,zh,KNUCKLE_R,'hinge',BORE_R)
+            self.m.part('Exposed hinge pins')
+            for s in [-1,1]:
+                for z in HINGE_HEIGHTS:
+                    ax=s*HINGE_X;cy=-D+HINGE_IN
+                    hinge_pin(self.m,ax,cy,z)
         for s in (-1,1):
             self.m.part('Door leaf L' if s<0 else 'Door leaf R')
             a,c=sorted((s*(JAMB-.007),s*LEAF_GAP))
@@ -148,8 +182,14 @@ class Wall:
                 for z in [1.39,1.57]:
                     b(s*.073-.023,s*.073+.023,-.09,-.055,z,z+.036,'nut')
                 b(s*.073-.013,s*.073+.013,-.116,-.09,1.39,1.606,'iron')
-                for z in [.74,1.57,2.27]:
-                    b(*sorted((s*(JAMB-.030),s*JAMB)),.011,HINGE_IN,z+.019,z+.071,'iron')
+                for z in HINGE_HEIGHTS:
+                    # Surface strap touches the leaf back, bends toward the barrel,
+                    # and joins only the middle, rotating knuckle.
+                    u,v=sorted((s*.627,s*.697))
+                    b(u,v,.011,.017,z+.025,z+.065,'hinge')
+                    u,v=sorted((s*.674,s*.6865))
+                    b(u,v,.016,.026,z+.025,z+.065,'hinge')
+                    cylinder(self.m,s*HINGE_X,-D+HINGE_IN,z+.023,z+.067,KNUCKLE_R,'hinge',BORE_R)
             else:
                 b(a,c,-.033,.013,bottom,top,'timber')
     def make(self):
@@ -290,6 +330,7 @@ if __name__=='__main__':
           dict(directionToLight=[1,-10,1],angle=42,energy=1.20,color=[1,.92,.82])]),
         orthographic={},orbit=dict(target=[0,-.83,2.13],span=12.0,size=[464,336],frames=48,elevation=18),
         impostor=dict(target=[0,-.83,2.13],span=12.,size=[256,256],frames=16,elevation=13,highElevation=55))
+    rig['doors']=dict(axisX=HINGE_X,axisAuthorY=-D+HINGE_IN,hardwareZ=list(HINGE_HEIGHTS))
     for name,eye,target in [('front',[0,-22,2.40],[0,0,2.40]),('right',[22,-1.13,2.4],[0,-1.13,2.4]),('top',[0,-1.13,22],[0,-1.13,0])]:
         rig['orthographic'][name]=dict(eye=eye,target=target,span=9.,size=[810,810])
     (BASE/'cameras.json').write_text(json.dumps(rig,indent=2)+'\n')

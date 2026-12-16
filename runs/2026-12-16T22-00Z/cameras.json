@@ -132,5 +132,14 @@
     "frames": 16,
     "elevation": 13,
     "highElevation": 55
+  },
+  "doors": {
+    "axisX": 0.693,
+    "axisAuthorY": -2.677,
+    "hardwareZ": [
+      0.74,
+      1.57,
+      2.27
+    ]
   }
 }

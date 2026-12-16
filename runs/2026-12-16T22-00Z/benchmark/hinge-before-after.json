@@ -1,0 +1,204 @@
+{
+  "round3": {
+    "sha256": "a198f9f11b5b87d00c015b980f50defd21804c707e424e66ac268525f98272d5",
+    "mountSurface": [
+      {
+        "side": -1,
+        "elevationM": 0.781,
+        "rayOrigin": [
+          -0.7015,
+          0.781,
+          2.656
+        ],
+        "rayDirection": [
+          -1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0035,
+        "paletteInk": "frame"
+      },
+      {
+        "side": -1,
+        "elevationM": 1.611,
+        "rayOrigin": [
+          -0.7015,
+          1.611,
+          2.656
+        ],
+        "rayDirection": [
+          -1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0035,
+        "paletteInk": "frame"
+      },
+      {
+        "side": -1,
+        "elevationM": 2.311,
+        "rayOrigin": [
+          -0.7015,
+          2.311,
+          2.656
+        ],
+        "rayDirection": [
+          -1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0035,
+        "paletteInk": "frame"
+      },
+      {
+        "side": 1,
+        "elevationM": 0.781,
+        "rayOrigin": [
+          0.7015,
+          0.781,
+          2.656
+        ],
+        "rayDirection": [
+          1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0035,
+        "paletteInk": "frame"
+      },
+      {
+        "side": 1,
+        "elevationM": 1.611,
+        "rayOrigin": [
+          0.7015,
+          1.611,
+          2.656
+        ],
+        "rayDirection": [
+          1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0035,
+        "paletteInk": "frame"
+      },
+      {
+        "side": 1,
+        "elevationM": 2.311,
+        "rayOrigin": [
+          0.7015,
+          2.311,
+          2.656
+        ],
+        "rayDirection": [
+          1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0035,
+        "paletteInk": "frame"
+      }
+    ]
+  },
+  "round4": {
+    "sha256": "e959093396d57b54a15f7d410b9e157f76432c6ef5232dda03d8928e82700a42",
+    "mountSurface": [
+      {
+        "side": -1,
+        "elevationM": 0.781,
+        "rayOrigin": [
+          -0.7015,
+          0.781,
+          2.656
+        ],
+        "rayDirection": [
+          -1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0015,
+        "paletteInk": "hinge"
+      },
+      {
+        "side": -1,
+        "elevationM": 1.611,
+        "rayOrigin": [
+          -0.7015,
+          1.611,
+          2.656
+        ],
+        "rayDirection": [
+          -1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0015,
+        "paletteInk": "hinge"
+      },
+      {
+        "side": -1,
+        "elevationM": 2.311,
+        "rayOrigin": [
+          -0.7015,
+          2.311,
+          2.656
+        ],
+        "rayDirection": [
+          -1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0015,
+        "paletteInk": "hinge"
+      },
+      {
+        "side": 1,
+        "elevationM": 0.781,
+        "rayOrigin": [
+          0.7015,
+          0.781,
+          2.656
+        ],
+        "rayDirection": [
+          1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0015,
+        "paletteInk": "hinge"
+      },
+      {
+        "side": 1,
+        "elevationM": 1.611,
+        "rayOrigin": [
+          0.7015,
+          1.611,
+          2.656
+        ],
+        "rayDirection": [
+          1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0015,
+        "paletteInk": "hinge"
+      },
+      {
+        "side": 1,
+        "elevationM": 2.311,
+        "rayOrigin": [
+          0.7015,
+          2.311,
+          2.656
+        ],
+        "rayDirection": [
+          1,
+          0,
+          0
+        ],
+        "firstHitM": 0.0015,
+        "paletteInk": "hinge"
+      }
+    ]
+  }
+}

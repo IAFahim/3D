@@ -2,15 +2,15 @@
   "files": {
     "LOD0": {
       "file": "LOD0.glb",
-      "sha256": "a198f9f11b5b87d00c015b980f50defd21804c707e424e66ac268525f98272d5",
-      "bytes": 575944,
+      "sha256": "e959093396d57b54a15f7d410b9e157f76432c6ef5232dda03d8928e82700a42",
+      "bytes": 690772,
       "texBytes": 21849,
-      "triangles": 7206,
-      "vertices": 14120,
+      "triangles": 9054,
+      "vertices": 17000,
       "materialSlots": 1,
       "drawCalls": 1,
-      "usedPaletteCells": 25,
-      "minimumNormalAlignment": 0.9999998807907104,
+      "usedPaletteCells": 27,
+      "minimumNormalAlignment": 0.9999998211860657,
       "bounds": [
         [
           -4.017000198364258,
@@ -173,7 +173,7 @@
       7.8976,
       12.1579
     ],
-    "sha256": "991f4ea0ac281461514f43a55071c656056bf5d1a3ef4871f8a847e6976c936d"
+    "sha256": "87dccd984f158a1cb9878e61a41968130b5a885aeb9dc59b6918cf2ee72ab18d"
   },
   "transitions": {
     "LOD0-LOD1.png": {
