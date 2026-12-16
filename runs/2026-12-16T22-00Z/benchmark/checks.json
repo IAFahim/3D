@@ -2,14 +2,14 @@
   "files": {
     "LOD0": {
       "file": "LOD0.glb",
-      "sha256": "2980b582d0cc154867b06c0d6ee1b30f39e5e2e718fe088f7a8360b367be99dd",
-      "bytes": 557272,
+      "sha256": "a198f9f11b5b87d00c015b980f50defd21804c707e424e66ac268525f98272d5",
+      "bytes": 575944,
       "texBytes": 21849,
-      "triangles": 6950,
-      "vertices": 13648,
+      "triangles": 7206,
+      "vertices": 14120,
       "materialSlots": 1,
       "drawCalls": 1,
-      "usedPaletteCells": 21,
+      "usedPaletteCells": 25,
       "minimumNormalAlignment": 0.9999998807907104,
       "bounds": [
         [
@@ -26,11 +26,11 @@
     },
     "LOD1": {
       "file": "LOD1.glb",
-      "sha256": "8c1367243645082712385ccffc0a9b52f5fd347ed227b59aa7022e2690859189",
-      "bytes": 143132,
+      "sha256": "d7a22d22bdcbcbd45feddf0991568c56f3fd7669a991c94f33507463b852c664",
+      "bytes": 141444,
       "texBytes": 21849,
-      "triangles": 1628,
-      "vertices": 3032,
+      "triangles": 1616,
+      "vertices": 2984,
       "materialSlots": 1,
       "drawCalls": 1,
       "usedPaletteCells": 12,
@@ -50,7 +50,7 @@
     },
     "LOD2": {
       "file": "LOD2.glb",
-      "sha256": "db790cba3f85b7bf83abdab1e18412771d8f082f1b8215216c917ab56485d464",
+      "sha256": "78446fa0c376eb1db091a4db986cb656b5baa5ad2218825175beb2ccb6ca405c",
       "bytes": 67492,
       "texBytes": 21849,
       "triangles": 622,
@@ -98,10 +98,10 @@
   },
   "orthos": {
     "front": {
-      "iou": 0.978833,
+      "iou": 0.97882,
       "coveragePixels": [
         297749,
-        294757
+        294765
       ],
       "extentPixels": [
         [
@@ -117,13 +117,13 @@
           620
         ]
       ],
-      "meanAbsoluteRGB": 26.586
+      "meanAbsoluteRGB": 20.687
     },
     "right": {
-      "iou": 0.988384,
+      "iou": 0.987779,
       "coveragePixels": [
         201524,
-        199539
+        199419
       ],
       "extentPixels": [
         [
@@ -139,7 +139,7 @@
           620
         ]
       ],
-      "meanAbsoluteRGB": 17.944
+      "meanAbsoluteRGB": 17.5
     },
     "top": {
       "iou": 0.995192,
@@ -161,19 +161,19 @@
           776
         ]
       ],
-      "meanAbsoluteRGB": 13.521
+      "meanAbsoluteRGB": 13.445
     }
   },
   "orbit": {
     "uniqueFrames": 48,
     "stepDegrees": 7.5,
     "durationMs": 4320,
-    "seamDifference": 10.1666,
+    "seamDifference": 10.4868,
     "otherDifferences": [
-      7.601,
-      11.8901
+      7.8976,
+      12.1579
     ],
-    "sha256": "6faa1ecbe64f188dc05ca9ab449d27836088a6797d2a8911a0838872950c1a10"
+    "sha256": "991f4ea0ac281461514f43a55071c656056bf5d1a3ef4871f8a847e6976c936d"
   },
   "transitions": {
     "LOD0-LOD1.png": {
@@ -183,8 +183,8 @@
         {
           "iou": 0.999515,
           "coveragePixels": [
-            65937,
-            65969
+            65926,
+            65958
           ],
           "extentPixels": [
             [
@@ -200,13 +200,13 @@
               350
             ]
           ],
-          "meanAbsoluteRGB": 5.037
+          "meanAbsoluteRGB": 5.59
         },
         {
           "iou": 0.998844,
           "coveragePixels": [
-            75145,
-            75228
+            75143,
+            75226
           ],
           "extentPixels": [
             [
@@ -222,13 +222,13 @@
               356
             ]
           ],
-          "meanAbsoluteRGB": 5.153
+          "meanAbsoluteRGB": 5.594
         },
         {
           "iou": 0.99933,
           "coveragePixels": [
-            59701,
-            59693
+            59699,
+            59691
           ],
           "extentPixels": [
             [
@@ -244,13 +244,13 @@
               344
             ]
           ],
-          "meanAbsoluteRGB": 5.71
+          "meanAbsoluteRGB": 6.124
         },
         {
           "iou": 0.997906,
           "coveragePixels": [
-            70084,
-            70203
+            70082,
+            70201
           ],
           "extentPixels": [
             [
@@ -266,7 +266,7 @@
               357
             ]
           ],
-          "meanAbsoluteRGB": 5.765
+          "meanAbsoluteRGB": 6.234
         },
         {
           "iou": 0.99946,
@@ -288,13 +288,13 @@
               343
             ]
           ],
-          "meanAbsoluteRGB": 6.706
+          "meanAbsoluteRGB": 7.037
         },
         {
           "iou": 0.997921,
           "coveragePixels": [
-            70089,
-            70207
+            70087,
+            70205
           ],
           "extentPixels": [
             [
@@ -310,13 +310,13 @@
               357
             ]
           ],
-          "meanAbsoluteRGB": 4.094
+          "meanAbsoluteRGB": 4.478
         },
         {
           "iou": 0.999364,
           "coveragePixels": [
-            59701,
-            59693
+            59699,
+            59691
           ],
           "extentPixels": [
             [
@@ -332,13 +332,13 @@
               344
             ]
           ],
-          "meanAbsoluteRGB": 4.794
+          "meanAbsoluteRGB": 5.039
         },
         {
           "iou": 0.998937,
           "coveragePixels": [
-            75147,
-            75223
+            75148,
+            75224
           ],
           "extentPixels": [
             [
@@ -354,7 +354,7 @@
               356
             ]
           ],
-          "meanAbsoluteRGB": 5.756
+          "meanAbsoluteRGB": 6.123
         }
       ]
     },
@@ -363,9 +363,9 @@
       "nominalFootprintPixels": 88,
       "samples": [
         {
-          "iou": 0.999605,
+          "iou": 0.999802,
           "coveragePixels": [
-            5064,
+            5063,
             5062
           ],
           "extentPixels": [
@@ -382,7 +382,7 @@
               96
             ]
           ],
-          "meanAbsoluteRGB": 0.648
+          "meanAbsoluteRGB": 0.745
         },
         {
           "iou": 0.994764,
@@ -404,12 +404,12 @@
               97
             ]
           ],
-          "meanAbsoluteRGB": 0.899
+          "meanAbsoluteRGB": 1.02
         },
         {
-          "iou": 0.991398,
+          "iou": 0.991617,
           "coveragePixels": [
-            4534,
+            4533,
             4495
           ],
           "extentPixels": [
@@ -426,7 +426,7 @@
               94
             ]
           ],
-          "meanAbsoluteRGB": 1.307
+          "meanAbsoluteRGB": 1.355
         },
         {
           "iou": 0.993286,
@@ -448,7 +448,7 @@
               98
             ]
           ],
-          "meanAbsoluteRGB": 1.133
+          "meanAbsoluteRGB": 1.26
         },
         {
           "iou": 0.999572,
@@ -470,7 +470,7 @@
               94
             ]
           ],
-          "meanAbsoluteRGB": 0.843
+          "meanAbsoluteRGB": 1.007
         },
         {
           "iou": 0.993286,
@@ -492,12 +492,12 @@
               98
             ]
           ],
-          "meanAbsoluteRGB": 1.192
+          "meanAbsoluteRGB": 1.351
         },
         {
-          "iou": 0.991619,
+          "iou": 0.991838,
           "coveragePixels": [
-            4534,
+            4533,
             4496
           ],
           "extentPixels": [
@@ -514,7 +514,7 @@
               94
             ]
           ],
-          "meanAbsoluteRGB": 1.329
+          "meanAbsoluteRGB": 1.402
         },
         {
           "iou": 0.994592,
@@ -536,7 +536,7 @@
               97
             ]
           ],
-          "meanAbsoluteRGB": 0.973
+          "meanAbsoluteRGB": 1.113
         }
       ]
     },
@@ -564,7 +564,7 @@
               16
             ]
           ],
-          "meanAbsoluteRGB": 2.908
+          "meanAbsoluteRGB": 2.996
         },
         {
           "iou": 1.0,
@@ -586,7 +586,7 @@
               17
             ]
           ],
-          "meanAbsoluteRGB": 4.163
+          "meanAbsoluteRGB": 4.081
         },
         {
           "iou": 0.985915,
@@ -608,7 +608,7 @@
               16
             ]
           ],
-          "meanAbsoluteRGB": 4.84
+          "meanAbsoluteRGB": 4.871
         },
         {
           "iou": 0.976608,
@@ -630,7 +630,7 @@
               17
             ]
           ],
-          "meanAbsoluteRGB": 4.459
+          "meanAbsoluteRGB": 4.373
         },
         {
           "iou": 0.973333,
@@ -652,7 +652,7 @@
               16
             ]
           ],
-          "meanAbsoluteRGB": 1.806
+          "meanAbsoluteRGB": 1.774
         },
         {
           "iou": 0.982456,
@@ -674,7 +674,7 @@
               17
             ]
           ],
-          "meanAbsoluteRGB": 2.427
+          "meanAbsoluteRGB": 2.373
         },
         {
           "iou": 0.985915,
@@ -696,7 +696,7 @@
               16
             ]
           ],
-          "meanAbsoluteRGB": 3.357
+          "meanAbsoluteRGB": 3.262
         },
         {
           "iou": 1.0,
@@ -718,7 +718,7 @@
               17
             ]
           ],
-          "meanAbsoluteRGB": 4.216
+          "meanAbsoluteRGB": 4.062
         }
       ]
     }
@@ -726,64 +726,64 @@
   "sweeps": {
     "LOD0-LOD1": {
       "consecutiveMeanAbsoluteRGB": [
-        4.164729641591426,
-        4.789758127254297,
-        3.952552708298954,
-        4.4956269596171525,
-        4.397854342000833,
-        3.5822214102171195,
-        4.054503877979207,
-        4.00622951979066,
-        3.237385762669244,
-        3.668147921135969,
-        3.6998396944765317,
-        2.9780562169468086,
-        3.4073587307574438,
-        3.4703650879715853,
-        2.7820964662061813,
-        3.204493662431143
+        4.471135183133344,
+        5.104644538217937,
+        4.23640546296078,
+        4.849515154372647,
+        4.682044995560165,
+        3.831569186763793,
+        4.34808694217214,
+        4.252879998742702,
+        3.450281713383154,
+        3.9273812049631847,
+        3.919554523523264,
+        3.1701772790494824,
+        3.6534375319235877,
+        3.6735091193411757,
+        2.965249455825613,
+        3.4494330370824393
       ],
       "method": "Smoothstep, filtered coverage; screen size +/-8%; azimuth 45"
     },
     "LOD1-LOD2": {
       "consecutiveMeanAbsoluteRGB": [
-        1.6972255892255892,
-        1.5178047138047137,
-        2.1828013468013467,
-        1.6238114478114478,
-        2.14826936026936,
-        1.4595690235690235,
-        1.553925925925926,
-        2.066222222222222,
-        1.3968888888888888,
-        1.4634478114478116,
-        1.9356632996632996,
-        1.4386666666666668,
-        1.326141414141414,
-        1.8944915824915824,
-        1.3845117845117845,
-        1.3040942760942762
+        1.7571851851851852,
+        1.621912457912458,
+        2.2984915824915824,
+        1.6844713804713805,
+        2.258895622895623,
+        1.5620875420875422,
+        1.6082154882154882,
+        2.172794612794613,
+        1.4971717171717172,
+        1.5219124579124579,
+        2.0373872053872053,
+        1.4897508417508418,
+        1.4246599326599327,
+        1.9926599326599326,
+        1.4399595959595959,
+        1.396121212121212
       ],
       "method": "Smoothstep, filtered coverage; screen size +/-8%; azimuth 45"
     },
     "LOD2-impostor": {
       "consecutiveMeanAbsoluteRGB": [
-        0.0057777777777777775,
+        0.00602020202020202,
         0.0,
-        0.21563636363636363,
-        0.001723905723905724,
-        0.0023434343434343436,
-        0.0023703703703703703,
-        0.1528754208754209,
-        0.002249158249158249,
-        0.003461279461279461,
-        0.003865319865319865,
-        0.0017912457912457912,
-        0.187973063973064,
-        0.0014141414141414141,
-        0.00026936026936026934,
-        2.6936026936026937e-05,
-        0.13226936026936026
+        0.22373063973063972,
+        0.0017104377104377104,
+        0.0022087542087542086,
+        0.0023973063973063975,
+        0.15806060606060607,
+        0.002047138047138047,
+        0.0032996632996633,
+        0.0037575757575757577,
+        0.0017777777777777779,
+        0.1942222222222222,
+        0.0015084175084175084,
+        0.0002828282828282828,
+        0.0,
+        0.13640404040404042
       ],
       "method": "Smoothstep, filtered coverage; screen size +/-8%; azimuth 45"
     }
@@ -810,7 +810,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 8.341
+        "meanAbsoluteRGB": 8.314
       },
       {
         "iou": 0.983516,
@@ -832,7 +832,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 9.996
+        "meanAbsoluteRGB": 10.128
       },
       {
         "iou": 0.960894,
@@ -854,7 +854,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 9.533
+        "meanAbsoluteRGB": 9.494
       },
       {
         "iou": 0.949686,
@@ -876,7 +876,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 9.053
+        "meanAbsoluteRGB": 9.333
       },
       {
         "iou": 0.935065,
@@ -898,7 +898,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 9.521
+        "meanAbsoluteRGB": 10.144
       },
       {
         "iou": 0.952381,
@@ -920,7 +920,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 7.906
+        "meanAbsoluteRGB": 8.454
       },
       {
         "iou": 0.982249,
@@ -942,7 +942,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 10.498
+        "meanAbsoluteRGB": 11.129
       },
       {
         "iou": 0.95092,
@@ -964,7 +964,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 6.159
+        "meanAbsoluteRGB": 6.931
       },
       {
         "iou": 0.95092,
@@ -986,7 +986,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 5.445
+        "meanAbsoluteRGB": 6.219
       },
       {
         "iou": 0.982249,
@@ -1008,7 +1008,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 5.5
+        "meanAbsoluteRGB": 6.1
       },
       {
         "iou": 0.952381,
@@ -1030,7 +1030,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 7.287
+        "meanAbsoluteRGB": 7.885
       },
       {
         "iou": 0.935065,
@@ -1052,7 +1052,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 9.683
+        "meanAbsoluteRGB": 10.343
       },
       {
         "iou": 0.955975,
@@ -1074,7 +1074,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 8.711
+        "meanAbsoluteRGB": 8.956
       },
       {
         "iou": 0.960894,
@@ -1096,7 +1096,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 10.797
+        "meanAbsoluteRGB": 10.744
       },
       {
         "iou": 0.983516,
@@ -1118,7 +1118,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 9.851
+        "meanAbsoluteRGB": 9.901
       },
       {
         "iou": 0.966102,
@@ -1140,7 +1140,7 @@
             16
           ]
         ],
-        "meanAbsoluteRGB": 8.096
+        "meanAbsoluteRGB": 8.097
       }
     ],
     "high": [
@@ -1164,7 +1164,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 6.792
+        "meanAbsoluteRGB": 6.988
       },
       {
         "iou": 0.930502,
@@ -1186,7 +1186,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 9.3
+        "meanAbsoluteRGB": 9.43
       },
       {
         "iou": 0.935361,
@@ -1208,7 +1208,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 10.442
+        "meanAbsoluteRGB": 10.528
       },
       {
         "iou": 0.927711,
@@ -1230,7 +1230,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 9.426
+        "meanAbsoluteRGB": 9.584
       },
       {
         "iou": 0.930328,
@@ -1252,7 +1252,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 8.552
+        "meanAbsoluteRGB": 8.759
       },
       {
         "iou": 0.943089,
@@ -1274,7 +1274,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 8.323
+        "meanAbsoluteRGB": 8.369
       },
       {
         "iou": 0.942623,
@@ -1296,7 +1296,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 7.706
+        "meanAbsoluteRGB": 7.935
       },
       {
         "iou": 0.939914,
@@ -1318,7 +1318,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 6.76
+        "meanAbsoluteRGB": 7.373
       },
       {
         "iou": 0.939914,
@@ -1340,7 +1340,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 6.706
+        "meanAbsoluteRGB": 7.426
       },
       {
         "iou": 0.942623,
@@ -1362,7 +1362,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 7.029
+        "meanAbsoluteRGB": 7.658
       },
       {
         "iou": 0.943089,
@@ -1384,7 +1384,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 7.432
+        "meanAbsoluteRGB": 7.727
       },
       {
         "iou": 0.934156,
@@ -1406,7 +1406,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 6.761
+        "meanAbsoluteRGB": 7.082
       },
       {
         "iou": 0.924,
@@ -1428,7 +1428,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 6.017
+        "meanAbsoluteRGB": 6.24
       },
       {
         "iou": 0.935361,
@@ -1450,7 +1450,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 6.141
+        "meanAbsoluteRGB": 6.396
       },
       {
         "iou": 0.930502,
@@ -1472,7 +1472,7 @@
             20
           ]
         ],
-        "meanAbsoluteRGB": 6.916
+        "meanAbsoluteRGB": 7.01
       },
       {
         "iou": 0.928,
@@ -1494,7 +1494,7 @@
             19
           ]
         ],
-        "meanAbsoluteRGB": 6.083
+        "meanAbsoluteRGB": 6.227
       }
     ],
     "overhead": {
@@ -1517,7 +1517,7 @@
           19
         ]
       ],
-      "meanAbsoluteRGB": 2.751
+      "meanAbsoluteRGB": 2.925
     }
   }
 }

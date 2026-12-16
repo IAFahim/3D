@@ -13,10 +13,10 @@ def canopy(y):return 3.35+(y+D)*.455/1.725
 
 def palette(m):
     for key,c in dict(cement='a39989',cap='b7ae9c',post='c0b8a6',edge='948774',
-        mortar='9a816e',terra='ad684b',red='a75b3c',deep='965336',fired='af7353',
-        bond='a46445',green='2b4f37',ivy='284833',leaf='2c4e36',rib='325438',
-        timber='814925',frame='995c34',shade='442610',slat='a26238',dark='693a1d',
-        panel='89502c',strip='824927',rafter='694729',iron='463d30').items():
+        mortar='ad9177',terra='c27b56',red='b66a49',deep='a76141',fired='c6835c',
+        bond='b77551',green='2b4f37',ivy='284833',leaf='2c4e36',rib='325438',
+        timber='a25c33',frame='ae6a3d',shade='4e2c17',slat='b07146',dark='703b24',
+        panel='a5673c',strip='95512c',slatLight='c4854f',slatDusk='985a37',slatEdge='d39965',pocket='53351f',pull='846547',rafter='694729',iron='463d30').items():
         m.tint(key,c)
     for key,c in dict(roof='686e74',tin='6b7178',zinc='5d636a',fold='7a8087',white='7b838c',light='878e97',medium='777e87',nut='a89776').items():
         m.tint(key,c,True)
@@ -99,7 +99,7 @@ class Wall:
                 z=SILL+.065+i*pitch
                 for a,c in [(l+.067,u-.033),(u+.033,r-.067)]:
                     p=self.p
-                    self.m.prism([p(a,-.048,z),p(c,-.048,z),p(c,.045,z+pitch*.91),p(a,.045,z+pitch*.91)],(0,0,.019),'slat')
+                    self.m.prism([p(a,-.048,z),p(c,-.048,z),p(c,.045,z+pitch*.91),p(a,.045,z+pitch*.91)],(0,0,.019),['slat','slatLight','slat','slatDusk'][(i+(a>=u))%4],{0:'slatEdge'})
         else:
             for a,c in [(l+.07,u-.036),(u+.036,r-.07)]:
                 b(a,c,-.021,.026,SILL+.065,HEAD-.07,'panel')
@@ -115,11 +115,28 @@ class Wall:
         b(-.79,-.705,-.067,.14,FLOOR,HEAD+.055,'frame')
         b(.705,.79,-.067,.14,FLOOR,HEAD+.055,'frame')
         b(-.705,.705,-.067,.14,HEAD-.025,HEAD+.055,'frame')
+        if not self.lod:
+            self.m.part('Frame-side hinge mates')
+            for s in [-1,1]:
+                a,c=sorted((s*JAMB,s*(JAMB+.024)))
+                for z in [.74,1.57,2.27]:
+                    # Interleaved fixed hinge ears are vertically separated
+                    # from the rotating tongue. The pin center is on the jamb.
+                    for zl,zh in [(z,z+.018),(z+.072,z+.090)]:
+                        b(a,c,.015,.035,zl,zh,'iron')
         for s in (-1,1):
             self.m.part('Door leaf L' if s<0 else 'Door leaf R')
             a,c=sorted((s*(JAMB-.007),s*LEAF_GAP))
-            b(a,c,-.033,.013,FLOOR+.006,HEAD-.026,'timber')
+            bottom,top=FLOOR+.006,HEAD-.026
             if self.lod==0:
+                l,r=sorted((s*.070,s*.166)); zl,zh=1.36,1.53
+                b(a,c,-.033,-.017,bottom,top,'timber')
+                for u,v in [(a,l),(r,c)]:b(u,v,-.017,.013,bottom,top,'timber')
+                b(l,r,-.017,.013,bottom,zl,'panel')
+                b(l,r,-.017,.013,zh,top,'panel')
+                self.panel(r,l,-.016,zl,zh,'pocket')
+                b(l,r,.003,.013,1.491,1.511,'pull')
+
                 for x,y in [(a+(.012 if s>0 else 0),a+.083),(c-.083,c-(.012 if s<0 else 0))]:
                     b(x,y,-.057,-.033,FLOOR+.006,HEAD-.026,'panel')
                 for z in (FLOOR+.006,1.44,HEAD-.143):
@@ -132,7 +149,9 @@ class Wall:
                     b(s*.073-.023,s*.073+.023,-.09,-.055,z,z+.036,'nut')
                 b(s*.073-.013,s*.073+.013,-.116,-.09,1.39,1.606,'iron')
                 for z in [.74,1.57,2.27]:
-                    b(*sorted((s*(JAMB-.018),s*(JAMB-.006))),.011,.021,z,z+.09,'iron')
+                    b(*sorted((s*(JAMB-.030),s*JAMB)),.011,HINGE_IN,z+.019,z+.071,'iron')
+            else:
+                b(a,c,-.033,.013,bottom,top,'timber')
     def make(self):
         self.m.part(['Veranda wall','East gable','Courtyard wall','West gable'][self.side])
         l=-self.limit+(0 if self.long else self.t)
@@ -166,6 +185,21 @@ class Wall:
                 for u in [l,r]:
                     self.b(u-.024,u+.024,-.036,.017,SILL,top(u),'leaf')
 
+def support(m,x0,x1,ys,setback,depth):
+    low=[];high=[]
+    for y in ys:
+        top=height(y)-setback
+        low.append(((x0,y,top-depth),(x1,y,top-depth)))
+        high.append(((x0,y,top),(x1,y,top)))
+    m.face([*low[0],*high[0][::-1]],'rafter')
+    m.face([*high[-1],*low[-1][::-1]],'rafter')
+    for a in range(len(ys)-1):
+        b=a+1
+        m.face([*low[b],*low[a][::-1]],'rafter')
+        m.face([*high[a],*high[b][::-1]],'rafter')
+        m.face([low[a][0],high[a][0],high[b][0],low[b][0]],'rafter')
+        m.face([high[a][1],low[a][1],low[b][1],high[b][1]],'rafter')
+
 def porch_beam(m):
     y0,y1=FRONT-.085,FRONT+.085
     m.prism([(-3.81,y0,2.72),(-3.81,y1,2.72),(-3.81,y1,canopy(y1)-.055),
@@ -183,12 +217,14 @@ def roof(m,lod):
         box(-3.81,3.81,-D-.10,-D,3.135,3.23,'rafter')
         for x in POSTS+[0.]:
             m.beam((x,FRONT-.10,canopy(FRONT-.10)-.098),(x,-D,canopy(-D)-.098),.085,.088,'rafter')
+        # Bearing plate is behind the siding. Front rafter tails are stopped
+        # before the lower canopy; the upper skin still overhangs the full width.
+        m.part('Main gable rafters, trimmed above separate veranda')
         for x in [-3.89,-1.80,0.,1.80,3.89]:
-            for sign in (-1,1):
-                m.beam((x,0,RIDGE-.11),(x,sign*2.935,height(2.935)-.11),.075,.117,'rafter')
-        for y in (-2.71,-1.35,0,1.35,2.71):
-            z=height(y)
-            box(-3.96,3.96,y-.048,y+.048,z-.19,z-.067,'rafter')
+            support(m,x-.039,x+.039,[-2.69,0.,2.935],.054,.100)
+        m.part('Main gable purlins, all behind canopy plane')
+        for y in (-2.623,-1.35,0.,1.35,2.623):
+            support(m,-3.96,3.96,([-.066,0.,.066] if y==0 else [y-.048,y+.048]),.154,.075)
     m.part('Folded zinc: main pitches and lean-to')
     for y0,y1,h0,h1,w in ROOF:
         lean=y1==-D
@@ -251,7 +287,7 @@ if __name__=='__main__':
         illumination=dict(sky=[.54,.57,.6],lights=[
           dict(directionToLight=[-5,-3,8],angle=17,energy=1.65,color=[1,.90,.79]),
           dict(directionToLight=[5,2,4],angle=30,energy=.79,color=[.84,.92,1]),
-          dict(directionToLight=[1,-10,1],angle=35,energy=.63,color=[1,.89,.74])]),
+          dict(directionToLight=[1,-10,1],angle=42,energy=1.20,color=[1,.92,.82])]),
         orthographic={},orbit=dict(target=[0,-.83,2.13],span=12.0,size=[464,336],frames=48,elevation=18),
         impostor=dict(target=[0,-.83,2.13],span=12.,size=[256,256],frames=16,elevation=13,highElevation=55))
     for name,eye,target in [('front',[0,-22,2.40],[0,0,2.40]),('right',[22,-1.13,2.4],[0,-1.13,2.4]),('top',[0,-1.13,22],[0,-1.13,0])]:

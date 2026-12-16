@@ -133,3 +133,11 @@ if 'shell' in jobs:
     bmesh.ops.delete(bm,geom=list(bm.faces)[cut:],context='FACES')
     bm.to_mesh(obj.data);bm.free()
     shot(s,(7,-12,17),(0,-.82,1.85),12.4,720,620,base/'render'/'shell.png',48)
+
+if 'pulls' in jobs:
+    # An interior inspection fill shows the recess depth without affecting the matched views.
+    s=scene_for('LOD0')
+    bpy.ops.object.light_add(type='AREA',location=(.12,-.38,2.43))
+    area=bpy.context.object;area.data.energy=105;area.data.shape='DISK';area.data.size=1.1
+    area.rotation_euler=(Vector((0,-2.69,1.50))-area.location).to_track_quat('-Z','Y').to_euler()
+    shot(s,(.19,-.14,1.62),(0,-2.69,1.47),1.83,640,480,base/'render'/'pulls.png',56)

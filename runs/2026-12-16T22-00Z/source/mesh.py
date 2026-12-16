@@ -75,14 +75,14 @@ class Mesh:
             vi.append(idx)
         for i in range(1,len(p)-1):
             self.indices.extend((vi[0],vi[i],vi[i+1]))
-    def prism(self,poly,offset,m):
+    def prism(self,poly,offset,m,edge_ink=None):
         p=np.array(poly,float); off=np.array(offset,float)
         if np.dot(np.cross(p[1]-p[0],p[2]-p[0]),off)<0:p=p[::-1]
         q=p+off
         self.face(p[::-1],m); self.face(q,m)
         for i in range(len(p)):
             j=(i+1)%len(p)
-            self.face([p[i],p[j],q[j],q[i]],m)
+            self.face([p[i],p[j],q[j],q[i]],edge_ink.get(i,m) if edge_ink else m)
     def box(self,x0,x1,y0,y1,z0,z1,m):
         assert x1>x0 and y1>y0 and z1>z0,(x0,x1,y0,y1,z0,z1,m)
         self.prism([(x0,y0,z0),(x1,y0,z0),(x1,y1,z0),(x0,y1,z0)],(0,0,z1-z0),m)
@@ -94,7 +94,7 @@ class Mesh:
     def ribbon(self,p,q,m,close=False):
         for i in range(len(p) if close else len(p)-1):
             j=(i+1)%len(p)
-            self.face([p[i],p[j],q[j],q[i]],m)
+            self.face([p[i],p[j],q[j],q[i]],edge_ink.get(i,m) if edge_ink else m)
     def write(self,name):
         blob=bytearray()
         doc={'asset':{'version':'2.0','generator':'Delta / 3D Workshop'},'scene':0,

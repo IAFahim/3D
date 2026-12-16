@@ -1,6 +1,6 @@
 # Delta · Four-post do-chala
 
-**16 December 2026 · 22:00 UTC · Round 2 candidate** · An invented coastal Bangladesh homestead study, not a survey or a construction drawing.
+**16 December 2026 · 22:00 UTC · Round 3 candidate** · An invented coastal Bangladesh homestead study, not a survey or a construction drawing.
 
 ![48 rendered views around the finished shell](orbit.gif)
 
@@ -14,9 +14,9 @@
 | Right | ![Generated right](reference/right.png) | ![Rendered right](render/right.png) |
 | Top | ![Generated roof](reference/top.png) | ![Rendered roof](render/top.png) |
 
-All six panels are transparent 810 × 810 PNGs. Each model view is a direct Blender Cycles import of the same textured GLB at 90 px/m. The [Round 2 triptych](reference/raw/ortho-sheet.png) was generated with the Round 1 model elevations as visual guidance. It is generated art, not an independent survey, a reused model render, or a texture on the GLB. [Registration](source/register.py) finds one uniform scale and XY translation per panel, with no separate X/Y scaling or local warps. [Every annotated landmark and fit residual](benchmark/registration.json) is retained.
+All three reference and three matched render panels are transparent 810 × 810 PNGs. Each model view is a direct Blender Cycles import of the same textured GLB at 90 px/m. The [Round 2 triptych](reference/raw/ortho-sheet.png) was generated with the Round 1 model elevations as visual guidance. It is generated art, not an independent survey, a reused model render, or a texture on the GLB. [Registration](source/register.py) finds one uniform scale and XY translation per panel, with no separate X/Y scaling or local warps. [Every annotated landmark and fit residual](benchmark/registration.json) is retained.
 
-The triptych front is retained; the [right](reference/raw/right.png) and [top](reference/raw/top.png) were independently regenerated with their own matching Round 1 model view as conditioning to remove composition drift from the strip. They are not the render files. At 50% alpha, intersection/union is 97.88% front (4.28 px landmark RMS), 98.84% right (2.43 px landmark RMS), 99.52% top (0.76 px landmark RMS). These are alignment measurements, not a claim of identical color or construction details. The reference artwork has fine zinc patina, wood grain and masonry variation; the game mesh represents the same material families with real folded panels, timber framing and brick courses but an intentionally restrained texture palette. The rear and left elevations are plausible design inferences.
+The triptych front is retained; the [right](reference/raw/right.png) and [top](reference/raw/top.png) were independently regenerated with their own matching Round 1 model view as conditioning to remove composition drift from the strip. They are not the render files. At 50% alpha, intersection/union is 97.88% front (4.28 px landmark RMS), 98.78% right (2.43 px landmark RMS), 99.52% top (0.76 px landmark RMS). These are alignment measurements, not a claim of identical color or construction details. The reference artwork has fine zinc patina, wood grain and masonry variation; the game mesh represents the same material families with real folded panels, timber framing and brick courses but an intentionally restrained texture palette. The rear and left elevations are plausible design inferences. In the [same front image windows](benchmark/front-material-study.json), average sRGB improved from 96/58/37 to 133/80/51 for the door (reference 141/86/52) and from 132/84/62 to 164/108/79 for masonry (reference 185/116/82). Louver red-channel standard deviation rose from 13.20 to 22.93 (reference 39.42). The gains come from front fill, restrained warmer atlas tints and lit slat lips, not photo-based material replacement.
 
 ## How it fits together
 
@@ -26,7 +26,11 @@ The 7.20 × 5.40 m room sits on a 0.51 m plinth. Three 170 mm rises and 300 mm t
 
 The gable sheds to front and rear. At the front it overlaps the lower pitch by 0.29 m; the lean-to falls 455 mm over 1.725 m, spilling past the posts. These are drip edges, not concealed gutters. The twin doors are shown shut in the static asset and open in the cutaway. For animation, split the index groups “Door leaf L” and “Door leaf R” into independent nodes; rotate inwards from the GLB-space pivots (±0.705, 0.51, 2.677) around ±Y. Transform the corresponding collider groups together with the leaves. The interior is intentionally unfurnished.
 
-[Triangle probes](benchmark/physical-probes.json) close the two gables and find the same 2.720 m veranda-beam underside in visual and collision meshes. Relative to each hinge, the farthest vertex radius leaves 2.265 mm center-plane clearance per leaf over the entire 0–90° swing; all vertices remain on the roomward side of the jamb by at least 2.000 mm visually. At full open, 48 longitudinal probes verify a 1.08 m clear central corridor up to 1.99 m above the floor; the same rays hit the shut leaves. These checks do not certify construction, flood elevation or cyclone resistance.
+[Triangle probes](benchmark/physical-probes.json) close the two gables and find the same 2.720 m veranda-beam underside in visual and collision meshes. Relative to each hinge, the farthest vertex radius leaves 2.265 mm center-plane clearance per leaf over the entire 0–90° swing; all swept vertices stay within the opening or on the hinge axis, with no jamb penetration. At full open, 48 longitudinal probes verify a 1.08 m clear central corridor up to 1.99 m above the floor; the same rays hit the shut leaves. These checks do not certify construction, flood elevation or cyclone resistance.
+
+The main rafter tails stop 10 mm behind the plan extent of the lean-to and the front purlin stops 29 mm behind it. Both bear on the inboard wall plate; the main roof continues over them. Their greatest GLB Z coordinates are 2.690 m and 2.671 m versus the lean-to’s minimum Z of 2.700 m; disjoint Z intervals rule out the previously reported timber intrusion. The fixed jamb-side hinge ears reach the same pivot as the rotating tabs, with 1 mm axial separation and no blocked sweep.
+
+[Inside door pulls](render/pulls.png) are genuinely recessed into both leaves: each pocket is 96 × 170 mm, 29 mm deep below the reveal, with 19 mm clear behind its flush grip. The sightline test samples the pocket, handle and leaf face on both sides. The cutaway opens both leaves using their actual GLB groups. Front reference stair nosings are painted roughly 188–194 px wide while the plan reads about 182 px; retention of the 2.0 m stair (180 px at this camera scale, 182 px at the noses) respects that plan and the verified unobstructed approach rather than adding a flare just to match the front artwork.
 
 Architecture references: [Banglapedia, Rural Architecture](https://en.banglapedia.org/index.php?title=Architecture,_Rural) and [Standard guideline for rural housing in disaster-prone areas of Bangladesh, p. 65](https://www.hbrcbd.org/wp-content/uploads/2023/12/standard_guideline_for_rural_housing_in_disaster_prone_areas_bangladesh1.compressed_0.pdf). The raised base, tin, masonry and open veranda inform the study; proportions and color choices are specific to this design.
 
@@ -34,8 +38,8 @@ Architecture references: [Banglapedia, Rural Architecture](https://en.banglapedi
 
 | Asset | Triangles | Vertices | Material slots | Embedded texture bytes | GLB bytes | Draws per batch |
 |---|---:|---:|---:|---:|---:|---:|
-| LOD0 | 6,950 | 13,648 | 1 | 21,849 | 557,272 | 1 |
-| LOD1 | 1,628 | 3,032 | 1 | 21,849 | 143,132 | 1 |
+| LOD0 | 7,206 | 14,120 | 1 | 21,849 | 575,944 | 1 |
+| LOD1 | 1,616 | 2,984 | 1 | 21,849 | 141,444 | 1 |
 | LOD2 | 622 | 1,100 | 1 | 21,849 | 67,492 | 1 |
 | Collision | 344 | 600 | 0 | 0 | 17,508 | 0 |
 
@@ -45,34 +49,34 @@ Use longest projected footprint as a starting size rule. At 320 px simplify the 
 
 [320 px](benchmark/LOD0-LOD1.png) · [88 px](benchmark/LOD1-LOD2.png) · [16 px](benchmark/LOD2-impostor.png) · [Filtered switch preview](benchmark/switch.gif) · [13° yaw midpoints](benchmark/impostor-azimuth-mid.png) · [55° yaw midpoints](benchmark/impostor-azimuth-high.png) · [Top-view pair](benchmark/impostor-overhead.png)
 
-The pair strips show the closer representation above the cheaper one. Minimum silhouette IoU across eight directions was 99.79%, 99.14% and 97.33%. The switch animation uses premultiplied smoothstep blending across ±8% of each size threshold at 45°; the three panes show all thresholds simultaneously. In the independent yaw midpoint renders, blending adjacent cards retained ≥93.51% silhouette at 13° and ≥92.40% at 55°; the 90° comparison found exactly 218 covered pixels in both representations at 16 px, with mean absolute RGB difference of 2.751 on a 0–255 scale. Edges can soften slightly during the blend. These are offline transition tests, not engine integration. The fixed benchmark below deliberately leaves forced LOD0 unfiltered at every distance.
+The pair strips show the closer representation above the cheaper one. Minimum silhouette IoU across eight directions was 99.79%, 99.16% and 97.33%. The switch animation uses premultiplied smoothstep blending across ±8% of each size threshold at 45°; the three panes show all thresholds simultaneously. In the independent yaw midpoint renders, blending adjacent cards retained ≥93.51% silhouette at 13° and ≥92.40% at 55°; the 90° comparison found exactly 218 covered pixels in both representations at 16 px, with mean absolute RGB difference of 2.925 on a 0–255 scale. Edges can soften slightly during the blend. These are offline transition tests, not engine integration. The fixed benchmark below deliberately leaves forced LOD0 unfiltered at every distance.
 
 ## 1,024-instance render fixture
 
 | Mode | Load | First | Static median / p95 / max | Moving median / p95 / max | Encode |
 |---|---:|---:|---:|---:|---:|
-| [Forced LOD0](benchmark/forced.png) | 190.30 | 543.28 | 309.72 / 326.71 / 333.72 | 466.95 / 550.52 / 581.43 | 69.62 |
-| [Automatic LOD2](benchmark/auto.png) | 45.83 | 91.42 | 44.52 / 47.24 / 47.77 | 52.48 / 58.96 / 59.64 | 55.96 |
+| [Forced LOD0](benchmark/forced.png) | 196.80 | 595.18 | 300.03 / 317.03 / 320.26 | 407.39 / 489.24 / 502.35 | 62.74 |
+| [Automatic LOD2](benchmark/auto.png) | 76.98 | 99.98 | 35.70 / 42.64 / 43.40 | 50.07 / 84.86 / 100.49 | 57.01 |
 
 All times are **milliseconds**. Each mode uses a fresh offscreen EGL context, one uncached first frame, ten fixed views, then ten moving views. Timed from camera setup and clear to synchronous, complete RGBA readback and finish, excluding startup and encoding. All 42 frames met 1,000 ms here. This is one repeated asset, **not** real-time FPS, a mixed district, or a performance guarantee for other hardware. LOD1 is one primitive but was not selected in this fixed camera benchmark.
 
 - AMD EPYC 9V74, Linux x86-64, five llvmpipe software threads, LLVM 19.1.7, Mesa 25.0.7-2+deb13u1, OpenGL ES 3.2. RGBA8, depth24, one sample, back-face culling, nearest palette filtering, direct sun and hemispherical fill, no shadows or postprocessing. [Actual runtime and shaders](source/benchmark.py).
-- 1920 × 1080 overhead orthographic, 310.688 m vertical span, 32 × 32 cells on 9.5 m centers, all in view. GLB scene bounds (−151.267, 0, −150.258) to (151.267, 4.784, 152.514) m. All 1,024 cells had at least 696 covered pixels. Each instance spans 28.75 px. One real indexed instanced draw per frame, 7,116,800 triangles forced or 636,928 automatic. No billboards used in these timings.
-- [Every timing, driver, input hash and count](benchmark/timings.json) · [Mesh, camera-pair, orbit and transition checks](benchmark/checks.json). The orbit advances 7.5° × 48, 4.32 s, no duplicate final frame. Decoded seam difference is 10.17/255 versus 7.60–11.89 for the other frame steps.
+- 1920 × 1080 overhead orthographic, 310.688 m vertical span, 32 × 32 cells on 9.5 m centers, all in view. GLB scene bounds (−151.267, 0, −150.258) to (151.267, 4.784, 152.514) m. All 1,024 cells had at least 696 covered pixels. Each instance spans 28.75 px. One real indexed instanced draw per frame, 7,378,944 triangles forced or 636,928 automatic. No billboards used in these timings.
+- [Every timing, driver, input hash and count](benchmark/timings.json) · [Mesh, camera-pair, orbit and transition checks](benchmark/checks.json). The orbit advances 7.5° × 48, 4.32 s, no duplicate final frame. The measured seam and frame differences are recorded in the checks JSON.
 
 ## Rebuild
 
-From this dated directory in a checkout with the three unmodified repository-root PixPal maps. Python 3.12, NumPy 2.3.5, Pillow, Blender 4.3.2 with glTF importer, EGL and GLES3. The existing generated panels are inputs, not outputs of the renderer. The optional registration script checks the source PNG digests and retains the raw originals. The building source is parametric Python; no proprietary editor or external texture URLs are required.
+From this dated directory in a checkout with the three unmodified repository-root PixPal maps. Python 3.12, NumPy 2.3.5, Pillow, Blender 4.3.2 with glTF importer, ImageMagick 7 for uniform registration, EGL and GLES3. The existing generated panels are inputs, not outputs of the renderer. The optional registration script checks the source PNG digests and retains the raw originals. The building source is parametric Python; no proprietary editor or external texture URLs are required.
 
 ~~~sh
 python -B source/build.py
 python -B source/register.py --true-top --true-right
 python -B source/probes.py
-blender -b -t 6 --factory-startup --python-exit-code 1 -P source/render.py -- checks ortho billboard orbit lod shell
+blender -b -t 6 --factory-startup --python-exit-code 1 -P source/render.py -- checks ortho billboard orbit lod shell pulls
 LP_NUM_THREADS=5 LIBGL_ALWAYS_SOFTWARE=1 MESA_SHADER_CACHE_DISABLE=true python -B source/benchmark.py
 python -B source/verify.py
 ~~~
 
-Run in a copy to retain the recorded timings. Set DELTA_INTERMEDIATES to an absolute scratch path before the render and verification commands to keep working frames outside the checkout. Model generation checks all three map digests; verification inspects triangle winding, UV centers, texture bytes, alpha, GLB hashes against timed inputs, the decoded GIF loop and 24 LOD comparisons.
+Run in a copy to retain the recorded timings. Set DELTA_INTERMEDIATES to an absolute scratch path before the render and verification commands to keep working frames outside the checkout. The optional same-region color comparison takes the [Round 2 front render](https://github.com/IAFahim/3D/blob/f6991abb36f50044d5f4163142740fe279b83568/runs/2026-12-16T22-00Z/render/front.png) as input to source/material_study.py. Model generation checks all three map digests; verification inspects triangle winding, UV centers, texture bytes, alpha, GLB hashes against timed inputs, the decoded GIF loop and 24 LOD comparisons.
 
 [Starting brief](https://github.com/IAFahim/3D/blob/4f155c11d0af9709de082ca6cf0f758f8acb7642/README.md) · [1,024-instance amendment applied to this run](https://github.com/IAFahim/3D/blob/84fea4320adf0e4c8533ee1b7838e1799faa6325/README.md)

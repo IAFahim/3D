@@ -19,12 +19,12 @@
       {
         "name": "Door leaf L",
         "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceM": 0.0019999008178710476
+        "guaranteedJambClearanceExceptHingeContactM": 1.6689300497141346e-08
       },
       {
         "name": "Door leaf R",
         "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceM": 0.0019999008178710476
+        "guaranteedJambClearanceExceptHingeContactM": 1.6689300497141346e-08
       }
     ],
     "closedVsOpenLongitudinalRays": [
@@ -316,6 +316,28 @@
         1.473,
         6.79
       ]
+    ],
+    "mainTimberSeparationAlongGLBZ_M": {
+      "Main gable rafters, trimmed above separate veranda": 0.009999942779541193,
+      "Main gable purlins, all behind canopy plane": 0.028999996185302912
+    },
+    "recessedInsidePulls": [
+      {
+        "leafSign": -1,
+        "pocketDepthM": 0.029,
+        "barThicknessM": 0.01,
+        "pocketWidthM": 0.096,
+        "pocketHeightM": 0.17,
+        "clearanceBehindGripM": 0.019
+      },
+      {
+        "leafSign": 1,
+        "pocketDepthM": 0.029,
+        "barThicknessM": 0.01,
+        "pocketWidthM": 0.096,
+        "pocketHeightM": 0.17,
+        "clearanceBehindGripM": 0.019
+      }
     ],
     "shortRoofMedianEndCaps": 0
   },
@@ -339,12 +361,12 @@
       {
         "name": "Door leaf L",
         "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceM": 0.006999986171722372
+        "guaranteedJambClearanceExceptHingeContactM": 0.006999986171722372
       },
       {
         "name": "Door leaf R",
         "guaranteedCenterClearanceM": 0.0022651604214570797,
-        "guaranteedJambClearanceM": 0.006999986171722372
+        "guaranteedJambClearanceExceptHingeContactM": 0.006999986171722372
       }
     ],
     "closedVsOpenLongitudinalRays": [
@@ -637,6 +659,8 @@
         6.79
       ]
     ],
+    "mainTimberSeparationAlongGLBZ_M": {},
+    "recessedInsidePulls": [],
     "shortRoofMedianEndCaps": 0
   }
 }
