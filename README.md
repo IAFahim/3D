@@ -26,7 +26,7 @@ A scheduled run and a published building are different. This table tracks work b
 | Dec 17, 08:12 | Modern homes | Reference alignment failed | Front and side guardrails disagree by 44–46 cm. The visible edges do not reveal the footing; the fix needs separate railing and background layers plus a visible deck reference. No model started. |
 | Dec 17, 08:24 | Heritage | Reference alignment failed | The three views are recovered, but the right elevation closes a 169 mm roof opening against a 100 mm limit. No model yet. |
 | Dec 17, 08:36 | Rural infrastructure | Local roof edit rejected | The edit shifts the eaves and left wall; its ridge still misses the target by 115–158 mm against a 100 mm limit. No model started. |
-| Dec 17, 08:48 | Urban infrastructure | Reference alignment failed | After independent alignment, the east doorway is still more than 100 mm off and the side wall is 139 mm too long. The doorway correction is planned but not yet applied. No model started. |
+| Dec 17, 08:48 | Urban infrastructure | Reference alignment failed | The east doorway is still more than 100 mm off. A rear-only depth correction would leave the fascia 106 mm too low; the two repairs remain separate. No model started. |
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
