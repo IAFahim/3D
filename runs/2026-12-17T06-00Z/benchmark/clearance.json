@@ -1,0 +1,211 @@
+{
+  "LOD0": {
+    "sha256": "4f49344457f65b0794c0c432c9674fedae9bfc7b5df0c335cb6741170935c40c",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.004329411479646642,
+        "openHalfClearance": 0.3880000429153442,
+        "hingeSeats": 24,
+        "sweepExtentY": [
+          -1.1710478112034348,
+          -0.5936512563958427
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.004329411479646642,
+        "openHalfClearance": 0.3880000429153442,
+        "hingeSeats": 24,
+        "sweepExtentY": [
+          -1.1710478112034348,
+          -0.5936512563958427
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.7760000858306884,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "outwardRoofTriangles": 688,
+    "coplanarOverlap": 0
+  },
+  "collision": {
+    "sha256": "5acbbea08cefed78fb161a4d31b9eb98cb213c64429b30dfa14f221b98fef44b",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.010457065687290027,
+        "openHalfClearance": 0.46599999237060535,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.101542918436854,
+          -0.5936512563958427
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.010457065687290027,
+        "openHalfClearance": 0.46599999237060535,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.101542918436854,
+          -0.5936512563958427
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.9319999847412107,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "outwardRoofTriangles": 4,
+    "coplanarOverlap": 0
+  },
+  "LOD1": {
+    "sha256": "ec5dc4f040f25d31f14e70ac0818118c8fecad030d85b5d4b7e19a6f88045e36",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.010457065687290027,
+        "openHalfClearance": 0.46599999237060535,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.101542918436854,
+          -0.5936512563958427
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.010457065687290027,
+        "openHalfClearance": 0.46599999237060535,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.101542918436854,
+          -0.5936512563958427
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.9319999847412107,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "outwardRoofTriangles": 4,
+    "coplanarOverlap": 0
+  },
+  "LOD2": {
+    "sha256": "e93668dfd799543dd380f26ab7ef619d222c631e17c595d0eb5a2727c5763958",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.010457065687290027,
+        "openHalfClearance": 0.46599999237060535,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.101542918436854,
+          -0.5936512563958427
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4803009484115034,
+        "continuousBound": 0.0010478541187790204,
+        "minimumCenterClearanceBound": 0.001651257227911587,
+        "minimumJambClearanceBound": 0.010457065687290027,
+        "openHalfClearance": 0.46599999237060535,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.101542918436854,
+          -0.5936512563958427
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.9319999847412107,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "outwardRoofTriangles": 4,
+    "coplanarOverlap": 0
+  },
+  "editable": {
+    "sha256": "a352b781c5ea9e03c6b401b702e3d7b6089c741fb049009d6124a7e213d855c8",
+    "frontDifference": 6.719961757748918,
+    "comparison": "Reopened 16-sample Blender file versus GLB 96-sample front, mean absolute 8-bit sRGB over common opaque area"
+  }
+}

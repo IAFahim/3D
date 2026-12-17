@@ -1,0 +1,156 @@
+{
+  "units": "metres; Blender X right, Y rear, Z up. glTF [X,Z,-Y].",
+  "illumination": {
+    "sky": [
+      0.65,
+      0.65,
+      0.64
+    ],
+    "lights": [
+      {
+        "directionToLight": [
+          -3.6,
+          6.8,
+          6.4
+        ],
+        "angle": 23,
+        "energy": 2.75,
+        "color": [
+          1,
+          0.96,
+          0.9
+        ]
+      },
+      {
+        "directionToLight": [
+          6,
+          -2,
+          4
+        ],
+        "angle": 28,
+        "energy": 0.89,
+        "color": [
+          1.0,
+          0.96,
+          0.9
+        ]
+      },
+      {
+        "directionToLight": [
+          1,
+          -8,
+          2
+        ],
+        "angle": 45,
+        "energy": 1.35,
+        "color": [
+          1,
+          0.96,
+          0.89
+        ]
+      }
+    ]
+  },
+  "orthographic": {
+    "front": {
+      "eye": [
+        0,
+        -20,
+        2.7777777777777777
+      ],
+      "target": [
+        0,
+        0,
+        2.7777777777777777
+      ],
+      "span": 12,
+      "size": [
+        864,
+        648
+      ]
+    },
+    "right": {
+      "eye": [
+        20,
+        0,
+        2.7777777777777777
+      ],
+      "target": [
+        0,
+        0,
+        2.7777777777777777
+      ],
+      "span": 12,
+      "size": [
+        864,
+        648
+      ]
+    },
+    "top": {
+      "eye": [
+        0,
+        0,
+        20
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "span": 12,
+      "size": [
+        864,
+        648
+      ]
+    }
+  },
+  "orbit": {
+    "target": [
+      0,
+      0,
+      1.95
+    ],
+    "span": 11.7,
+    "size": [
+      448,
+      336
+    ],
+    "frames": 48,
+    "elevation": 21
+  },
+  "impostor": {
+    "target": [
+      0,
+      0,
+      1.95
+    ],
+    "span": 11.7,
+    "size": [
+      208,
+      208
+    ],
+    "frames": 16,
+    "elevation": 15,
+    "highElevation": 55
+  },
+  "doors": [
+    {
+      "name": "West entry",
+      "pivot": [
+        -0.483,
+        0.525,
+        1.075
+      ],
+      "degreesOpenY": 90
+    },
+    {
+      "name": "East entry",
+      "pivot": [
+        0.483,
+        0.525,
+        1.075
+      ],
+      "degreesOpenY": -90
+    }
+  ]
+}
