@@ -1,0 +1,47 @@
+{
+  "front": {
+    "refBounds": [
+      144,
+      132,
+      585,
+      643
+    ],
+    "renderBounds": [
+      143,
+      134,
+      586,
+      641
+    ],
+    "opaqueSilhouetteIoU": 0.98383
+  },
+  "right": {
+    "refBounds": [
+      122,
+      132,
+      593,
+      643
+    ],
+    "renderBounds": [
+      120,
+      135,
+      595,
+      640
+    ],
+    "opaqueSilhouetteIoU": 0.97655
+  },
+  "overhead": {
+    "refBounds": [
+      137,
+      129,
+      575,
+      609
+    ],
+    "renderBounds": [
+      135,
+      131,
+      577,
+      607
+    ],
+    "opaqueSilhouetteIoU": 0.98261
+  }
+}

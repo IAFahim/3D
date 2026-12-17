@@ -1,0 +1,80 @@
+{
+  "actualThreeTiles": [
+    724,
+    724,
+    724
+  ],
+  "referenceSHA256": "355b29733a48f226c5fe0a45cc941af0645222d1249451729b7779558e666ae2",
+  "estimateOnly": true,
+  "views": {
+    "front": {
+      "orthographicWidthM": 12.7590442,
+      "targetXYZ": [
+        -0.044057,
+        0.0,
+        4.924386
+      ],
+      "measuredBoundingBox": [
+        145,
+        132,
+        584,
+        643
+      ],
+      "outlineErrorPerEdgeMm": [
+        31.75,
+        27.67
+      ],
+      "targetToCameraDirection": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "right": {
+      "orthographicWidthM": 12.8132279,
+      "targetXYZ": [
+        0.0,
+        4.27964,
+        4.926295
+      ],
+      "measuredBoundingBox": [
+        123,
+        132,
+        592,
+        643
+      ],
+      "outlineErrorPerEdgeMm": [
+        49.86,
+        46.8
+      ],
+      "targetToCameraDirection": [
+        1,
+        0,
+        0
+      ]
+    },
+    "overhead": {
+      "orthographicWidthM": 12.7723538,
+      "targetXYZ": [
+        0.105848,
+        4.32349,
+        0.0
+      ],
+      "measuredBoundingBox": [
+        137,
+        129,
+        575,
+        609
+      ],
+      "outlineErrorPerEdgeMm": [
+        36.54,
+        33.93
+      ],
+      "targetToCameraDirection": [
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

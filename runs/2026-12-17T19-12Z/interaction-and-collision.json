@@ -1,0 +1,225 @@
+{
+  "units": "m, author X/Y/Z, author Y inward. Runtime coordinate conversion X/Z/-Y.",
+  "contact_claim": "Only CAD envelope and delivered external interaction nodes; no runtime traversal, stair mesh or occupiable interior.",
+  "opaque_guard": {
+    "roof_z": [
+      6.25,
+      7.3
+    ],
+    "loggia_z": [
+      3.2,
+      4.27
+    ],
+    "detachable": false
+  },
+  "state_ids": {
+    "front_window_1": {
+      "node": "Front_ground_window_panel_1",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "front_window_1",
+        "separable": true,
+        "action": "removal/reset only if host enables"
+      }
+    },
+    "front_window_2": {
+      "node": "Front_ground_window_panel_2",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "front_window_2",
+        "separable": true,
+        "action": "removal/reset only if host enables"
+      }
+    },
+    "east_1_glazing_1": {
+      "node": "East_1_fixed_panel_1",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "east_1_glazing_1",
+        "separable": true,
+        "action": "removal/reset only if host enables"
+      }
+    },
+    "east_1_glazing_2": {
+      "node": "East_1_fixed_panel_2",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "east_1_glazing_2",
+        "separable": true,
+        "action": "removal/reset only if host enables"
+      }
+    },
+    "east_2_glazing_1": {
+      "node": "East_2_fixed_panel_1",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "east_2_glazing_1",
+        "separable": true,
+        "action": "removal/reset only if host enables"
+      }
+    },
+    "east_2_glazing_2": {
+      "node": "East_2_fixed_panel_2",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "east_2_glazing_2",
+        "separable": true,
+        "action": "removal/reset only if host enables"
+      }
+    },
+    "entry_hinge": {
+      "node": "Entrance_hinge_east_operable",
+      "origin": [
+        0.067,
+        0.249,
+        0.12
+      ],
+      "properties": {
+        "state_id": "entry_hinge",
+        "axis_source": "Z",
+        "axis_gltf": [
+          0,
+          1,
+          0
+        ],
+        "range_degrees": [
+          -105,
+          0
+        ],
+        "check_degrees": [
+          0,
+          -45,
+          -105
+        ],
+        "per_instance": true,
+        "asset_local_sweep": true
+      }
+    },
+    "upper_slider_west": {
+      "node": "Upper_glazed_west_slider_operable",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "upper_slider_west",
+        "axis_source": "X",
+        "range_m": [
+          0,
+          1.52
+        ],
+        "checkpoint_m": [
+          0,
+          0.76,
+          1.52
+        ],
+        "per_instance": true,
+        "linked_pane": "Upper_west_slider_glazing"
+      }
+    },
+    "upper_west_glass": {
+      "node": "Upper_west_slider_glazing",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "upper_west_glass",
+        "separable": true,
+        "follows_parent": "Upper_glazed_west_slider_operable",
+        "per_instance": true
+      }
+    },
+    "upper_east_glass": {
+      "node": "Upper_east_sash_glazing",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "properties": {
+        "state_id": "upper_east_glass",
+        "separable": true
+      }
+    }
+  },
+  "dynamic_collider_local_boxes": {
+    "entry_hinge": [
+      -1.24,
+      -0.025,
+      0.012,
+      -0.008,
+      0.025,
+      2.137
+    ],
+    "upper_slider_west": [
+      -0.356,
+      1.107,
+      3.261,
+      1.208,
+      1.157,
+      5.651
+    ]
+  },
+  "static_guard_box_candidates": {
+    "front_loggia": [
+      -1.22,
+      0,
+      3.2,
+      3.46,
+      0.195,
+      4.27
+    ],
+    "ground_entry_closed_beyond_foyer": [
+      -1.45,
+      1.676,
+      0.12,
+      3.6,
+      1.85,
+      3.046
+    ],
+    "ground_jaali_no_human_body_passage": [
+      -3.6,
+      0.02,
+      0.12,
+      -1.5,
+      0.185,
+      3.075
+    ],
+    "upper_jaali_no_human_body_passage": [
+      -3.6,
+      0.02,
+      3.2,
+      -1.5,
+      0.185,
+      6.112
+    ]
+  },
+  "protocol": "Bind state and collider per placed instance, do not apply global hiding; optional pane removal must not remove jambs. All boxes are defaults for validation; no engine collider/player pass."
+}
