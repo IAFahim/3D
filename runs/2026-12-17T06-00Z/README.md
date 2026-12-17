@@ -1,6 +1,6 @@
 # Barind Courtyard House · Rajshahi
 
-17 December 2026 · 06:00 UTC · Round 1 candidate, not approved. [Production brief](https://github.com/IAFahim/3D/blob/d11584ebf210e3d67bb0a0cd2fbf3972539ea9b7/README.md)
+17 December 2026 · 06:00 UTC · Round 2 candidate, not approved. [Production brief](https://github.com/IAFahim/3D/blob/d11584ebf210e3d67bb0a0cd2fbf3972539ea9b7/README.md)
 
 ![A full turn around the earthen courtyard room](orbit.gif)
 
@@ -16,9 +16,9 @@ A fictional living and sleeping room facing a shared courtyard, not the whole co
 | ![Right reference](reference/right.png) | ![Right GLB](render/right.png) |
 | ![Roof reference](reference/top.png) | ![Roof GLB](render/top.png) |
 
-The [original transparent sheet](reference/generated-orthographic-atlas.png) predates the mesh. [Calibration](reference/calibrate.py) straightens the front pitch taper and registers landmarks with piecewise, nonuniform resampling. No mesh renders substitute for targets. All three transparent pairs are 864 × 648, 72 px/m. [Cameras](cameras.json): Blender X right, Y rear, Z up; glTF (X,Z,−Y). Front from −Y, side from +X, plan from +Z with front down; origin x432, elevation ground y524, plan origin y324. Renders use re-imported GLBs and Cycles. The orbit uses 48 distinct 7.5° views, 90 ms each. End-to-start mean change 11.02 against 8.89–12.40 between other frames.
+The [original transparent sheet](reference/generated-orthographic-atlas.png) predates the mesh. [Calibration](reference/calibrate.py) straightens the front pitch taper and re-registers the generated eaves, footing and stair planes with piecewise, nonuniform resampling. All pixels derive from the unchanged sheet. No mesh renders substitute for targets. All three transparent pairs are 864 × 648, 72 px/m. [Cameras](cameras.json): Blender X right, Y rear, Z up; glTF (X,Z,−Y). Front from −Y, side from +X, plan from +Z with front down; origin x432, elevation ground y524, plan origin y324. Renders use re-imported GLBs and Cycles. The orbit uses 48 distinct 7.5° views, 90 ms each. End-to-start mean change 11.01 against 8.87–12.38 between other frames.
 
-[Coverage checks](benchmark/checks.json) use alpha ≥128. Silhouette IoU is 97.29% front, 95.55% right, 98.37% plan; mean absolute RGB differences on common coverage are 25.61, 14.65, 25.18 on 0–255. [Landmarks](benchmark/landmarks.json) below are inclusive pixel ranges from alpha and teal segmentation, not claims of exact identity.
+[Coverage checks](benchmark/checks.json) use alpha ≥128. Silhouette IoU is 99.39% front, 98.08% right, 99.34% plan; mean absolute RGB differences on common coverage are 25.19, 13.71, 25.22 on 0–255. [Landmarks](benchmark/landmarks.json) below are inclusive pixel ranges from alpha and teal segmentation, not claims of exact identity.
 
 | Landmark | Reference | Render |
 |---|---|---|
@@ -26,13 +26,16 @@ The [original transparent sheet](reference/generated-orthographic-atlas.png) pre
 | Left opening x / y | 225–285 / 347–428 | 224–285 / 346–428 |
 | Right opening x / y | 582–641 / 347–427 | 578–639 / 346–428 |
 | Gable opening x / y | 433–502 / 342–427 | 433–502 / 341–427 |
-| Gable ridge / base y | 215 / 523 | 216 / 523 |
-| Gable eave tips x | 228–643 | 230–633 |
-| Roof depth y, above left bay | 120–523 | 122–525 |
-| Exposed stair width x | 385–478 | 387–476 |
+| Gable ridge / base y | 216 / 523 | 216 / 523 |
+| Gable eave tips x | 228–633 | 230–633 |
+| Eave top y at side pixels x233, x630 | 310, 310 | 309, 309 |
+| Front base y at x150, x432, x704 | 523, 523, 523 | 523, 523, 523 |
+| Side tread top y at x196, x218, x241 | 511, 499, 486 | 511, 499, 486 |
+| Roof depth y, above left bay | 122–525 | 122–525 |
+| Exposed stair width x | 387–476 | 387–476 |
 | Median louver pitch | 8 px | 8 px |
 
-The mesh uses symmetric eaves and equal stair runs. In the drawing three tread bands are visible overhead; at true scale the roof conceals the upper tread and leaves two exposed. All three rises are visible from the side. The roof also hides the room, verandah and doorway in plan. Each window has ten pitched timber blades, 105 mm spacing front and rear, 110 mm on gables. The clean palette simplifies mottled plaster, aged tin and brick weathering. Straight pull handles replace the painted loops; projecting lintels and drips are explicit.
+The original illustration gave the front stair a different grade from the plinth, showed three exposed tread bands from above, and gave the side roof unequal eaves. Round 2 projects a level grade, three equal rises and symmetric pitches, based on the fixed 72 px/m scale. In the plan image, the eave covers the upper tread along with the whole room, veranda and doorway; the two visible painted bands come from the lower two on the original sheet. See the [tread close-up](render/tread-detail.png). Each window has ten pitched blades, 105 mm spacing front and rear, 110 mm on gables. A clean palette simplifies mottled plaster, aged tin and brick weathering; frame, lintel and sill colors differ slightly from the drawing.
 
 ## Entry and shelter
 
@@ -44,22 +47,24 @@ The mesh uses symmetric eaves and equal stair runs. In the drawing three tread b
 
 The 8.64 × 5.60 m roof rises to 4.287 m. The 8 × 5 m plinth meets three 1.26 m wide, 175 mm high, 300 mm deep steps, reaching 3.409 m forward of center. The verandah is 1.23 m deep. Inside the 240 mm walls the clear room is 7.42 × 3.29 m. Both slopes drain outwards beyond the plinth; the unguttered front drip is 1.53 m beyond the door and the outer steps can get wet. Oblique ray tests check open air paths through all six louver sets at full detail, not ventilation rates or wind-driven rain.
 
-The packed scene has 20 separately editable groups. The entry opens inward and closes on frames 1/25/49 at 24 fps. For interaction use the two matching animated GLBs, not the fixed closed LODs; hold them at 1 s to walk through. The interactive visual uses three draws. The collision meshes are simplified triangle proxies; use the fixed shell and two separate kinematic leaves, not one convex hull across the opening.
+The packed scene has 23 separately editable groups. The inward door leaves have paired brass ring pulls and recessed timber panels. Externally rebated stops close the side jamb gaps without crossing the swing. The entry opens inward and closes on frames 1/25/49 at 24 fps. For interaction use the two matching animated GLBs, not the fixed closed LODs; hold them at 1 s to walk through. The interactive visual uses three draws. Use the fixed shell and two separate kinematic leaves, not one convex hull across the opening. The matching collision leaves include the co-moving pull envelopes; the aperture is not sized from the bare door slabs.
 
-[Clearance](benchmark/clearance.json) covers the full leaf including pulls and pivot pins. At 361 samples per leaf across 90°, swept vertex bounds include an allowance of radius × 0.125° in radians (≤1.048 mm). Remaining LOD0 minimum centerline margin per leaf is 1.65 mm and jamb margin 4.33 mm. Pins seat at floor and head. Open width between pulls is 776 mm. Checks include a 740 × 2,065 mm clear walking envelope, 75 step support rays and 21 floor/head rays per mesh. [Geometry](benchmark/geometry.json) reports no positive-area same-facing coplanar overlaps. The [reopened Blender scene](benchmark/edit-proof.png) is also checked against the GLB front view.
+[Clearance](benchmark/clearance.json) covers the full leaf including pulls and pivot pins. For 361 samples per leaf through 90°, radius × 0.125° in radians bounds each inter-sample displacement (≤1.051 mm including collision). The visual minimum margins are 1.28 mm at the centerline, 3.50 mm against the jamb and 8.50 mm against the stop. Pins seat at floor and head. At 90° the clear aperture is 831.61 mm visually and 830.00 mm in the proxy. A continuous 740 × 2,065 mm envelope clears at center and at both ±40 mm offsets. Checks cover the stops with 24 lateral sightline rays, stairs with 75 support rays, and the route with 21 floor/head rays per mesh.
+
+The [gable detail](render/gable-detail.png) shows the slope-cut timber laths bearing into the side wall and meeting the roof underside. All 120 seating rays confirm contact. Each corrugated roof pitch is a closed, consistently wound shell, including the profile behind the ridge cap: zero unpaired edges, Euler characteristic two and positive volume. [Geometry](benchmark/geometry.json) reports no positive-area same-facing coplanar overlaps. The [reopened Blender scene](benchmark/edit-proof.png) is independently checked against the GLB front view.
 
 ## Runtime package
 
 | Mesh | Triangles | Vertices | Materials / visual draws | GLB bytes |
 |---|---:|---:|---:|---:|
-| [LOD0](model/LOD0.glb) | 7,882 | 14,686 | 1 / 1 | 600,564 |
-| [LOD1](model/LOD1.glb) | 1,460 | 2,744 | 1 / 1 | 132,080 |
-| [LOD2](model/LOD2.glb) | 740 | 1,324 | 1 / 1 | 76,604 |
-| [Collision](model/collision.glb) | 740 | 1,324 | 0 / 0 | 37,640 |
+| [LOD0](model/LOD0.glb) | 10,118 | 17,990 | 1 / 1 | 733,020 |
+| [LOD1](model/LOD1.glb) | 1,532 | 2,880 | 1 / 1 | 137,480 |
+| [LOD2](model/LOD2.glb) | 788 | 1,420 | 1 / 1 | 80,384 |
+| [Collision](model/collision.glb) | 836 | 1,516 | 0 / 0 | 42,860 |
 
 Static visual meshes each embed 21,850 texture bytes. [Material code](source/mesh.py) pins all three supplied 128² PixPal files, embeds BaseColor and Emission unchanged, and packs Attributes as ORM (white occlusion, roughness byte 234 − 0.27G, metal byte 0.36R; no scrolling). Nearest-filtered UVs at texel centers plus linear vertex tint keep palette edges clean. The detailed bond uses split faces rather than brick boxes. LOD1 removes individual ribs, blade geometry, pulls and bond; LOD2 simplifies windows and omits interior rafters.
 
-Switch by projected longest footprint at [320 px](benchmark/LOD0-LOD1.png), [88 px](benchmark/LOD1-LOD2.png) and [16 px](benchmark/LOD2-impostor.png). Worst silhouette IoU across eight angles at these cuts: 99.84%, 99.93%, 98.57%. [Offline transition test](benchmark/switch.gif) blends premultiplied coverage with smoothstep over ±8%. The [billboard](billboard/) has 16 azimuths per ring at 15° and [55°](billboard/high/) elevation, plus [top](billboard/top.png). Each is a transparent 208² card covering 11.7 m, centered on glTF (0,1.95,0). Angle zero is front; +90° is right. Blend adjacent yaw cells, rotate top in plane for yaw, and keep LOD2 outside ±5° of supported elevations. Worst midpoint IoU at 16 px: [88.33% low](benchmark/impostor-azimuth-mid.png), [90.81% high](benchmark/impostor-azimuth-high.png), [100% overhead](benchmark/impostor-overhead.png). These are offline assets and switch tests, not a shipped engine controller.
+Switch by projected longest footprint at [320 px](benchmark/LOD0-LOD1.png), [88 px](benchmark/LOD1-LOD2.png) and [16 px](benchmark/LOD2-impostor.png). Worst silhouette IoU across eight angles at these cuts: 99.84%, 99.98%, 98.57%. [Offline transition test](benchmark/switch.gif) blends premultiplied coverage with smoothstep over ±8%. The [billboard](billboard/) has 16 azimuths per ring at 15° and [55°](billboard/high/) elevation, plus [top](billboard/top.png). Each is a transparent 208² card covering 11.7 m, centered on glTF (0,1.95,0). Angle zero is front; +90° is right. Blend adjacent yaw cells, rotate top in plane for yaw, and keep LOD2 outside ±5° of supported elevations. Worst midpoint IoU at 16 px: [88.33% low](benchmark/impostor-azimuth-mid.png), [90.81% high](benchmark/impostor-azimuth-high.png), [100% overhead](benchmark/impostor-overhead.png). These are offline assets and switch tests, not a shipped engine controller.
 
 ## 1,024 visible buildings · 32 × 32
 
@@ -67,12 +72,12 @@ Switch by projected longest footprint at [320 px](benchmark/LOD0-LOD1.png), [88 
 
 | Screenshot | Setup | First | Fixed median / p95 / max | Moving median / p95 / max | Encode |
 |---|---:|---:|---:|---:|---:|
-| [Repeated full](benchmark/forced.png) | 214.29 | 586.62 | 351.79 / 395.96 / 418.45 | 631.74 / 766.97 / 856.25 | 55.96 |
-| [Repeated auto](benchmark/auto.png) | 34.85 | 103.35 | 39.79 / 41.03 / 41.41 | 61.59 / 82.47 / 83.22 | 54.34 |
-| [Mixed full](benchmark/mixed-forced.png) | 125.02 | 529.76 | 354.18 / 465.14 / 543.86 | 557.81 / 703.97 / 756.32 | 65.24 |
-| [Mixed auto](benchmark/mixed-auto.png) | 77.13 | 111.21 | 50.59 / 138.06 / 207.23 | 79.69 / 104.10 / 118.44 | 64.53 |
+| [Repeated full](benchmark/forced.png) | 121.11 | 670.86 | 372.93 / 549.75 / 630.82 | 556.78 / 708.18 / 714.55 | 52.44 |
+| [Repeated auto](benchmark/auto.png) | 36.03 | 214.55 | 44.40 / 45.70 / 45.72 | 69.53 / 77.39 / 81.63 | 58.55 |
+| [Mixed full](benchmark/mixed-forced.png) | 136.65 | 629.82 | 380.18 / 419.39 / 434.52 | 536.21 / 621.29 / 632.70 | 75.45 |
+| [Mixed auto](benchmark/mixed-auto.png) | 89.03 | 112.34 | 52.58 / 57.97 / 59.66 | 92.58 / 102.49 / 102.74 | 66.09 |
 
-Linux AMD EPYC 9V74, software llvmpipe LLVM 19.1.7 256-bit, Mesa 25.0.7-2+deb13u1 GLES 3.2, RGBA8 depth24, no MSAA, backface culling, fixed PBR approximation without shadows. Not a device or frame-rate guarantee. Auto chose LOD2, never cards. Repeated: 9.9 m pitch, 323.7696 m vertical span, ≥530 covered pixels per cell, one draw submitting 8,071,168 / 757,760 triangles. Mixed: 342 Barind, 341 Delta and 341 Conch, 12.7 m pitch, 415.3408 m span, ≥314 pixels per cell, three draws submitting 8,705,428 / 1,044,882 triangles. Counts use the uncropped overhead alpha buffer.
+Linux AMD EPYC 9V74, software llvmpipe LLVM 19.1.7 256-bit, Mesa 25.0.7-2+deb13u1 GLES 3.2, RGBA8 depth24, no MSAA, backface culling, fixed PBR approximation without shadows. Not a device or frame-rate guarantee. Auto chose LOD2, never cards. Repeated: 9.9 m pitch, 323.7696 m vertical span, ≥530 covered pixels per cell, one draw submitting 10,360,832 / 806,912 triangles. Mixed: 342 Barind, 341 Delta and 341 Conch, 12.7 m pitch, 415.3408 m span, ≥314 pixels per cell, three draws submitting 9,470,140 / 1,061,298 triangles. Counts use the uncropped overhead alpha buffer.
 
 ## Rebuild
 
@@ -83,7 +88,7 @@ sha256sum -c SHA256SUMS
 export PYTHONDONTWRITEBYTECODE=1 BARIND_INTERMEDIATES="$(mktemp -d)" OPENBLAS_NUM_THREADS=1
 python source/build.py
 python source/audit.py --report
-blender -b -t 6 --factory-startup --python-exit-code 1 -P source/render.py -- ortho checks orbit billboard lod edit entry
+blender -b -t 6 --factory-startup --python-exit-code 1 -P source/render.py -- ortho checks orbit billboard lod edit entry details
 cp "$BARIND_INTERMEDIATES/edit-proof.png" benchmark/
 python source/clearance.py
 python source/landmarks.py

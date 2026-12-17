@@ -168,7 +168,7 @@ if 'edit' in jobs:
     rig=settings['orthographic']['front']
     shot(s,rig['eye'],rig['target'],rig['span'],*rig['size'],scratch/'edit-proof.png',16)
     s.frame_set(25)
-    for name in ['Corrugated tin pitches','Folded ridge and barge trim','Interior timberwork']:
+    for name in ['Corrugated tin pitches','Folded ridge and barge trim','Interior timberwork','Slope-seated barge laths']:
         bpy.data.objects[name].hide_render=True
     shot(s,(3.9,-10.5,21),(0,-.24,2.02),12.15,768,588,base/'render'/'cutaway.png',36)
 if 'entry' in jobs:
@@ -180,3 +180,7 @@ if 'entry' in jobs:
         f=a+t*(b-a);s.frame_set(int(f),subframe=f-int(f))
         assert abs(k.matrix_local.to_quaternion().angle-min(t,1-t)*math.pi)<1e-5
         if t<1:shot(s,(.64,-7.9,2.33),(0,-1.05,1.62),2.7,456,430,base/'render'/('door-'+tag+'.png'),48)
+if 'details' in jobs:
+    s=scene_for('LOD0')
+    shot(s,(12.1,-3.9,3.92),(4.03,-.25,3.63),5.9,624,408,base/'render'/'gable-detail.png',64)
+    shot(s,(3.1,-7.9,3.14),(0,-2.72,.25),2.95,576,416,base/'render'/'tread-detail.png',64)

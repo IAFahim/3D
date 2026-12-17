@@ -1,8 +1,8 @@
 {
   "LOD0": {
-    "sha256": "4f49344457f65b0794c0c432c9674fedae9bfc7b5df0c335cb6741170935c40c",
-    "triangles": 7882,
-    "vertices": 14686,
+    "sha256": "517b3ab305ea79bc4ea4eeedbe2998de7af9e0d4066e667079078d64cce5792d",
+    "triangles": 10118,
+    "vertices": 17990,
     "bounds": [
       [
         -4.320000171661377,
@@ -15,15 +15,15 @@
         3.4089999198913574
       ]
     ],
-    "glbBytes": 600564,
-    "groups": 20,
+    "glbBytes": 733020,
+    "groups": 23,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "LOD1": {
-    "sha256": "ec5dc4f040f25d31f14e70ac0818118c8fecad030d85b5d4b7e19a6f88045e36",
-    "triangles": 1460,
-    "vertices": 2744,
+    "sha256": "0a497619262eaba83f6d427c069177c8bce9bfee7c1e56471db52c4a23634bcb",
+    "triangles": 1532,
+    "vertices": 2880,
     "bounds": [
       [
         -4.320000171661377,
@@ -36,15 +36,15 @@
         3.4000000953674316
       ]
     ],
-    "glbBytes": 132080,
-    "groups": 20,
+    "glbBytes": 137480,
+    "groups": 22,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "LOD2": {
-    "sha256": "e93668dfd799543dd380f26ab7ef619d222c631e17c595d0eb5a2727c5763958",
-    "triangles": 740,
-    "vertices": 1324,
+    "sha256": "36f717e3029fc89f39a0643ba3815e85a6dd12ca2829fe81b444850bbc71ebcc",
+    "triangles": 788,
+    "vertices": 1420,
     "bounds": [
       [
         -4.320000171661377,
@@ -57,15 +57,15 @@
         3.4000000953674316
       ]
     ],
-    "glbBytes": 76604,
-    "groups": 19,
+    "glbBytes": 80384,
+    "groups": 20,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "collision": {
-    "sha256": "5acbbea08cefed78fb161a4d31b9eb98cb213c64429b30dfa14f221b98fef44b",
-    "triangles": 740,
-    "vertices": 1324,
+    "sha256": "b426bec9665930969e2e8ffb33c4ec01ede37c6f68bb56a71b90bd63359ff16b",
+    "triangles": 836,
+    "vertices": 1516,
     "bounds": [
       [
         -4.320000171661377,
@@ -78,8 +78,8 @@
         3.4000000953674316
       ]
     ],
-    "glbBytes": 37640,
-    "groups": 19,
+    "glbBytes": 42860,
+    "groups": 20,
     "materialSlots": 0,
     "coplanarSameFacingPairs": 0
   }

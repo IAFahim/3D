@@ -21,7 +21,7 @@ def ink(m):
         wood='78421f',rose='623018',cedar='905631',char='4d2817',teal='286c68',deep='194c49',
         wdw='1d6561',rail='3a817c',palm='235a54',slat='27726d',slat2='286360',
         steel='66696e',rib='868789',zinc='585b60',cool='6a6c6d',metal='828589',south='464749',south2='505153',south3='48494b',glint='727777',southflat='515457',
-        patina='b2965d',gap='1d2d25',panel='236361',glass='277871',wax='46918b',
+        patina='a79a60',brass='7b764b',gap='1d2d25',panel='236361',glass='277871',wax='46918b',
         floor='b7653b',straw='b5763e',apron='a66646',lintel='8b582e')
     for name,rgb in paints.items():m.tint(name,rgb,name in ['steel','rib','zinc','metal','cool','patina','south','south2','south3','glint','southflat'])
 def foundations(m,l):
@@ -137,33 +137,64 @@ def door(m,l):
     m.part('Timber jambs and head')
     for x in [-.59,.52]:b(x,x+.07,J-.02,J+.24,F,2.62,'deep')
     b(-.59,.59,J-.02,J+.24,2.62,2.68,'teal')
-    if l==0:b(-.69,.69,J-.018,J,2.68,2.763,'lintel')
+    # Rebate fixed on the exterior. Closes the jamb seam but never crosses
+    # an inward 90 degree sweep, including around the farther hinge corner.
+    m.part('Exterior rebated door stops')
+    for s in [-1,1]:
+        b(*sorted((s*.493,s*.52)),YH-.086,YH-.042,F,2.62,'deep')
+    if l==0:
+        m.part('Lintel apron')
+        b(-.69,.69,J-.018,J,2.68,2.763,'lintel')
     for s,tag in [(-1,'West'),(1,'East')]:
         m.part(tag+' entry')
         def part(a,c,d,e,z,t,col):b(*sorted((a*s,c*s)),YH+d,YH+e,z,t,col)
-        if l==3:
-            part(.003,.502,-.017,.017,F+.009,2.613,'teal')
+        if l==0:
+            part(.003,.502,-.010,.012,F+.009,2.613,'panel')
+            side=((.004,.078,.040),(.427,.435,.040),(.435,.501,.027))
+            boards=((.671,1.525),(1.671,2.457))
+            rails=((F+.010,.671),(1.525,1.671),(2.457,2.612))
+            for hand in [-1,1]:
+                def overlay(a,c,d,e,z,t,col):
+                    part(a,c,*sorted((hand*d,hand*e)),z,t,col)
+                for a,c,d in side:
+                    overlay(a,c,.010 if hand<0 else .012,d,F+.010,2.612,'teal')
+                for z,t in rails:
+                    overlay(.078,.427,.010 if hand<0 else .012,.040,z,t,'rail')
+                for z,t in boards:
+                    overlay(.079,.426,.010 if hand<0 else .012,.022,z,t,'panel')
+                    for a in [.168,.252,.336]:
+                        # Narrow flush-toned joint between the painted panel boards.
+                        overlay(a,a+.006,.022,.023,z+.012,t-.012,'deep')
         else:
-            part(.003,.502,-.017,.017,F+.009,2.613,'panel')
-        if l>0: continue
-        for a in [.004,.428]:
-            part(a,a+.073,-.03,-.017,F+.010,2.612,'teal')
-            part(a,a+.073,.017,.026,F+.010,2.612,'teal')
-        for z,t in [(F+.010,.66),(1.432,1.573),(2.481,2.612)]:
-            part(.077,.428,-.03,-.017,z,t,'rail')
-            part(.077,.428,.017,.026,z,t,'rail')
-        for a in [.158,.248,.338]:
-            for z,t in [(.66,1.432),(1.573,2.481)]:
-                part(a,a+.008,-.020,-.017,z,t,'deep')
-        # Top/bottom integral timber pivot pins on plain bearing seats.
-        for bottom,top in [(F,F+.009),(2.613,2.62)]:
-            ring=[(s*XH+.011*cos(i*pi/6),YH+.011*sin(i*pi/6),bottom) for i in range(12)]
-            m.prism(ring,(0,0,top-bottom),'char')
+            col='teal' if l==3 else 'panel'
+            part(.003,.435,-.040,.040,F+.009,2.613,col)
+            part(.435,.502,-.027,.027,F+.009,2.613,col)
+        if l==0:
+            for bottom,top in [(F,F+.009),(2.613,2.62)]:
+                ring=[(s*XH+.011*cos(i*pi/6),YH+.011*sin(i*pi/6),bottom) for i in range(12)]
+                m.prism(ring,(0,0,top-bottom),'char')
+        # Low-detail visual variants omit handles. Collision carries the
+        # matching rigid convex envelope, including the brass mount.
+        if l not in [0,3]:continue
+        xc,zc,rx,rz,tube=.113,1.628,.056,.053,.006
         for hand in [-1,1]:
-            back=.030 if hand<0 else .026
-            for z in [1.506,1.616]:
-                part(.042,.071,*sorted((hand*back,hand*.077)),z,z+.023,'patina')
-            part(.042,.071,*sorted((hand*.077,hand*.095)),1.506,1.639,'patina')
+            def mount(a,c,d,e,z,t,col):
+                part(a,c,*sorted((hand*d,hand*e)),z,t,col)
+            if l==3:
+                mount(xc-rx-tube,xc+rx+tube,.040,.068,zc-rz-tube,zc+rz+tube,'patina')
+                continue
+            mount(xc-.018,xc+.018,.040,.060,1.650,1.669,'brass')
+            mount(xc-.011,xc+.011,.060,.066,1.661,1.686,'brass')
+            def bead(i,j):
+                t=i*pi/6;q=j*pi/3
+                return (s*(xc+(rx+tube*cos(q))*cos(t)),
+                    YH+hand*(.062+tube*sin(q)),zc+(rz+tube*cos(q))*sin(t))
+            for i in range(12):
+                for j in range(6):
+                    a,c,d,e=bead(i,j),bead(i+1,j),bead(i+1,j+1),bead(i,j+1)
+
+                    for tri in [[a,c,d],[a,d,e]]:
+                        m.face(tri if s*hand<0 else tri[::-1],'patina')
 def supporting(m,l):
     b=m.box
     m.part('Four sal veranda posts')
@@ -190,11 +221,14 @@ def supporting(m,l):
         z=soffit(1.03)-.078
         b(x+.045,x+.115,a,b1,z-.10,z,'wood')
     # Cantilever lath ends on side façades.
+    m.part('Slope-seated barge laths')
     for sign in [-1,1]:
         for y in [-2.435,-1.225,0,1.225,2.435]:
             a,c=y-.045,y+.045
-            z=soffit(abs(y)+.045)-.050
-            m.box(*sorted([sign*W,sign*4.24]),a,c,z-.11,z,'cedar')
+            # Split the central member where its roof slope changes sign.
+            for left,right in ([(a,0),(0,c)] if a<0<c else [(a,c)]):
+                profile=[(sign*3.95,u,soffit(u)+v) for u,v in [(left,-.13),(right,-.13),(right,0),(left,0)]]
+                m.prism(profile,(sign*.29,0,0),'cedar')
 def roof(m,l):
     m.part('Corrugated tin pitches')
     # Continuous roof sheet over same underside; shared ridge-cap seam, no doubled faces.
@@ -216,11 +250,12 @@ def roof(m,l):
                 if s<0:c={'rib':'glint','steel':'south','cool':'south2','zinc':'south3'}[c]
                 skin([point(u,a,low),point(v,a,high),point(v,edge,high),point(u,edge,low)],c,[0,0,1])
                 skin([point(u,edge),point(v,edge),point(v,edge,high),point(u,edge,low)],'zinc',[0,s,0])
+                skin([point(u,a),point(v,a),point(v,a,high),point(u,a,low)],'zinc',[0,-s,0])
+                skin([point(u,a),point(v,a),point(v,edge),point(u,edge)],'steel',[0,0,-1])
         # Ridge cap replaces the corrugations on its span down to the soffit.
         for sign in [-1,1]:
             x=4.30*sign
             skin([point(x,a),point(x,edge),point(x,edge,.045),point(x,a,.045)],'metal',[sign,0,0])
-        skin([point(-4.30,a),point(4.30,a),point(4.30,edge),point(-4.30,edge)],'steel',[0,0,-1])
     m.part('Folded ridge and barge trim')
     # The narrow folded ridge bears on both sheet crowns.
     for s in [-1,1]:

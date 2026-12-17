@@ -29,6 +29,10 @@ def evidence(folder):
     right=frame(folder,'right')[:,:,3]>=128
     result['ridgeAndBaseY']=span(right.sum(1)>0)
     result['rightEaveTipsX']=span(right[294:325,:].sum(0)>0)
+    result['sideNosingAt196_218_241']=[int(np.where(right[463:,x])[0][0]+463) for x in [196,218,241]]
+    f=frame(folder,'front')[:,:,3]>=128
+    result['frontGroundAt150_432_704']=[int(np.where(f[:,x])[0][-1]) for x in [150,432,704]]
+    result['gableEaveTopY_at233_630']=[int(np.where(right[:330,x])[0][0]) for x in [233,630]]
     return result
 data={folder:evidence(folder) for folder in ('reference','render')}
 print(data)

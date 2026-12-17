@@ -83,20 +83,34 @@
       "medianPitch": 8.0
     },
     "exposedStairsX": [
-      385,
-      478
+      387,
+      476
     ],
     "roofY": [
-      120,
-      523
+      122,
+      525
     ],
     "ridgeAndBaseY": [
-      215,
+      216,
       523
     ],
     "rightEaveTipsX": [
       228,
-      643
+      633
+    ],
+    "sideNosingAt196_218_241": [
+      511,
+      499,
+      486
+    ],
+    "frontGroundAt150_432_704": [
+      523,
+      523,
+      523
+    ],
+    "gableEaveTopY_at233_630": [
+      310,
+      310
     ]
   },
   "render": {
@@ -195,6 +209,20 @@
     "rightEaveTipsX": [
       230,
       633
+    ],
+    "sideNosingAt196_218_241": [
+      511,
+      499,
+      486
+    ],
+    "frontGroundAt150_432_704": [
+      523,
+      523,
+      523
+    ],
+    "gableEaveTopY_at233_630": [
+      309,
+      309
     ]
   }
 }
