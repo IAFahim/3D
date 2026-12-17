@@ -1,8 +1,8 @@
 {
   "LOD0": {
-    "sha256": "517b3ab305ea79bc4ea4eeedbe2998de7af9e0d4066e667079078d64cce5792d",
+    "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
     "triangles": 10118,
-    "vertices": 17990,
+    "vertices": 17994,
     "bounds": [
       [
         -4.320000171661377,
@@ -15,15 +15,15 @@
         3.4089999198913574
       ]
     ],
-    "glbBytes": 733020,
-    "groups": 23,
+    "glbBytes": 733200,
+    "groups": 24,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "LOD1": {
-    "sha256": "0a497619262eaba83f6d427c069177c8bce9bfee7c1e56471db52c4a23634bcb",
+    "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
     "triangles": 1532,
-    "vertices": 2880,
+    "vertices": 2884,
     "bounds": [
       [
         -4.320000171661377,
@@ -36,15 +36,15 @@
         3.4000000953674316
       ]
     ],
-    "glbBytes": 137480,
-    "groups": 22,
+    "glbBytes": 137664,
+    "groups": 23,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "LOD2": {
-    "sha256": "36f717e3029fc89f39a0643ba3815e85a6dd12ca2829fe81b444850bbc71ebcc",
+    "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
     "triangles": 788,
-    "vertices": 1420,
+    "vertices": 1424,
     "bounds": [
       [
         -4.320000171661377,
@@ -57,15 +57,15 @@
         3.4000000953674316
       ]
     ],
-    "glbBytes": 80384,
-    "groups": 20,
+    "glbBytes": 80568,
+    "groups": 21,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "collision": {
-    "sha256": "b426bec9665930969e2e8ffb33c4ec01ede37c6f68bb56a71b90bd63359ff16b",
+    "sha256": "f16de95f7c01ee4c699886f77e25a8b5b4dfbe54e8dcb0413283feda63431341",
     "triangles": 836,
-    "vertices": 1516,
+    "vertices": 1520,
     "bounds": [
       [
         -4.320000171661377,
@@ -78,8 +78,8 @@
         3.4000000953674316
       ]
     ],
-    "glbBytes": 42860,
-    "groups": 20,
+    "glbBytes": 42996,
+    "groups": 21,
     "materialSlots": 0,
     "coplanarSameFacingPairs": 0
   }

@@ -204,11 +204,12 @@ def supporting(m,l):
     # Full-width beveled beam bears each post and rises to roof soffit.
     edges=[(-2.50,2.778),(-2.30,2.778),(-2.30,soffit(-2.30)),(-2.50,soffit(-2.50))]
     m.prism([(-W,a,z) for a,z in edges],(2*W,0,0),'wood')
-    # Gable section over the veranda abuts the beam, from beam rear to the front wall.
+    m.part('Porch cheek beams and infill')
+    # Both cheek beams bear between the post beam and earthen side walls.
     for sign in [-1,1]:
-        points=[(-2.30,soffit(D)),(J,soffit(D)),(J,soffit(J)),(-2.30,soffit(-2.30))]
+        points=[(-2.30,2.96),(J,2.96),(J,soffit(J)),(-2.30,soffit(-2.30))]
         m.prism([(sign*W,y,z) for y,z in points],(-sign*.24,0,0),'ochre')
-        b(*sorted((sign*W,sign*INNER)),-2.30,J,2.778,soffit(D),'wood')
+        b(*sorted((sign*W,sign*INNER)),-2.30,J,2.81,2.96,'wood')
     if l>1:return
     # Five common rafters bearing into opposing walls and collar ties.
     m.part('Interior timberwork')
@@ -289,6 +290,7 @@ if __name__=='__main__':
         orthographic={k:dict(eye=v[0],target=v[1],span=12,size=[864,648]) for k,v in angles.items()},
         orbit=dict(target=[0,0,1.95],span=11.7,size=[448,336],frames=48,elevation=21),
         impostor=dict(target=[0,0,1.95],span=11.7,size=[208,208],frames=16,elevation=15,highElevation=55),
+        entryTiming=dict(editFPS=24,editStartFrame=1,gltfKeysPerSecond=96,duration=2.0),
         doors=[dict(name=t+' entry',pivot=[s*XH,F,-YH],degreesOpenY=-s*90) for s,t in [(-1,'West'),(1,'East')]])
     (BASE/'cameras.json').write_text(json.dumps(cameras,indent=2)+'\n')
     from doors import actuate

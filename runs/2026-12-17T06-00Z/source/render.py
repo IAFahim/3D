@@ -142,6 +142,8 @@ if 'edit' in jobs:
             for f,r in [(1,0),(25,spec['degreesOpenY']),(49,0)]:
                 obj.rotation_euler.z=math.radians(r)
                 obj.keyframe_insert(data_path='rotation_euler',index=2,frame=f)
+            for fc in obj.animation_data.action.fcurves:
+                for key in fc.keyframe_points:key.interpolation='LINEAR'
         objects[name]=obj
     bpy.data.objects.remove(original,do_unlink=True)
     s.frame_set(1)
@@ -160,9 +162,10 @@ if 'edit' in jobs:
     bpy.ops.wm.open_mainfile(filepath=path)
     s=bpy.context.scene
     assert sum(len(o.data.polygons) for o in s.objects if o.type=='MESH')==groups[-1][1]//3
-    for f in [1,13,25,49]:
+    for f in range(1,50):
         s.frame_set(f)
-        assert abs(bpy.data.objects['West entry'].rotation_euler.z-math.radians({1:0,13:45,25:90,49:0}[f]))<1e-5
+        target=math.radians(90)*min(f-1,49-f)/24
+        assert abs(bpy.data.objects['West entry'].rotation_euler.z-target)<1e-6
     s.frame_set(1)
     # Same framing as the GLB; compare a second independent load of the packed file.
     rig=settings['orthographic']['front']
@@ -176,7 +179,7 @@ if 'entry' in jobs:
     k=bpy.data.objects['West entry hinge']
     anim=k.animation_data.action or next(t.strips[0].action for t in k.animation_data.nla_tracks if len(t.strips))
     a,b=anim.frame_range
-    for t,tag in [(0,'closed'),(.25,'half'),(.5,'open'),(1,'again')]:
+    for t,tag in [(0,'closed'),(.125,'quarter'),(.25,'half'),(.375,'three-quarter'),(.5,'open'),(.625,'return-three-quarter'),(1,'again')]:
         f=a+t*(b-a);s.frame_set(int(f),subframe=f-int(f))
         assert abs(k.matrix_local.to_quaternion().angle-min(t,1-t)*math.pi)<1e-5
         if t<1:shot(s,(.64,-7.9,2.33),(0,-1.05,1.62),2.7,456,430,base/'render'/('door-'+tag+'.png'),48)

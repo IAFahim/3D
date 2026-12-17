@@ -17,7 +17,8 @@ def actuate(src_name,dst_name):
  indices=np.frombuffer(raw,dtype=code,count=ii['count'],offset=iv.get('byteOffset',0)+ii.get('byteOffset',0)).copy()
  names=mesh['extras']['startIndexByComponent']+[('end',len(indices))]
  seq={a:(c,e) for ((a,c),(_,e)) in zip(names,names[1:])}
- doors=json.loads((BASE/'cameras.json').read_text())['doors']
+ settings=json.loads((BASE/'cameras.json').read_text())
+ doors=settings['doors']
  choose={x['name'] for x in doors}
  def add(a,ctype,ty,limits=False,target=None):
   if a.ndim==1:a=a[:,None]
@@ -33,7 +34,11 @@ def actuate(src_name,dst_name):
  fixed=np.concatenate([indices[c:e] for a,(c,e) in seq.items() if a not in choose])
  d['meshes']=[dict(name='Static shell',primitives=[dict(prim,indices=add(fixed,component,'SCALAR',target=34963))])]
  d['nodes']=[dict(name='Static shell',mesh=0)]
- clip_in=add(np.asarray([0.,1.,2.],dtype='<f4'),5126,'SCALAR',True)
+ # Dense quaternion keys preserve the constant-speed hinge for engines
+ # that read glTF LINEAR with SLERP or normalized linear interpolation.
+ rate=settings['entryTiming']['gltfKeysPerSecond']
+ time=np.linspace(0,2,rate*2+1)
+ clip_in=add(time.astype('<f4'),5126,'SCALAR',True)
  channels=[];samplers=[];roots=[0];n=len(fixed)
  for item in doors:
   a=item['name'];c,e=seq[a];n+=e-c
@@ -41,8 +46,8 @@ def actuate(src_name,dst_name):
   p=item['pivot'];r=len(d['nodes']);roots.append(r)
   d['nodes'].append(dict(name=a+' hinge',translation=p,children=[r+1],extras={'degreesOpenY':item['degreesOpenY']}))
   d['nodes'].append(dict(name=a,translation=[-x for x in p],mesh=k))
-  angle=math.radians(item['degreesOpenY'])/2
-  q=np.asarray([[0,0,0,1],[0,math.sin(angle),0,math.cos(angle)],[0,0,0,1]],dtype='<f4')
+  theta=np.radians(item['degreesOpenY'])*.5*np.minimum(time,2.-time)
+  q=np.column_stack([np.zeros_like(time),np.sin(theta),np.zeros_like(time),np.cos(theta)]).astype('<f4')
   samplers.append(dict(input=clip_in,output=add(q,5126,'VEC4'),interpolation='LINEAR'))
   channels.append(dict(sampler=len(samplers)-1,target=dict(node=r,path='rotation')))
  assert n==len(indices)

@@ -133,6 +133,12 @@
     "elevation": 15,
     "highElevation": 55
   },
+  "entryTiming": {
+    "editFPS": 24,
+    "editStartFrame": 1,
+    "gltfKeysPerSecond": 96,
+    "duration": 2.0
+  },
   "doors": [
     {
       "name": "West entry",

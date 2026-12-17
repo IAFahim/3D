@@ -31,7 +31,7 @@
       ],
       "y": [
         333,
-        481
+        484
       ]
     },
     "right": {
@@ -111,6 +111,15 @@
     "gableEaveTopY_at233_630": [
       310,
       310
+    ],
+    "frontThreeNosingPeaks": [
+      486,
+      499,
+      512
+    ],
+    "sidePorchBeamY_at294_307": [
+      311,
+      321
     ]
   },
   "render": {
@@ -223,6 +232,15 @@
     "gableEaveTopY_at233_630": [
       309,
       309
+    ],
+    "frontThreeNosingPeaks": [
+      487,
+      499,
+      512
+    ],
+    "sidePorchBeamY_at294_307": [
+      311,
+      321
     ]
   }
 }

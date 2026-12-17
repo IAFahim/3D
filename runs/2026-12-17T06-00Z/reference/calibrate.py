@@ -47,7 +47,12 @@ def front(x,y):
  flank=np.clip(np.maximum(387-x,x-477),0,1)
  # Compress the border as the flanking plinth grade is lowered to 524.
  side=np.interp(y,[0,484,524,548,647],[0,484,516,548,647])
- return x,mix(y,side,flank)
+ # Orthographic nosings: the original center contains a spurious ledge at
+ # y497. Skip that painted strip between the other unchanged source treads,
+ # and register the remaining three nosings at y486, y499, y512.
+ core=np.interp(y,[0,475,486,492,493,499,512,524,548,647],
+     [0,475,483,490,499,505,515,524,548,647])
+ return x,mix(core,side,flank)
 def right(x,y):
  # Align the rear wall / rear eave and stair nosing x separately: they appear
  # in disjoint height bands in the generated side image.

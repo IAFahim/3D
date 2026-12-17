@@ -105,6 +105,16 @@ def measure(name):
             d=axis_hits(full,[x,y],2)
             assert np.isclose(d[d<2].max(),.525)
             assert d[d>2.].min()>=2.61
+    beams=parts['Porch cheek beams and infill']
+    for sign,wall in [(-1,'West earthen masonry'),(1,'East earthen masonry')]:
+        for x in [3.72,3.83,3.94]:
+            for z in [2.82,2.88,2.95]:
+                origin=[sign*x,0,z]
+                cheek=axis_hits(beams,origin,1)
+                assert np.allclose(cheek,[-2.30,-1.27],atol=1e-6)
+                timber=axis_hits(parts['Veranda beam and cut rafters'],origin,1)
+                earth=axis_hits(parts[wall],origin,1)
+                assert np.isclose(timber,-2.30).any() and np.isclose(earth,-1.27).any()
     roof=parts['Corrugated tin pitches']
     facing=np.cross(roof[:,1]-roof[:,0],roof[:,2]-roof[:,0])
     top=facing[:,2]>.00001
@@ -168,7 +178,7 @@ def measure(name):
             hits=axis_hits(section,[center+.146,center+.146,z],v)
             assert not len(hits),(label,hits)
     return dict(sha256=summary['sha256'],doors=details,fullyOpenWidth=clear,stairRises=rise,stepSupportRays=75,
-        floorAndHeadRays=21,pathWidth=.74,pathHeight=2.065,pathOffsetsTested=[-.04,0,.04],closedJambStopRays=24,roofPitches=evidence if name=='LOD0' else None,lathSeatRays=points if name=='LOD0' else None,outwardRoofTriangles=int(top.sum()),coplanarOverlap=0)
+        floorAndHeadRays=21,pathWidth=.74,pathHeight=2.065,pathOffsetsTested=[-.04,0,.04],closedJambStopRays=24,cheekBearingRays=18,roofPitches=evidence if name=='LOD0' else None,lathSeatRays=points if name=='LOD0' else None,outwardRoofTriangles=int(top.sum()),coplanarOverlap=0)
 results={n:measure(n) for n in ['LOD0','collision','LOD1','LOD2']}
 assert abs(results['LOD0']['fullyOpenWidth']-results['collision']['fullyOpenWidth'])<.002
 proof={}

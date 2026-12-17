@@ -102,6 +102,19 @@ def motions():
         conv=lambda q:sorted(tuple(int(x) for x in row) for row in q)
         assert conv(orig)==conv(ar)
         for v,ch in zip(settings['doors'],anim['channels']):
+            sample=anim['samplers'][ch['sampler']]
+            assert sample['interpolation']=='LINEAR'
+            def stream(i):
+                ar=a['accessors'][i];v0=a['bufferViews'][ar['bufferView']]
+                raw=b[v0['byteOffset']:v0['byteOffset']+v0['byteLength']]
+                return np.frombuffer(raw,'<f4').reshape(ar['count'],-1)
+            rate=settings['entryTiming']['gltfKeysPerSecond']
+            inputs=stream(sample['input'])[:,0]
+            assert np.array_equal(inputs,np.linspace(0,2,2*rate+1,dtype='<f4'))
+            quats=stream(sample['output'])
+            theta=np.deg2rad(v['degreesOpenY'])*np.minimum(inputs,2.-inputs)/2
+            assert np.max(np.abs(quats[:,1]-np.sin(theta)))<2e-7
+            assert np.max(np.abs(quats[:,3]-np.cos(theta)))<2e-7
             n=a['nodes'][ch['target']['node']]
             assert n['translation']==v['pivot'] and ch['target']['path']=='rotation'
             c=a['nodes'][n['children'][0]]

@@ -1,6 +1,6 @@
 {
   "LOD0": {
-    "sha256": "517b3ab305ea79bc4ea4eeedbe2998de7af9e0d4066e667079078d64cce5792d",
+    "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
     "doors": {
       "West entry": {
         "degrees": [
@@ -55,6 +55,7 @@
       0.04
     ],
     "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
     "roofPitches": {
       "-1": {
         "vertices": 692,
@@ -76,7 +77,7 @@
     "coplanarOverlap": 0
   },
   "collision": {
-    "sha256": "b426bec9665930969e2e8ffb33c4ec01ede37c6f68bb56a71b90bd63359ff16b",
+    "sha256": "f16de95f7c01ee4c699886f77e25a8b5b4dfbe54e8dcb0413283feda63431341",
     "doors": {
       "West entry": {
         "degrees": [
@@ -131,13 +132,14 @@
       0.04
     ],
     "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
     "roofPitches": null,
     "lathSeatRays": null,
     "outwardRoofTriangles": 4,
     "coplanarOverlap": 0
   },
   "LOD1": {
-    "sha256": "0a497619262eaba83f6d427c069177c8bce9bfee7c1e56471db52c4a23634bcb",
+    "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
     "doors": {
       "West entry": {
         "degrees": [
@@ -192,13 +194,14 @@
       0.04
     ],
     "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
     "roofPitches": null,
     "lathSeatRays": null,
     "outwardRoofTriangles": 4,
     "coplanarOverlap": 0
   },
   "LOD2": {
-    "sha256": "36f717e3029fc89f39a0643ba3815e85a6dd12ca2829fe81b444850bbc71ebcc",
+    "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
     "doors": {
       "West entry": {
         "degrees": [
@@ -253,6 +256,7 @@
       0.04
     ],
     "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
     "roofPitches": null,
     "lathSeatRays": null,
     "outwardRoofTriangles": 4,
@@ -381,8 +385,8 @@
     ]
   },
   "editable": {
-    "sha256": "92f3610170859bb0d2b48e984112d3ac00e4f84f42b199206b19bed9148ea43a",
-    "frontDifference": 6.705670517493916,
+    "sha256": "57643a6fae3e4f51ebc9abf1b162f9f976228397aadbec47c560ebbb84003c9d",
+    "frontDifference": 6.702128050101135,
     "comparison": "Reopened 16-sample Blender file versus GLB 96-sample front, mean absolute 8-bit sRGB over common opaque area"
   }
 }

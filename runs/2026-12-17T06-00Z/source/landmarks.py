@@ -33,7 +33,20 @@ def evidence(folder):
     f=frame(folder,'front')[:,:,3]>=128
     result['frontGroundAt150_432_704']=[int(np.where(f[:,x])[0][-1]) for x in [150,432,704]]
     result['gableEaveTopY_at233_630']=[int(np.where(right[:330,x])[0][0]) for x in [233,630]]
+    front=frame(folder,'front')
+    row=front[:,397:464,0].mean(1)
+    leads=[i for i in range(484,522) if row[i]-min(row[i-1],row[i-2])>=35]
+    groups=np.split(leads,np.where(np.diff(leads)>1)[0]+1)
+    assert len(groups)==3
+    result['frontThreeNosingPeaks']=[int(g[np.argmax(row[g])]) for g in groups]
+    side=frame(folder,'right')[:,294:307]
+    wood=(side[:,:,0].mean(1)<130)&(side[:,:,3].mean(1)>=128)
+    wood[:300]=False;wood[332:]=False
+    result['sidePorchBeamY_at294_307']=span(wood)
     return result
 data={folder:evidence(folder) for folder in ('reference','render')}
+a,b=data['reference'],data['render']
+assert np.max(abs(np.asarray(a['frontThreeNosingPeaks'])-b['frontThreeNosingPeaks']))<=1
+assert np.max(abs(np.asarray(a['sidePorchBeamY_at294_307'])-b['sidePorchBeamY_at294_307']))<=1
 print(data)
 (base/'benchmark'/'landmarks.json').write_text(json.dumps(data,indent=2)+'\n')
