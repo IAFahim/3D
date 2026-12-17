@@ -1,0 +1,15 @@
+{
+  "glb_recursively_loaded": true,
+  "separate_static_and_dynamic_collision": true,
+  "export_pivot_states_and_resets": 191,
+  "swept_leaf_clear_of_wall_plane_min_m": 0.0017875194549561435,
+  "shutter_pair_clearance_min_m": 0.0013075023889541626,
+  "moving_leaf_collider_bbox_max_delta_m": 0.01699995994567871,
+  "closed_collider_blocks_entry": true,
+  "open_analytic_proxy_path_samples": 642,
+  "open_proxy_clearance_to_panel_min_m": 0.07741293811798089,
+  "proxy_headroom_min_m": 0.14999992847442623,
+  "max_stepped_rise_m": 0.21666699647903442,
+  "route_is_engine_physics": false,
+  "scope": "Reimported actual GLBs; numeric body proxy clearance and sweep/reset; no live game controller or benchmark"
+}
