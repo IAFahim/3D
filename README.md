@@ -22,7 +22,7 @@ A scheduled run and a published building are different. This table tracks work b
 
 | Original UTC slot | Lane | Current stage | Next step |
 | --- | --- | --- | --- |
-| Dec 17, 08:00 | Village homes | LOD correction | Roof shimmer reduced in the reference renderer. The far billboard still jumps in brightness and silhouette; runtime validation and the full benchmark are pending. |
+| Dec 17, 08:00 | Village homes | Performance and LOD correction | All 1,024 instances visible in the 1080p reference test. Auto passed; forced LOD0 exceeded 1 second. Far billboard transitions still need correction. |
 | Dec 17, 08:12 | Modern homes | Checking reference views | Roof trim seam improved. The front and side views disagree on the guardrail by 44–46 cm; reconcile them before modeling. |
 | Dec 17, 08:24 | Heritage | Reference incomplete | Get a verified full copy, or regenerate once the full image can be saved reliably. |
 | Dec 17, 08:36 | Rural infrastructure | Reference needs correction | Save a corrected school reference with roof alignment verified before modeling. |
