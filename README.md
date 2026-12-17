@@ -22,7 +22,7 @@ A scheduled run and a published building are different. This table tracks work b
 
 | Original UTC slot | Lane | Current stage | Next step |
 | --- | --- | --- | --- |
-| Dec 17, 08:00 | Village homes | Full-detail benchmark failed | All 1,024 buildings stayed visible at 1080p and every comparison matched. Cold forced LOD0 improved to 0.974–0.989 s, but 11 of 42 forced frames still exceeded one second. Auto passed; far billboard transitions still need correction. |
+| Dec 17, 08:00 | Village homes | [Draft · Shon Plinth House](https://github.com/IAFahim/3D/tree/2e32cd3dc1d3657b01f402772866365879498375/runs/2026-12-17T08-00Z) | Blender source and LOD0–2 reopen independently. Forced full-detail benchmark failed; billboard transitions and independent review remain open. |
 | Dec 17, 08:12 | Modern homes | Reference alignment failed | Front and side rail heights disagree by 44–46 cm. The existing pier covers the right corner contact; a separate railing, clean background, and cross-section showing the actual deck socket are still required. No model started. |
 | Dec 17, 08:24 | Heritage | Reference alignment failed | The three views are recovered, but the right elevation closes a 169 mm roof opening against a 100 mm limit. No model yet. |
 | Dec 17, 08:36 | Rural infrastructure | Parked · Bhita reference alignment | A new roof solution must preserve the eaves and wall and meet the 100 mm limit. Original slot retained; no model started. |
