@@ -1,0 +1,998 @@
+{
+  "method": "Independent square crops of an unwarped original. One uniform isotropic scale and translation per view; no stretching, local image manipulation, or repaint. Bicubic premultiplied-alpha resampling, remove 0\u20136 incidental fringe alpha.",
+  "sourceSource": "Independent generated Sylhet design triptych with slate-palette and center-pipe-removal edits; no model renders served as source images.",
+  "target": "12.60m orthographic on 840\u00d7840, 66.6667 px/m. Shared eave row front/right and center axis; all residuals retained.",
+  "rawDimensions": [
+    2172,
+    724
+  ],
+  "source_sha256": "6641d33fcc89d05b56b32e2e4054e5131afe7db4937a29e4968fcba6b4832c45",
+  "images": [
+    {
+      "name": "front",
+      "path": "reference/front.png",
+      "source": "raw-triptych.png",
+      "source_sha256": "6641d33fcc89d05b56b32e2e4054e5131afe7db4937a29e4968fcba6b4832c45",
+      "sourceCropXYXY": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "scale": 0.9546752377443347,
+      "singleUniformInputToOutputAffine": [
+        0.9546752377443347,
+        0.0,
+        73.5006224606937,
+        0.0,
+        0.9546752377443347,
+        25.315201273814296
+      ],
+      "output_to_source_affine": [
+        1.0474766291862316,
+        0.0,
+        -76.99018425821727,
+        0.0,
+        1.0474766291862316,
+        -26.517081697465994
+      ],
+      "output_sha256": "e83c103c9ce6aa1059c9f42e692a0c1273b4e140e60d4c3890769ea9168b29c9",
+      "fullyTransparent": 499298,
+      "alpha128bbox": [
+        90,
+        219,
+        750,
+        618
+      ],
+      "rmsLandmarkPixels": 4.64,
+      "roofRMSPixels": 5.704,
+      "stairRMSPixels": 7.467,
+      "anchors": [
+        {
+          "name": "eave-left",
+          "originalCroppedPixels": [
+            18.4,
+            373.2
+          ],
+          "registeredPixels": [
+            91.0666,
+            381.6
+          ],
+          "modelProjectionPixels": [
+            84.66666666666663,
+            381.6
+          ],
+          "residualPixels": [
+            6.3999,
+            0.0
+          ],
+          "fitWeight": 3.0
+        },
+        {
+          "name": "eave-right",
+          "originalCroppedPixels": [
+            707.5,
+            373.2
+          ],
+          "registeredPixels": [
+            748.9334,
+            381.6
+          ],
+          "modelProjectionPixels": [
+            755.3333333333334,
+            381.6
+          ],
+          "residualPixels": [
+            -6.3999,
+            0.0
+          ],
+          "fitWeight": 3.0
+        },
+        {
+          "name": "ridge-left",
+          "originalCroppedPixels": [
+            275.0,
+            205.0
+          ],
+          "registeredPixels": [
+            336.0363,
+            221.0236
+          ],
+          "modelProjectionPixels": [
+            344.6666666666667,
+            215.66666666666663
+          ],
+          "residualPixels": [
+            -8.6304,
+            5.3569
+          ],
+          "fitWeight": 1.5
+        },
+        {
+          "name": "ridge-right",
+          "originalCroppedPixels": [
+            449.0,
+            205.0
+          ],
+          "registeredPixels": [
+            502.1498,
+            221.0236
+          ],
+          "modelProjectionPixels": [
+            495.3333333333333,
+            215.66666666666663
+          ],
+          "residualPixels": [
+            6.8165,
+            5.3569
+          ],
+          "fitWeight": 1.5
+        },
+        {
+          "name": "plinth-left-ground",
+          "originalCroppedPixels": [
+            41.0,
+            611.5
+          ],
+          "registeredPixels": [
+            112.6423,
+            609.0991
+          ],
+          "modelProjectionPixels": [
+            111.33333333333331,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            1.309,
+            2.4324
+          ],
+          "fitWeight": 1.6
+        },
+        {
+          "name": "plinth-right-ground",
+          "originalCroppedPixels": [
+            687.5,
+            611.5
+          ],
+          "registeredPixels": [
+            729.8398,
+            609.0991
+          ],
+          "modelProjectionPixels": [
+            728.6666666666667,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            1.1731,
+            2.4324
+          ],
+          "fitWeight": 1.6
+        },
+        {
+          "name": "left-wall-outer",
+          "originalCroppedPixels": [
+            52,
+            468
+          ],
+          "registeredPixels": [
+            123.1437,
+            472.1032
+          ],
+          "modelProjectionPixels": [
+            133.33333333333331,
+            null
+          ],
+          "residualPixels": [
+            -10.1896,
+            null
+          ],
+          "fitWeight": 1.4
+        },
+        {
+          "name": "right-wall-outer",
+          "originalCroppedPixels": [
+            676,
+            468
+          ],
+          "registeredPixels": [
+            718.8611,
+            472.1032
+          ],
+          "modelProjectionPixels": [
+            706.6666666666667,
+            null
+          ],
+          "residualPixels": [
+            12.1944,
+            null
+          ],
+          "fitWeight": 1.4
+        },
+        {
+          "name": "plinth-top-center",
+          "originalCroppedPixels": [
+            363.0,
+            568.0
+          ],
+          "registeredPixels": [
+            420.0477,
+            567.5707
+          ],
+          "modelProjectionPixels": [
+            420,
+            574.6666666666666
+          ],
+          "residualPixels": [
+            0.0477,
+            -7.096
+          ],
+          "fitWeight": 0.7
+        },
+        {
+          "name": "stair-bottom-center",
+          "originalCroppedPixels": [
+            363.5,
+            620.0
+          ],
+          "registeredPixels": [
+            420.5251,
+            617.2138
+          ],
+          "modelProjectionPixels": [
+            420,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            0.5251,
+            10.5471
+          ],
+          "fitWeight": 1.0
+        },
+        {
+          "name": "shutter-head--3.36",
+          "originalCroppedPixels": [
+            129.5,
+            413.0
+          ],
+          "registeredPixels": [
+            197.1311,
+            419.5961
+          ],
+          "modelProjectionPixels": [
+            196.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            1.1311,
+            -1.0706
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-sill--3.36",
+          "originalCroppedPixels": [
+            129.5,
+            498.0
+          ],
+          "registeredPixels": [
+            197.1311,
+            500.7435
+          ],
+          "modelProjectionPixels": [
+            196.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            1.1311,
+            0.0768
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-head--1.71",
+          "originalCroppedPixels": [
+            244.0,
+            413.0
+          ],
+          "registeredPixels": [
+            306.4414,
+            419.5961
+          ],
+          "modelProjectionPixels": [
+            306.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            0.4414,
+            -1.0706
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-sill--1.71",
+          "originalCroppedPixels": [
+            244.0,
+            498.0
+          ],
+          "registeredPixels": [
+            306.4414,
+            500.7435
+          ],
+          "modelProjectionPixels": [
+            306.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            0.4414,
+            0.0768
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-head-1.71",
+          "originalCroppedPixels": [
+            486.0,
+            413.0
+          ],
+          "registeredPixels": [
+            537.4728,
+            419.5961
+          ],
+          "modelProjectionPixels": [
+            534.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            3.4728,
+            -1.0706
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-sill-1.71",
+          "originalCroppedPixels": [
+            486.0,
+            498.0
+          ],
+          "registeredPixels": [
+            537.4728,
+            500.7435
+          ],
+          "modelProjectionPixels": [
+            534.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            3.4728,
+            0.0768
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-head-3.36",
+          "originalCroppedPixels": [
+            600.0,
+            413.0
+          ],
+          "registeredPixels": [
+            646.3058,
+            419.5961
+          ],
+          "modelProjectionPixels": [
+            644.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            2.3058,
+            -1.0706
+          ],
+          "fitWeight": 0.6
+        },
+        {
+          "name": "shutter-sill-3.36",
+          "originalCroppedPixels": [
+            600.0,
+            498.0
+          ],
+          "registeredPixels": [
+            646.3058,
+            500.7435
+          ],
+          "modelProjectionPixels": [
+            644.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            2.3058,
+            0.0768
+          ],
+          "fitWeight": 0.6
+        }
+      ]
+    },
+    {
+      "name": "right",
+      "path": "reference/right.png",
+      "source": "raw-triptych.png",
+      "source_sha256": "6641d33fcc89d05b56b32e2e4054e5131afe7db4937a29e4968fcba6b4832c45",
+      "sourceCropXYXY": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "scale": 0.9611812997645905,
+      "singleUniformInputToOutputAffine": [
+        0.9611812997645905,
+        0.0,
+        54.27051543957327,
+        0.0,
+        0.9611812997645905,
+        22.887138927854835
+      ],
+      "output_to_source_affine": [
+        1.0403864497206894,
+        0.0,
+        -56.46230888268949,
+        0.0,
+        1.0403864497206894,
+        -23.811469213415076
+      ],
+      "output_sha256": "15950d4917e6df92a10d831d416d578029e210b0c8a33552b416326b0c992d30",
+      "fullyTransparent": 551581,
+      "alpha128bbox": [
+        112,
+        216,
+        692,
+        611
+      ],
+      "rmsLandmarkPixels": 3.696,
+      "roofRMSPixels": 2.147,
+      "stairRMSPixels": 4.888,
+      "anchors": [
+        {
+          "name": "eave-front",
+          "originalCroppedPixels": [
+            97.5,
+            373.2
+          ],
+          "registeredPixels": [
+            147.9857,
+            381.6
+          ],
+          "modelProjectionPixels": [
+            146.66666666666669,
+            381.6
+          ],
+          "residualPixels": [
+            1.319,
+            0.0
+          ],
+          "fitWeight": 3.0
+        },
+        {
+          "name": "eave-back",
+          "originalCroppedPixels": [
+            663.5,
+            373.2
+          ],
+          "registeredPixels": [
+            692.0143,
+            381.6
+          ],
+          "modelProjectionPixels": [
+            693.3333333333333,
+            381.6
+          ],
+          "residualPixels": [
+            -1.319,
+            0.0
+          ],
+          "fitWeight": 3.0
+        },
+        {
+          "name": "roof-apex",
+          "originalCroppedPixels": [
+            385.0,
+            203.0
+          ],
+          "registeredPixels": [
+            424.3253,
+            218.0069
+          ],
+          "modelProjectionPixels": [
+            420.0,
+            215.66666666666663
+          ],
+          "residualPixels": [
+            4.3253,
+            2.3402
+          ],
+          "fitWeight": 2.5
+        },
+        {
+          "name": "rear-ground",
+          "originalCroppedPixels": [
+            645,
+            611.5
+          ],
+          "registeredPixels": [
+            674.2325,
+            610.6495
+          ],
+          "modelProjectionPixels": [
+            668.0,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            6.2325,
+            3.9828
+          ],
+          "fitWeight": 1.7
+        },
+        {
+          "name": "front-wall",
+          "originalCroppedPixels": [
+            227.0,
+            463.0
+          ],
+          "registeredPixels": [
+            272.4587,
+            467.9141
+          ],
+          "modelProjectionPixels": [
+            278.0,
+            null
+          ],
+          "residualPixels": [
+            -5.5413,
+            null
+          ],
+          "fitWeight": 1.4
+        },
+        {
+          "name": "back-wall",
+          "originalCroppedPixels": [
+            633.0,
+            463.0
+          ],
+          "registeredPixels": [
+            662.6983,
+            467.9141
+          ],
+          "modelProjectionPixels": [
+            661.3333333333334,
+            null
+          ],
+          "residualPixels": [
+            1.365,
+            null
+          ],
+          "fitWeight": 1.4
+        },
+        {
+          "name": "post-front",
+          "originalCroppedPixels": [
+            139.5,
+            481
+          ],
+          "registeredPixels": [
+            188.3553,
+            485.2153
+          ],
+          "modelProjectionPixels": [
+            188.66666666666663,
+            null
+          ],
+          "residualPixels": [
+            -0.3114,
+            null
+          ],
+          "fitWeight": 1.1
+        },
+        {
+          "name": "post-return",
+          "originalCroppedPixels": [
+            159,
+            481
+          ],
+          "registeredPixels": [
+            207.0983,
+            485.2153
+          ],
+          "modelProjectionPixels": [
+            207.0,
+            null
+          ],
+          "residualPixels": [
+            0.0983,
+            null
+          ],
+          "fitWeight": 1.1
+        },
+        {
+          "name": "first-tread-nose",
+          "originalCroppedPixels": [
+            60,
+            596
+          ],
+          "registeredPixels": [
+            111.9414,
+            595.7512
+          ],
+          "modelProjectionPixels": [
+            108.66666666666663,
+            596.0
+          ],
+          "residualPixels": [
+            3.2747,
+            -0.2488
+          ],
+          "fitWeight": 0.9
+        },
+        {
+          "name": "middle-tread-nose",
+          "originalCroppedPixels": [
+            78.0,
+            580
+          ],
+          "registeredPixels": [
+            129.2427,
+            580.3723
+          ],
+          "modelProjectionPixels": [
+            128.66666666666663,
+            585.3333333333334
+          ],
+          "residualPixels": [
+            0.576,
+            -4.961
+          ],
+          "fitWeight": 0.7
+        },
+        {
+          "name": "upper-tread-nose",
+          "originalCroppedPixels": [
+            91.5,
+            566
+          ],
+          "registeredPixels": [
+            142.2186,
+            566.9158
+          ],
+          "modelProjectionPixels": [
+            148.66666666666663,
+            574.6666666666666
+          ],
+          "residualPixels": [
+            -6.4481,
+            -7.7509
+          ],
+          "fitWeight": 0.7
+        },
+        {
+          "name": "stair-bottom",
+          "originalCroppedPixels": [
+            63,
+            611.5
+          ],
+          "registeredPixels": [
+            114.8249,
+            610.6495
+          ],
+          "modelProjectionPixels": [
+            108.66666666666663,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            6.1582,
+            3.9828
+          ],
+          "fitWeight": 0.9
+        },
+        {
+          "name": "shutter-head--0.65",
+          "originalCroppedPixels": [
+            331.5,
+            413.0
+          ],
+          "registeredPixels": [
+            372.9021,
+            419.855
+          ],
+          "modelProjectionPixels": [
+            376.6666666666667,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            -3.7646,
+            -0.8117
+          ],
+          "fitWeight": 0.8
+        },
+        {
+          "name": "shutter-sill--0.65",
+          "originalCroppedPixels": [
+            331.5,
+            499.0
+          ],
+          "registeredPixels": [
+            372.9021,
+            502.5166
+          ],
+          "modelProjectionPixels": [
+            376.6666666666667,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            -3.7646,
+            1.8499
+          ],
+          "fitWeight": 0.8
+        },
+        {
+          "name": "shutter-head-2.28",
+          "originalCroppedPixels": [
+            534.0,
+            413.0
+          ],
+          "registeredPixels": [
+            567.5413,
+            419.855
+          ],
+          "modelProjectionPixels": [
+            572.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            -4.4587,
+            -0.8117
+          ],
+          "fitWeight": 0.8
+        },
+        {
+          "name": "shutter-sill-2.28",
+          "originalCroppedPixels": [
+            534.0,
+            499.0
+          ],
+          "registeredPixels": [
+            567.5413,
+            502.5166
+          ],
+          "modelProjectionPixels": [
+            572.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            -4.4587,
+            1.8499
+          ],
+          "fitWeight": 0.8
+        }
+      ]
+    },
+    {
+      "name": "top",
+      "path": "reference/top.png",
+      "source": "raw-triptych.png",
+      "source_sha256": "6641d33fcc89d05b56b32e2e4054e5131afe7db4937a29e4968fcba6b4832c45",
+      "sourceCropXYXY": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "scale": 1.094058510599952,
+      "singleUniformInputToOutputAffine": [
+        1.094058510599952,
+        0.0,
+        15.417162780137687,
+        0.0,
+        1.094058510599952,
+        19.24636756723754
+      ],
+      "output_to_source_affine": [
+        0.9140278973303055,
+        0.0,
+        -14.091716878728297,
+        0.0,
+        0.9140278973303055,
+        -17.591716878728317
+      ],
+      "output_sha256": "45d4f857306c5b2fd63b09a9cbd50c3fa8fab8aa2a882c2d2ebf07e327046ffa",
+      "fullyTransparent": 332852,
+      "alpha128bbox": [
+        84,
+        149,
+        758,
+        740
+      ],
+      "rmsLandmarkPixels": 4.896,
+      "roofRMSPixels": 4.37,
+      "stairRMSPixels": 5.52,
+      "anchors": [
+        {
+          "name": "roof-left-mid",
+          "originalCroppedPixels": [
+            62.5,
+            367.0
+          ],
+          "registeredPixels": [
+            83.7958,
+            420.7658
+          ],
+          "modelProjectionPixels": [
+            84.66666666666663,
+            null
+          ],
+          "residualPixels": [
+            -0.8709,
+            null
+          ],
+          "fitWeight": 3.2
+        },
+        {
+          "name": "roof-right-mid",
+          "originalCroppedPixels": [
+            677.5,
+            367.0
+          ],
+          "registeredPixels": [
+            756.6418,
+            420.7658
+          ],
+          "modelProjectionPixels": [
+            755.3333333333334,
+            null
+          ],
+          "residualPixels": [
+            1.3085,
+            null
+          ],
+          "fitWeight": 3.2
+        },
+        {
+          "name": "roof-back-mid",
+          "originalCroppedPixels": [
+            369.0,
+            119.5
+          ],
+          "registeredPixels": [
+            419.1248,
+            149.9864
+          ],
+          "modelProjectionPixels": [
+            null,
+            146.66666666666669
+          ],
+          "residualPixels": [
+            null,
+            3.3197
+          ],
+          "fitWeight": 3.2
+        },
+        {
+          "name": "roof-front-mid",
+          "originalCroppedPixels": [
+            302.0,
+            613.5
+          ],
+          "registeredPixels": [
+            345.8228,
+            690.4513
+          ],
+          "modelProjectionPixels": [
+            null,
+            693.3333333333333
+          ],
+          "residualPixels": [
+            null,
+            -2.882
+          ],
+          "fitWeight": 3.2
+        },
+        {
+          "name": "ridge-joint-left",
+          "originalCroppedPixels": [
+            308.0,
+            367.0
+          ],
+          "registeredPixels": [
+            352.3872,
+            420.7658
+          ],
+          "modelProjectionPixels": [
+            344.6666666666667,
+            420.0
+          ],
+          "residualPixels": [
+            7.7205,
+            0.7658
+          ],
+          "fitWeight": 1.2
+        },
+        {
+          "name": "ridge-joint-right",
+          "originalCroppedPixels": [
+            431.0,
+            367.0
+          ],
+          "registeredPixels": [
+            486.9564,
+            420.7658
+          ],
+          "modelProjectionPixels": [
+            495.3333333333333,
+            420.0
+          ],
+          "residualPixels": [
+            -8.3769,
+            0.7658
+          ],
+          "fitWeight": 1.2
+        },
+        {
+          "name": "stair-end-mid",
+          "originalCroppedPixels": [
+            369.0,
+            658.0
+          ],
+          "registeredPixels": [
+            419.1248,
+            739.1369
+          ],
+          "modelProjectionPixels": [
+            420.0,
+            731.3333333333334
+          ],
+          "residualPixels": [
+            -0.8752,
+            7.8036
+          ],
+          "fitWeight": 0.7
+        },
+        {
+          "name": "stair-end-left",
+          "originalCroppedPixels": [
+            321.0,
+            657.0
+          ],
+          "registeredPixels": [
+            366.6099,
+            738.0428
+          ],
+          "modelProjectionPixels": [
+            371.3333333333333,
+            731.3333333333334
+          ],
+          "residualPixels": [
+            -4.7234,
+            6.7095
+          ],
+          "fitWeight": 0.55
+        },
+        {
+          "name": "stair-end-right",
+          "originalCroppedPixels": [
+            417.0,
+            657.0
+          ],
+          "registeredPixels": [
+            471.6396,
+            738.0428
+          ],
+          "modelProjectionPixels": [
+            468.6666666666667,
+            731.3333333333334
+          ],
+          "residualPixels": [
+            2.9729,
+            6.7095
+          ],
+          "fitWeight": 0.55
+        }
+      ]
+    }
+  ]
+}

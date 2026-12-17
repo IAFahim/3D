@@ -17,8 +17,9 @@ WINDOWS=[
 POSTS=[-4.385,-2.60,-.84,.84,2.60,4.385]
 BEAM_Z=3.36
 BEAM_T=3.49
+RETURN_Z=3.055
 INK={
- 'riser':'6e6052','riser2':'786957','riser3':'81715d','stairNose':'a38e75','rain':'634d43','rainLip':'846a58','stone':'695c53','stone2':'7c6c60','landing':'9b8a73','mortar':'8e685c','brick0':'824b39','brick1':'9d5b43','brick2':'a36348','brick3':'a77056','brick4':'83594b',
+ 'riser':'6e6052','riser2':'786957','riser3':'81715d','stairNose':'b09d81','tread0':'8d7a64','tread1':'a18c72','tread2':'ae9a80','rain':'634d43','rainLip':'846a58','stone':'695c53','stone2':'7c6c60','landing':'9b8a73','mortar':'8e685c','brick0':'824b39','brick1':'9d5b43','brick2':'a36348','brick3':'a77056','brick4':'83594b',
  'lime':'eee5d0','limeShade':'d7ccb1','warm':'d8bfa0','pale':'e7d7b6','plaster':'d6c6ab','groundSeal':'3b342e',
  'frame':'4f3125','edge':'684435','timber':'5e3929','stile':'744b36','rail':'815740','panel':'7b5036','panel2':'8b5d44','dark':'503228','hinge':'646365','brass':'988468',
  'teal':'437f78','sunSL':'5a8e80','shadowSL':'3a746a','trim':'3f6862',
@@ -56,7 +57,9 @@ def base(m, lod):
   z=.16*(k+1)
   if lod<=1:
    m.prism([(-.73,yf,0),(.73,yf,0),(.73,yf+.30,0),(-.73,yf+.30,0)],(0,0,z-.021),'landing',{0:['riser','riser2','riser3'][k]})
-   m.prism([(-.73,yf,z-.021),(.73,yf,z-.021),(.73,yf+.30,z-.021),(-.73,yf+.30,z-.021)],(0,0,.021),'landing',{0:'stairNose'})
+   ym=yf+.028
+   for lo,hi,ink in ((yf,ym,'stairNose'),(ym,yf+.30,f'tread{k}')):
+    m.prism([(-.73,lo,z-.021),(.73,lo,z-.021),(.73,hi,z-.021),(-.73,hi,z-.021)],(0,0,.021),ink)
   else:m.prism([(-.73,yf,0),(.73,yf,0),(.73,yf+.30,0),(-.73,yf+.30,0)],(0,0,z),'landing',{0:'riser'})
 
 def open_dims(kind,u,side):
@@ -140,7 +143,7 @@ class Wall:
     anchors=[p(left,-.024,z+.023),p(right,-.024,z+.023),p(right,.061,z+step*.76),p(left,.061,z+step*.76)]
     ink=('teal','sunSL','shadowSL')[(i+j)%3]
     if self.lod==0:m.prism(anchors,(0,0,.016),ink,omit_sides=(1,3))
-    else:m.face(anchors if self.side in ('back','left') else anchors[::-1],ink)
+    else:m.face(anchors[::-1] if self.side in ('back','left') else anchors,ink)
  def normal(self):
   m=self.m;b=self.box
   l,r=self.bound
@@ -257,9 +260,14 @@ def entry(m,lod,state=False):
     for j in range(4):
      L=a+.076+j*(c-a-.156)/4
      m.face([(L,front-.001,z0),(L+(c-a-.156)/4-.004,front-.001,z0),(L+(c-a-.156)/4-.004,front-.001,z1),(L,front-.001,z1)],'panel' if j%2 else 'panel2')
-   for y in (front-.035,rear+.010):
-    m.box(sign*.075-.023,sign*.075+.023,y,y+.012,1.40,1.47,'brass')
-    m.box(sign*.075-.010,sign*.075+.010,y-.006,y+.019,1.415,1.460,'dark')
+   # Each 3 mm-deep mortise seats its mounting plate into solid leaf timber;
+   # the handle body overlaps the plate by a second 5 mm independently.
+   center=sign*.075
+   pad=[[front-.025,front-.010],[rear-.003,rear+.014]]
+   grip=[[front-.042,front-.020],[rear+.009,rear+.029]]
+   for (y0,y1),(g0,g1) in zip(pad,grip):
+    m.box(center-.023,center+.023,y0,y1,1.40,1.47,'brass')
+    m.box(center-.010,center+.010,g0,g1,1.415,1.460,'dark')
    for z in (.75,1.72,2.65):
     cylinder(m,sign*.616,rear+.012,z+.012,.0078,.020,'hinge',bore=.0045)
     u,v=sorted((sign*.592,sign*.617))
@@ -318,31 +326,59 @@ def inside(m,lod):
     b(xx,xx+.010,lo+.028,hi-.023,2.39,2.48,'stile')
  return p
 
+def seat_rafter(m,x):
+ w=.0325
+ p,q=x-w,x+w
+ y0,y1=-4.045,YF
+ k=lambda u:-EY+(EX-abs(u))*EY/RUN_X
+ cuts=[(y0,y0)]
+ split=[y0<k(u)<y1 for u in (p,q)]
+ assert split[0]==split[1]
+ if all(split):cuts.append((k(p),k(q)))
+ cuts.append((y1,y1))
+ for i,(a,b) in enumerate(zip(cuts,cuts[1:])):
+  xy=[(p,a[0]),(q,a[1]),(q,b[1]),(p,b[0])]
+  top=[(u,v,rh(u,v)-.046) for u,v in xy]
+  bot=[(u,v,z-.069) for u,v,z in top]
+  m.face(top,'bracket')
+  m.face(bot[::-1],'bracket')
+  for j in (0,1,2,3):
+   # A miter has joined wall surfaces and no hidden cap at the joint.
+   if (j==0 and i!=0) or (j==2 and i!=len(cuts)-2):continue
+   n=(j+1)%4
+   m.face([bot[j],bot[n],top[n],top[j]],'bracket')
+
 def veranda(m,lod):
  m.part('Full-length veranda posts, bearing beam and raised ties')
  b=m.box
  for x in POSTS:
-  b(x-.071,x+.071,-3.541,-3.399,F,BEAM_Z,'timber')
+  outer=abs(x)==POSTS[-1]
+  s=.056 if outer else .071
+  g0,g1=-3.47-s,-3.47+s
+  b(x-.071,x+.071,g0,g1,F,BEAM_Z,'timber')
   if lod==0:
-   b(x-.090,x-.071,-3.549,-3.391,F,.655,'edge')
-   b(x+.071,x+.090,-3.549,-3.391,F,.655,'edge')
-   b(x-.071,x+.071,-3.549,-3.541,F,.655,'edge')
-   b(x-.071,x+.071,-3.399,-3.391,F,.655,'edge')
-  h=rh(x,-3.47)-.060
-  b(x-.051,x+.051,-3.52,-3.42,BEAM_T,h,'timber')
+   b(x-.090,x-.071,g0-.008,g1+.008,F,.655,'edge')
+   b(x+.071,x+.090,g0-.008,g1+.008,F,.655,'edge')
+   b(x-.071,x+.071,g0-.008,g0,F,.655,'edge')
+   b(x-.071,x+.071,g1,g1+.008,F,.655,'edge')
   if lod==0:
-   for s in (-1,1):
-    if (x==POSTS[0] and s<0) or (x==POSTS[-1] and s>0):continue
-    m.beam((x+s*.064,-3.47,BEAM_Z-.32),(x+s*.35,-3.47,BEAM_Z+.009),.066,.07,'bracket')
+   for sign in (-1,1):
+    if (x==POSTS[0] and sign<0) or (x==POSTS[-1] and sign>0):continue
+    m.beam((x+sign*.064,-3.47,BEAM_Z-.32),(x+sign*.35,-3.47,BEAM_Z+.009),.066,.07,'bracket')
  b(-4.52,4.52,-3.57,-3.37,BEAM_Z,BEAM_T,'edge')
+ m.part('Raised rafter ties on veranda face beam')
+ for x in POSTS:
+  h=rh(x,-3.47)-(.098 if lod<=1 else .060)
+  b(x-.051,x+.051,-3.52,-3.42,BEAM_T,h,'timber')
+ m.part('Bearing veranda return posts and low end headers')
  for x in (POSTS[0],POSTS[-1]):
-  b(x-.063,x+.063,-3.258,-3.132,F,BEAM_Z,'timber')
-  b(x-.070,x+.070,-3.37,YF,BEAM_Z,BEAM_T,'edge')
+  b(x-.063,x+.063,-3.242,-3.148,F,RETURN_Z+.024,'timber')
+  sign=1 if x>0 else -1
+  a,c=sorted((sign*(X-.022),sign*(abs(x)+.070)))
+  b(a,c,-3.379,YF+.064,RETURN_Z,BEAM_T-.005,'edge')
  if lod<=1:
   m.part('Veranda rafters meet the continuous roof slope')
-  for x in POSTS:
-   a,c=-4.045,YF
-   m.beam((x,a,rh(x,a)-.08),(x,c,rh(x,c)-.080),.065,.07,'bracket')
+  for x in POSTS:seat_rafter(m,x)
 
 def rainwater(m,lod):
  if lod==3:return

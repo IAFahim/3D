@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse,hashlib,json,shutil
 from PIL import Image
 import numpy as np
-from build import EX,EY,EH,RH,RIDGE,STAIR_FRONT,PLINTH_FRONT,F,YF,YB,X,POSTS
+from build import EX,EY,EH,RH,RIDGE,STAIR_FRONT,PLINTH_FRONT,F,YF,YB,X,RETURN_Z
 from mesh import BASE
 
 PIX=840/12.6
@@ -19,6 +19,7 @@ STEPS=top(STAIR_FRONT)
 def main():
  parser=argparse.ArgumentParser(description=__doc__)
  parser.add_argument('image',type=Path)
+ parser.add_argument('--right-elevation',type=Path,default=None)
  args=parser.parse_args()
  q=args.image.read_bytes()
  raw=Image.open(args.image).convert('RGBA')
@@ -75,6 +76,33 @@ def main():
   ('stair-end-left',(321.,657.),(x(-.73),STEPS),.55),
   ('stair-end-right',(417.,657.),(x(.73),STEPS),.55),
  ])
+ right_alt=None
+ if args.right_elevation:
+  no_perspective=args.right_elevation.read_bytes()
+  rpath=path/'raw-right-r3.png'
+  if args.right_elevation.resolve()!=rpath.resolve():rpath.write_bytes(no_perspective)
+  r=Image.open(rpath).convert('RGBA')
+  assert r.size==(1254,1254) and r.getchannel('A').getextrema()==(0,255)
+  right_alt=(r,rpath,hashlib.sha256(no_perspective).hexdigest())
+  right=[
+   ('eave-front',(135.,604.),(x(-EY),EAVE),2.4),
+   ('eave-back',(1181.,604.),(x(EY),EAVE),2.4),
+   ('roof-apex',(667.,260.),(420.,APEX),3.4),
+   ('rear-ground',(1158.,1062.),(x(3.72),GRADE),1.5),
+   ('front-wall',(377.,737.),(x(YF),None),1.8),
+   ('back-wall',(1132.,737.),(x(YB),None),1.8),
+   ('post-front',(199.,735.),(x(-3.47),None),1.1),
+   ('post-return',(233.5,735.),(x(-3.195),None),1.1),
+   ('side-header-underside',(293.,655.),(None,y(RETURN_Z)),1.1),
+   ('deck-surface',(293.,968.),(None,FLOOR),1.5),
+   ('first-tread-nose',(77.5,1029.),(x(STAIR_FRONT),y(.16)),.65),
+   ('middle-tread-nose',(114.,998.),(x(STAIR_FRONT+.30),y(.32)),.65),
+   ('upper-tread-nose',(152.,969.),(x(STAIR_FRONT+.60),FLOOR),.65),
+   ('stair-bottom',(77.5,1062.),(x(STAIR_FRONT),GRADE),.7)]
+  for u,v in ((571.,-.65),(949.,2.28)):
+   right.extend((('shutter-head-%g'%v,(u,682.),(x(v),y(2.79)),.65),
+                 ('shutter-sill-%g'%v,(u,846.),(x(v),y(1.59)),.65)))
+  plan['right']=((658.5,604.),(420.,EAVE),right)
  results=[]
  for i,(name,(src,dst,rows)) in enumerate(plan.items()):
   nom=np.zeros(2);denom=np.zeros(2)
@@ -87,8 +115,12 @@ def main():
   offset=[float(dst[j]-scale*src[j]) for j in range(2)]
   forward=[scale,0.,offset[0],0.,scale,offset[1]]
   inverse=[1./scale,0.,-offset[0]/scale,0.,1./scale,-offset[1]/scale]
+  picture,picturepath,sourcehash=raw,source,originalhash
   crop=[i*724,0,(i+1)*724,724]
-  a=raw.crop(crop).convert('RGBa').transform((840,840),Image.Transform.AFFINE,inverse,resample=Image.Resampling.BICUBIC,fillcolor=(0,0,0,0)).convert('RGBA')
+  if name=='right' and right_alt:
+   picture,picturepath,sourcehash=right_alt
+   crop=[0,0,*picture.size]
+  a=picture.crop(crop).convert('RGBa').transform((840,840),Image.Transform.AFFINE,inverse,resample=Image.Resampling.BICUBIC,fillcolor=(0,0,0,0)).convert('RGBA')
   data=np.asarray(a).copy()
   data[data[:,:,3]<=6]=0
   m=Image.fromarray(data);file=path/(name+'.png');m.save(file,optimize=True)
@@ -100,7 +132,7 @@ def main():
    if n.startswith(('stair','first-tread','middle-tread','upper-tread')):step.extend(j for j in r if j is not None)
    if n.startswith(('eave','ridge','roof')):roof.extend(j for j in r if j is not None)
    marks.append(dict(name=n,originalCroppedPixels=v,registeredPixels=track,modelProjectionPixels=w,residualPixels=r,fitWeight=weight))
-  summary=dict(name=name,path='reference/'+file.name,source='raw-triptych.png',source_sha256=originalhash,
+  summary=dict(name=name,path='reference/'+file.name,source=picturepath.name,source_sha256=sourcehash,
     sourceCropXYXY=crop,scale=scale,singleUniformInputToOutputAffine=forward,output_to_source_affine=inverse,
     output_sha256=hashlib.sha256(file.read_bytes()).hexdigest(),fullyTransparent=int(np.count_nonzero(data[:,:,3]==0)),
     alpha128bbox=list(m.getchannel('A').point(lambda a:255 if a>=128 else 0).getbbox()),
@@ -117,6 +149,10 @@ def main():
   sourceSource='Independent generated Sylhet design triptych with slate-palette and center-pipe-removal edits; no model renders served as source images.',
   target='12.60m orthographic on 840×840, 66.6667 px/m. Shared eave row front/right and center axis; all residuals retained.',
   rawDimensions=[2172,724],source_sha256=originalhash,images=results)
+ if right_alt:
+  ans['sourceSource']+=' Round 3 uses an independently generated true right elevation; the earlier source plate and independently registered side are preserved unchanged.'
+  ans['replacementRight']=dict(source=right_alt[1].name,dimensions=right_alt[0].size,source_sha256=right_alt[2],
+     oldRegistration='round-2-registration.json',oldSideImage='right-r2-original.png')
  (path/'registration.json').write_text(json.dumps(ans,indent=2)+'\n')
 if __name__=='__main__':main()
 

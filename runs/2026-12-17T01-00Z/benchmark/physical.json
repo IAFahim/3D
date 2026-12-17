@@ -1,6 +1,6 @@
 {
   "visual": {
-    "inputSHA256": "4d5156bb319b5bfac2153dc25039c42dae1b1164480073f8ce554ed75e63e164",
+    "inputSHA256": "6fe6088a119f96d969a91ccd85053920bc3f9972d264c646c1b9bf5a327e835c",
     "leafMotion0_to90degStepHalf": [
       {
         "component": "Entry left leaf",
@@ -101,7 +101,7 @@
     "openRoomDoorRays": 6
   },
   "collision": {
-    "inputSHA256": "bbd9a44bc9145de516a2217dbab1864babeef0fc32231afefc7a296ade4238a8",
+    "inputSHA256": "fbc0e27b7e07ccb1b3e87575eff43abaa68e93b8150a889b9a7b83d3e8150a62",
     "leafMotion0_to90degStepHalf": [
       {
         "component": "Entry left leaf",

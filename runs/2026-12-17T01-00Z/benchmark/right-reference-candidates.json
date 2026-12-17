@@ -1,0 +1,715 @@
+{
+  "method": "One scalar and translation per independent source, anchored to the same model axes and eave, unchanged GLB raw triangle silhouette (transparent-alpha half threshold). Photoshop-style stretching, local retouching, and using the actual render as source are not permitted. Raster mask is diagnostic, not the final Blender composition.",
+  "modelSHA256": "6fe6088a119f96d969a91ccd85053920bc3f9972d264c646c1b9bf5a327e835c",
+  "selected": "current",
+  "candidates": {
+    "current": {
+      "binarySilhouetteIoU": 0.9139002693009661,
+      "supportPixels": 154422,
+      "alphaHalfBounds": [
+        122,
+        205,
+        694,
+        617
+      ],
+      "openBayAlphaRunsAtX240": [
+        322,
+        408,
+        568,
+        617
+      ],
+      "source": "raw-right-r3.png",
+      "source_sha256": "aebf300bede1c88eeb7bfdb9407ea41ea28f05db3a0d27b29225d322692c81a4",
+      "scale": 0.5127238933295106,
+      "rmsLandmarkPixels": 6.638,
+      "singleUniformInputToOutputAffine": [
+        0.5127238933295106,
+        0.0,
+        82.37131624251725,
+        0.0,
+        0.5127238933295106,
+        71.9147684289756
+      ],
+      "anchors": [
+        {
+          "name": "eave-front",
+          "originalCroppedPixels": [
+            135.0,
+            604.0
+          ],
+          "registeredPixels": [
+            151.589,
+            381.6
+          ],
+          "modelProjectionPixels": [
+            146.66666666666669,
+            381.6
+          ],
+          "residualPixels": [
+            4.9223,
+            0.0
+          ],
+          "fitWeight": 2.4
+        },
+        {
+          "name": "eave-back",
+          "originalCroppedPixels": [
+            1181.0,
+            604.0
+          ],
+          "registeredPixels": [
+            687.8982,
+            381.6
+          ],
+          "modelProjectionPixels": [
+            693.3333333333333,
+            381.6
+          ],
+          "residualPixels": [
+            -5.4351,
+            0.0
+          ],
+          "fitWeight": 2.4
+        },
+        {
+          "name": "roof-apex",
+          "originalCroppedPixels": [
+            667.0,
+            260.0
+          ],
+          "registeredPixels": [
+            424.3582,
+            205.223
+          ],
+          "modelProjectionPixels": [
+            420.0,
+            215.66666666666663
+          ],
+          "residualPixels": [
+            4.3582,
+            -10.4437
+          ],
+          "fitWeight": 3.4
+        },
+        {
+          "name": "rear-ground",
+          "originalCroppedPixels": [
+            1158.0,
+            1062.0
+          ],
+          "registeredPixels": [
+            676.1056,
+            616.4275
+          ],
+          "modelProjectionPixels": [
+            668.0,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            8.1056,
+            9.7608
+          ],
+          "fitWeight": 1.5
+        },
+        {
+          "name": "front-wall",
+          "originalCroppedPixels": [
+            377.0,
+            737.0
+          ],
+          "registeredPixels": [
+            275.6682,
+            449.7923
+          ],
+          "modelProjectionPixels": [
+            278.0,
+            null
+          ],
+          "residualPixels": [
+            -2.3318,
+            null
+          ],
+          "fitWeight": 1.8
+        },
+        {
+          "name": "back-wall",
+          "originalCroppedPixels": [
+            1132.0,
+            737.0
+          ],
+          "registeredPixels": [
+            662.7748,
+            449.7923
+          ],
+          "modelProjectionPixels": [
+            661.3333333333334,
+            null
+          ],
+          "residualPixels": [
+            1.4415,
+            null
+          ],
+          "fitWeight": 1.8
+        },
+        {
+          "name": "post-front",
+          "originalCroppedPixels": [
+            199.0,
+            735.0
+          ],
+          "registeredPixels": [
+            184.4034,
+            448.7668
+          ],
+          "modelProjectionPixels": [
+            188.66666666666663,
+            null
+          ],
+          "residualPixels": [
+            -4.2633,
+            null
+          ],
+          "fitWeight": 1.1
+        },
+        {
+          "name": "post-return",
+          "originalCroppedPixels": [
+            233.5,
+            735.0
+          ],
+          "registeredPixels": [
+            202.0923,
+            448.7668
+          ],
+          "modelProjectionPixels": [
+            207.0,
+            null
+          ],
+          "residualPixels": [
+            -4.9077,
+            null
+          ],
+          "fitWeight": 1.1
+        },
+        {
+          "name": "side-header-underside",
+          "originalCroppedPixels": [
+            293.0,
+            655.0
+          ],
+          "registeredPixels": [
+            232.5994,
+            407.7489
+          ],
+          "modelProjectionPixels": [
+            null,
+            403.0
+          ],
+          "residualPixels": [
+            null,
+            4.7489
+          ],
+          "fitWeight": 1.1
+        },
+        {
+          "name": "deck-surface",
+          "originalCroppedPixels": [
+            293.0,
+            968.0
+          ],
+          "registeredPixels": [
+            232.5994,
+            568.2315
+          ],
+          "modelProjectionPixels": [
+            null,
+            574.6666666666666
+          ],
+          "residualPixels": [
+            null,
+            -6.4352
+          ],
+          "fitWeight": 1.5
+        },
+        {
+          "name": "first-tread-nose",
+          "originalCroppedPixels": [
+            77.5,
+            1029.0
+          ],
+          "registeredPixels": [
+            122.1074,
+            599.5077
+          ],
+          "modelProjectionPixels": [
+            108.66666666666663,
+            596.0
+          ],
+          "residualPixels": [
+            13.4407,
+            3.5077
+          ],
+          "fitWeight": 0.65
+        },
+        {
+          "name": "middle-tread-nose",
+          "originalCroppedPixels": [
+            114.0,
+            998.0
+          ],
+          "registeredPixels": [
+            140.8218,
+            583.6132
+          ],
+          "modelProjectionPixels": [
+            128.66666666666663,
+            585.3333333333334
+          ],
+          "residualPixels": [
+            12.1551,
+            -1.7201
+          ],
+          "fitWeight": 0.65
+        },
+        {
+          "name": "upper-tread-nose",
+          "originalCroppedPixels": [
+            152.0,
+            969.0
+          ],
+          "registeredPixels": [
+            160.3053,
+            568.7442
+          ],
+          "modelProjectionPixels": [
+            148.66666666666663,
+            574.6666666666666
+          ],
+          "residualPixels": [
+            11.6386,
+            -5.9225
+          ],
+          "fitWeight": 0.65
+        },
+        {
+          "name": "stair-bottom",
+          "originalCroppedPixels": [
+            77.5,
+            1062.0
+          ],
+          "registeredPixels": [
+            122.1074,
+            616.4275
+          ],
+          "modelProjectionPixels": [
+            108.66666666666663,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            13.4407,
+            9.7608
+          ],
+          "fitWeight": 0.7
+        },
+        {
+          "name": "shutter-head--0.65",
+          "originalCroppedPixels": [
+            571.0,
+            682.0
+          ],
+          "registeredPixels": [
+            375.1367,
+            421.5925
+          ],
+          "modelProjectionPixels": [
+            376.6666666666667,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            -1.53,
+            0.9258
+          ],
+          "fitWeight": 0.65
+        },
+        {
+          "name": "shutter-sill--0.65",
+          "originalCroppedPixels": [
+            571.0,
+            846.0
+          ],
+          "registeredPixels": [
+            375.1367,
+            505.6792
+          ],
+          "modelProjectionPixels": [
+            376.6666666666667,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            -1.53,
+            5.0125
+          ],
+          "fitWeight": 0.65
+        },
+        {
+          "name": "shutter-head-2.28",
+          "originalCroppedPixels": [
+            949.0,
+            682.0
+          ],
+          "registeredPixels": [
+            568.9463,
+            421.5925
+          ],
+          "modelProjectionPixels": [
+            572.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            -3.0537,
+            0.9258
+          ],
+          "fitWeight": 0.65
+        },
+        {
+          "name": "shutter-sill-2.28",
+          "originalCroppedPixels": [
+            949.0,
+            846.0
+          ],
+          "registeredPixels": [
+            568.9463,
+            505.6792
+          ],
+          "modelProjectionPixels": [
+            572.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            -3.0537,
+            5.0125
+          ],
+          "fitWeight": 0.65
+        }
+      ]
+    },
+    "alternate": {
+      "binarySilhouetteIoU": 0.9096569373805435,
+      "supportPixels": 149256,
+      "alphaHalfBounds": [
+        126,
+        205,
+        699,
+        602
+      ],
+      "openBayAlphaRunsAtX240": [
+        315,
+        405,
+        562,
+        602
+      ],
+      "source": "raw-right-r3-alternate.png",
+      "source_sha256": "c8616c704b632c0512ae863e9971646c8127475d0eac8bdb01d704a6e55d1220",
+      "scale": 0.5360433004080033,
+      "singleUniformInputToOutputAffine": [
+        0.5360433004080033,
+        0.0,
+        68.89163823275783,
+        0.0,
+        0.5360433004080033,
+        51.933370249077996
+      ],
+      "rmsLandmarkPixels": 8.20661990509288,
+      "anchors": [
+        {
+          "name": "eave-front",
+          "originalPixels": [
+            139.0,
+            615.0
+          ],
+          "targetPixels": [
+            146.66666666666669,
+            381.6
+          ],
+          "residualPixels": [
+            -3.265,
+            0.0
+          ],
+          "weight": 2.4
+        },
+        {
+          "name": "eave-back",
+          "originalPixels": [
+            1172.0,
+            615.0
+          ],
+          "targetPixels": [
+            693.3333333333333,
+            381.6
+          ],
+          "residualPixels": [
+            3.801,
+            0.0
+          ],
+          "weight": 2.4
+        },
+        {
+          "name": "roof-apex",
+          "originalPixels": [
+            662.0,
+            286.0
+          ],
+          "targetPixels": [
+            420.0,
+            215.66666666666663
+          ],
+          "residualPixels": [
+            3.752,
+            -10.425
+          ],
+          "weight": 3.4
+        },
+        {
+          "name": "rear-ground",
+          "originalPixels": [
+            1131.0,
+            1026.0
+          ],
+          "targetPixels": [
+            668.0,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            7.157,
+            -4.753
+          ],
+          "weight": 1.5
+        },
+        {
+          "name": "front-wall",
+          "originalPixels": [
+            383.0,
+            737.0
+          ],
+          "targetPixels": [
+            278.0,
+            null
+          ],
+          "residualPixels": [
+            -3.804,
+            null
+          ],
+          "weight": 1.8
+        },
+        {
+          "name": "back-wall",
+          "originalPixels": [
+            1120.5,
+            737.0
+          ],
+          "targetPixels": [
+            661.3333333333334,
+            null
+          ],
+          "residualPixels": [
+            8.195,
+            null
+          ],
+          "weight": 1.8
+        },
+        {
+          "name": "post-front",
+          "originalPixels": [
+            211.5,
+            735.0
+          ],
+          "targetPixels": [
+            188.66666666666663,
+            null
+          ],
+          "residualPixels": [
+            -6.402,
+            null
+          ],
+          "weight": 1.1
+        },
+        {
+          "name": "post-return",
+          "originalPixels": [
+            248.5,
+            735.0
+          ],
+          "targetPixels": [
+            207.0,
+            null
+          ],
+          "residualPixels": [
+            -4.902,
+            null
+          ],
+          "weight": 1.1
+        },
+        {
+          "name": "side-header-underside",
+          "originalPixels": [
+            307.0,
+            659.0
+          ],
+          "targetPixels": [
+            null,
+            403.0
+          ],
+          "residualPixels": [
+            null,
+            2.186
+          ],
+          "weight": 1.1
+        },
+        {
+          "name": "deck-surface",
+          "originalPixels": [
+            307.0,
+            952.0
+          ],
+          "targetPixels": [
+            null,
+            574.6666666666666
+          ],
+          "residualPixels": [
+            null,
+            -12.42
+          ],
+          "weight": 1.5
+        },
+        {
+          "name": "first-tread-nose",
+          "originalPixels": [
+            107.0,
+            1000.0
+          ],
+          "targetPixels": [
+            108.66666666666663,
+            596.0
+          ],
+          "residualPixels": [
+            17.582,
+            -8.023
+          ],
+          "weight": 0.65
+        },
+        {
+          "name": "middle-tread-nose",
+          "originalPixels": [
+            142.0,
+            976.0
+          ],
+          "targetPixels": [
+            128.66666666666663,
+            585.3333333333334
+          ],
+          "residualPixels": [
+            16.343,
+            -10.222
+          ],
+          "weight": 0.65
+        },
+        {
+          "name": "upper-tread-nose",
+          "originalPixels": [
+            175.5,
+            952.0
+          ],
+          "targetPixels": [
+            148.66666666666663,
+            574.6666666666666
+          ],
+          "residualPixels": [
+            14.301,
+            -12.42
+          ],
+          "weight": 0.65
+        },
+        {
+          "name": "stair-bottom",
+          "originalPixels": [
+            107.0,
+            1026.0
+          ],
+          "targetPixels": [
+            108.66666666666663,
+            606.6666666666666
+          ],
+          "residualPixels": [
+            17.582,
+            -4.753
+          ],
+          "weight": 0.7
+        },
+        {
+          "name": "shutter-head--0.65",
+          "originalPixels": [
+            569.5,
+            680.0
+          ],
+          "targetPixels": [
+            376.6666666666667,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            -2.498,
+            -4.224
+          ],
+          "weight": 0.65
+        },
+        {
+          "name": "shutter-sill--0.65",
+          "originalPixels": [
+            569.5,
+            838.0
+          ],
+          "targetPixels": [
+            376.6666666666667,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            -2.498,
+            0.471
+          ],
+          "weight": 0.65
+        },
+        {
+          "name": "shutter-head-2.28",
+          "originalPixels": [
+            942.5,
+            680.0
+          ],
+          "targetPixels": [
+            572.0,
+            420.66666666666663
+          ],
+          "residualPixels": [
+            2.112,
+            -4.224
+          ],
+          "weight": 0.65
+        },
+        {
+          "name": "shutter-sill-2.28",
+          "originalPixels": [
+            942.5,
+            838.0
+          ],
+          "targetPixels": [
+            572.0,
+            500.66666666666663
+          ],
+          "residualPixels": [
+            2.112,
+            0.471
+          ],
+          "weight": 0.65
+        }
+      ]
+    }
+  }
+}
