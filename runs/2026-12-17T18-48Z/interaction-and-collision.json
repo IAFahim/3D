@@ -1,0 +1,314 @@
+{
+  "units": "m, X,Y,Z authoring before GLB axis rotation",
+  "collision_only": true,
+  "static_boxes": [
+    [
+      "west",
+      [
+        -4,
+        0.19,
+        0.105,
+        -3.78,
+        6,
+        3.4
+      ]
+    ],
+    [
+      "rear",
+      [
+        -3.78,
+        5.78,
+        0.105,
+        3.78,
+        6,
+        3.4
+      ]
+    ],
+    [
+      "east",
+      [
+        3.78,
+        0,
+        0.105,
+        4,
+        6,
+        3.4
+      ]
+    ],
+    [
+      "front_header",
+      [
+        -0.7,
+        0,
+        2.59,
+        0.7,
+        0.19,
+        3.4
+      ]
+    ],
+    [
+      "shop_floor",
+      [
+        -3.78,
+        0.237,
+        0.11,
+        3.78,
+        5.775,
+        0.13
+      ]
+    ],
+    [
+      "entry_threshold",
+      [
+        -0.7,
+        0,
+        0.105,
+        0.7,
+        0.237,
+        0.13
+      ]
+    ],
+    [
+      "shop_sill_-1",
+      [
+        -4,
+        0,
+        0.105,
+        -0.7,
+        0.19,
+        0.43
+      ]
+    ],
+    [
+      "shop_fascia_-1",
+      [
+        -4,
+        0,
+        2.69,
+        -0.7,
+        0.19,
+        3.4
+      ]
+    ],
+    [
+      "shop_sill_1",
+      [
+        0.7,
+        0,
+        0.105,
+        4,
+        0.19,
+        0.43
+      ]
+    ],
+    [
+      "shop_fascia_1",
+      [
+        0.7,
+        0,
+        2.69,
+        4,
+        0.19,
+        3.4
+      ]
+    ],
+    [
+      "jamb_0",
+      [
+        -4,
+        0.018,
+        0.43,
+        -3.59,
+        0.19,
+        2.78
+      ]
+    ],
+    [
+      "jamb_1",
+      [
+        -1.838,
+        0.018,
+        0.43,
+        -1.762,
+        0.19,
+        2.78
+      ]
+    ],
+    [
+      "jamb_2",
+      [
+        -0.79,
+        0.018,
+        0.13,
+        -0.7,
+        0.19,
+        2.78
+      ]
+    ],
+    [
+      "jamb_3",
+      [
+        0.7,
+        0.018,
+        0.13,
+        0.79,
+        0.19,
+        2.78
+      ]
+    ],
+    [
+      "jamb_4",
+      [
+        1.762,
+        0.018,
+        0.43,
+        1.838,
+        0.19,
+        2.78
+      ]
+    ],
+    [
+      "jamb_5",
+      [
+        3.59,
+        0.018,
+        0.43,
+        4,
+        0.19,
+        2.78
+      ]
+    ]
+  ],
+  "moving_door": {
+    "node": "Entrance_hinge_R",
+    "origin": [
+      0.747,
+      0.245,
+      0.13
+    ],
+    "axis_gltf": [
+      0,
+      1,
+      0
+    ],
+    "closed_degrees": 0,
+    "open_degrees": -105,
+    "local_leaf_box": [
+      -1.458,
+      -0.024,
+      0.012,
+      -0.006,
+      0.024,
+      2.444
+    ],
+    "states": "per placed instance"
+  },
+  "detachable_panes": [
+    {
+      "id": "glazing_1",
+      "node": "Glass_display_bay_1",
+      "box": [
+        -3.59,
+        0.115,
+        0.43,
+        -1.838,
+        0.131,
+        2.69
+      ],
+      "disable_box_and_hide_this_node_only_on_remove": true,
+      "reset": "restore only this instance"
+    },
+    {
+      "id": "glazing_2",
+      "node": "Glass_display_bay_2",
+      "box": [
+        -1.762,
+        0.115,
+        0.43,
+        -0.79,
+        0.131,
+        2.69
+      ],
+      "disable_box_and_hide_this_node_only_on_remove": true,
+      "reset": "restore only this instance"
+    },
+    {
+      "id": "glazing_3",
+      "node": "Glass_display_bay_3",
+      "box": [
+        0.79,
+        0.115,
+        0.43,
+        1.762,
+        0.131,
+        2.69
+      ],
+      "disable_box_and_hide_this_node_only_on_remove": true,
+      "reset": "restore only this instance"
+    },
+    {
+      "id": "glazing_4",
+      "node": "Glass_display_bay_4",
+      "box": [
+        1.838,
+        0.115,
+        0.43,
+        3.59,
+        0.131,
+        2.69
+      ],
+      "disable_box_and_hide_this_node_only_on_remove": true,
+      "reset": "restore only this instance"
+    }
+  ],
+  "optional_fixture_boxes": [
+    [
+      -2.06,
+      3.72,
+      0.13,
+      2.06,
+      4.34,
+      1.06
+    ],
+    [
+      -3.65,
+      1.8,
+      0.13,
+      -3.26,
+      5.42,
+      2.23
+    ],
+    [
+      3.26,
+      1.8,
+      0.13,
+      3.65,
+      5.42,
+      2.23
+    ],
+    [
+      -2.14,
+      5.57,
+      0.13,
+      2.14,
+      5.77,
+      2.31
+    ],
+    [
+      -2.13,
+      2.47,
+      0.13,
+      -1.64,
+      3.03,
+      0.86
+    ],
+    [
+      1.64,
+      2.47,
+      0.13,
+      2.13,
+      3.03,
+      0.86
+    ]
+  ]
+}
