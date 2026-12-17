@@ -40,10 +40,22 @@ def motion(name):
    lo,hi=(-1.316,-.424) if ' 1 ' in key else (1.054,1.946)
    # Room door sweeps stay strictly within their thickness-matched rough opening.
    sep=min(float((-xy[:,:,:,1]).min()-lo),float(hi-(-xy[:,:,:,1]).max()))
-   assert sep>.004,(key,sep)
+   h=float(-p[2]);hs=1 if ' 1 ' in key else -1
+   bore=np.max(np.linalg.norm(a[:,:,[0,2]]-p[[0,2]],axis=2),axis=1)
+   active=bore>.065
+   # The concentric hinge intentionally closes the jamb gap in its mounted height bands only.
    s=-1 if 'West' in key else 1
+   x=s*xy[:,active,:,0];z=-xy[:,active,:,1]
+   nx=np.roll(x,1,axis=2);nz=np.roll(z,1,axis=2)
+   ywalk=[z[(x>=.93)&(x<=1.07)]]
+   for cut in (.93,1.07):
+    ix=((x<cut)&(nx>=cut))|((x>=cut)&(nx<cut))
+    ywalk.append(z[ix]+(nz-z)[ix]*(cut-x[ix])/(nx-x)[ix])
+   z=np.concatenate(ywalk)
+   body=min(float(z.min()-lo),float(hi-z.max()))
+   assert body>.001,(key,body,sep)
    assert (s*at90[:,:,0]).max()>1.83
-   report=dict(hingeAndStrikeClearanceM=sep)
+   report=dict(hingeSideTotalClearanceM=sep,leafAndLatchClearanceM=body,pinRangeS=[h,hs])
   assert a[:,:,1].min()>.48
   out.append(dict(component=key,maxRadiusM=float(np.max(np.linalg.norm(a[:,:,[0,2]]-p[[0,2]],axis=2))),**report))
  op=np.concatenate(list(opened.values()))

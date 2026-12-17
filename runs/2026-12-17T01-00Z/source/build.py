@@ -3,7 +3,7 @@ from pathlib import Path
 from math import cos,sin,tau
 import json,random,os
 from mesh import Mesh,BASE
-from roof_coat import zinc
+from roof_coat import rib_count,zinc
 X,YF,YB=4.30,-2.13,3.62
 F,T,TURN=.48,.14,.07
 ENTRY,HEAD,CORE=2.97,2.955,3.36
@@ -287,6 +287,32 @@ def entry(m,lod,state=False):
     cylinder(m,s*.616,YF+.051,z+.046,.0047,.002,'brass')
  return piv
 
+def room_hardware(m,s,h,hs,latch,move):
+ def part(a,b,q0,q1,z0,z1,ink):
+  x0,x1=sorted((s*a,s*b));y0,y1=sorted((h+hs*q0,h+hs*q1))
+  m.box(x0,x1,y0,y1,z0,z1,ink)
+ for z in (.818,2.134):
+  if move:
+   cylinder(m,s*1.029,h,z+.026,.0084,.021,'hinge',6,bore=.0042)
+   part(1.020,1.027,.002,.052,z+.027,z+.045,'hinge')
+  else:
+   cylinder(m,s*1.029,h,z,.0084,.024,'hinge',6,bore=.0042)
+   part(1.024,1.037,-.040,-.002,z+.002,z+.021,'hinge')
+   cylinder(m,s*1.029,h,z-.001,.00375,.050,'dark',6)
+   cylinder(m,s*1.029,h,z+.047,.0055,.0018,'hinge',6)
+ if move:
+  for a,b,u,v in ((.969,.983,.943,.974),(1.019,1.033,1.028,1.059)):
+   part(a,b,latch-.074,latch-.028,1.383,1.483,'hinge')
+   part(u,v,latch-.067,latch-.041,1.423,1.449,'dark')
+   c,d=(u+.002,u+.015) if a<1. else (v-.015,v-.002)
+   part(c,d,latch-.133,latch-.058,1.427,1.446,'dark')
+  part(.989,1.014,latch-.032,latch-.008,1.421,1.452,'hinge')
+ else:
+  part(.985,1.020,latch-.002,latch+.004,1.396,1.419,'hinge')
+  part(.985,1.020,latch-.002,latch+.004,1.455,1.478,'hinge')
+  part(.984,.992,latch-.002,latch+.004,1.419,1.455,'dark')
+  part(1.017,1.022,latch-.002,latch+.004,1.419,1.455,'dark')
+
 def inside(m,lod):
  # Four rooms on either side of continuous central hall, doors recess into the rooms.
  b=m.box
@@ -320,11 +346,17 @@ def inside(m,lod):
    h=lo+.012 if i==0 else hi-.012
    p.append(dict(name=name,pivot=[s*1.029,F,-h],degreesOpenY=(-s if i==0 else s)*90))
    if lod!=0:continue
-   # Basic two faces recessed toward the leaf center rather than floating.
-   for xx in (a-.010,c):
-    b(xx,xx+.010,lo+.028,hi-.023,F+.060,F+.115,'stile')
-    b(xx,xx+.010,lo+.028,hi-.023,1.389,1.474,'stile')
-    b(xx,xx+.010,lo+.028,hi-.023,2.39,2.48,'stile')
+   # Keep the full moving leaf separate from its fixed jamb hardware.
+   for xx in (a-.006,c):
+    for y0,y1 in ((lo+.020,lo+.092),(hi-.096,hi-.018)):
+     b(xx,xx+.006,y0,y1,F+.030,2.490,'stile')
+    for z0,z1 in ((F+.030,F+.117),(1.389,1.474),(2.397,2.490)):
+     b(xx,xx+.006,lo+.092,hi-.096,z0,z1,'rail')
+   hs=1 if i==0 else -1
+   latch=abs((hi if i==0 else lo)-h)
+   room_hardware(m,s,h,hs,latch,True)
+   m.part(name.replace(' leaf',' fixed jamb hardware'))
+   room_hardware(m,s,h,hs,latch,False)
  return p
 
 def seat_rafter(m,x):
@@ -385,9 +417,16 @@ def rainwater(m,lod):
  if lod==3:return
  m.part('Open front eave gutter and two outward spill spouts')
  if lod==2:
-  for sign in (-1,1):
-   A=[(0.,-4.218,3.278),(sign*4.80,-4.218,3.252),(sign*4.80,-4.218,3.325),(0.,-4.218,3.351)]
-   m.face(A if sign>0 else A[::-1],'rain')
+  def edge(x):
+   z=3.278-abs(x)*.026/4.80
+   return [(x,-4.218,z),(x,-4.078,z),(x,-4.078,z+.098),(x,-4.218,z+.073)]
+  for x0,x1 in ((-4.80,0.),(0.,4.80)):
+   a,b=edge(x0),edge(x1)
+   for k in range(4):
+    j=(k+1)%4
+    m.face([a[k],a[j],b[j],b[k]],'rainLip' if k==2 else 'rain')
+   if x0<0:m.face(a[::-1],'rain')
+   if x1>0:m.face(b,'rain')
   return
  y0,y1=-4.213,-4.057
  def section(x,z):
@@ -407,7 +446,6 @@ def rainwater(m,lod):
 def shell_roof(m,lod):
  m.part('Four-way corrugated hipped roof')
  coated=set()
- N=round if lod==0 else lambda arg:1
  for q in range(4):
   lon=q%2==0
   width=EX if lon else EY
@@ -418,13 +456,13 @@ def shell_roof(m,lod):
    x,y=[(u,-EY+d),(EX-d,u),(-u,EY-d),(-EX+d,-u)][q]
    return (x,y,EH+(RH-EH)/run*d+lift)
   kk=[-RIDGE,RIDGE] if lon else [0.]
-  n=N(width*2/.176)
+  n=rib_count(width,q) if lod==0 else 1
   mids=[(-width+(i+.5)*2*width/n) for i in range(n)] if lod==0 else []
   cuts=sorted(set([-width+2*width*i/n for i in range(n+1)]+mids+kk))
   def raised(x):
    if lod==0:
     a=((x+width)*n/(width*2))%1
-    return .018*(1-abs(2*a-1))
+    return (.010 if q%2 else .013)*(1-abs(2*a-1))
    return 0.
   under=[p(-width,0,-.053),p(width,0,-.053)]
   under.extend((p(RIDGE,run,-.053),p(-RIDGE,run,-.053)) if lon else (p(0,run,-.053),))
@@ -459,7 +497,15 @@ def shell_roof(m,lod):
     if lod==1:skin.extend(m.indices[start:])
    lower=[p(a,0,-.053),p(b,0,-.053)]+([p(b,B,-.053)] if B>1e-7 else [])+([p(a,A,-.053)] if A>1e-7 else [])
    if lod!=0:m.face(lower[::-1],'under')
-   m.face([lower[0],lower[1],roof[1],roof[0]],'ridge')
+   if lod==0:
+    if i==0:
+     m.face([p(-width,0,-.053),p(width,0,-.053),p(width,0),p(-width,0)],'ridge')
+    if max(raised(a),raised(b))>1.e-6:
+     e=[p(a,0),p(b,0),roof[1],roof[0]]
+     if raised(a)<1.e-6:e.pop()
+     if raised(b)<1.e-6:e.pop(2)
+     m.face(e,'ridge')
+   else:m.face([lower[0],lower[1],roof[1],roof[0]],'ridge')
   if lod<=1:
    zone=zinc(m,skin,q,lod,width,EH,RH)
    assert not (coated & zone)

@@ -61,7 +61,7 @@
       149
     ]
   },
-  "render_sha256": "272e682f6c6f280b4dcda76f3e0ba42174d976c499ec0bf3ad9e7929911a6e1e",
+  "render_sha256": "2ef2f1f5a11eb548b5ce050796c1aa7c83b806c98d2f299f33b40621d065a4c4",
   "round3": {
     "measured": {
       "alpha128BoundsXYXY": [
@@ -145,7 +145,7 @@
           606
         ]
       ],
-      "meanAbsoluteRGB": 29.88
+      "meanAbsoluteRGB": 30.112
     },
     "sha256": "33aeb9ad15a361fd5dbdd81f437042d32aa230896ec1fa5ba462d86c0820ded5"
   },
@@ -257,7 +257,7 @@
           606
         ]
       ],
-      "meanAbsoluteRGB": 30.563
+      "meanAbsoluteRGB": 30.65
     }
   },
   "raw-right-r4-b.png": {
@@ -368,7 +368,7 @@
           606
         ]
       ],
-      "meanAbsoluteRGB": 32.975
+      "meanAbsoluteRGB": 32.929
     }
   },
   "raw-right-r4-c.png": {
@@ -479,7 +479,7 @@
           606
         ]
       ],
-      "meanAbsoluteRGB": 31.435
+      "meanAbsoluteRGB": 31.419
     }
   },
   "selected": "raw-right-r4-a.png"

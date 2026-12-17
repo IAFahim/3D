@@ -1,0 +1,121 @@
+{
+  "method": "Genuinely generated transparent overhead edit applied via unchanged global uniform scale and translation. No model-render inputs, mesh layers, local warps or manual pixels.",
+  "previous": {
+    "widthAtY712": 127,
+    "extentsAtY712": [
+      357,
+      483
+    ],
+    "lipBottom": 715,
+    "alphaBounds": [
+      79,
+      147,
+      762,
+      716
+    ]
+  },
+  "current": {
+    "widthAtY712": 118,
+    "extentsAtY712": [
+      361,
+      478
+    ],
+    "lipBottom": 729,
+    "alphaBounds": [
+      77,
+      145,
+      763,
+      730
+    ]
+  },
+  "model": {
+    "widthAtY712": 98,
+    "extentsAtY712": [
+      371,
+      468
+    ],
+    "lipBottom": 730,
+    "alphaBounds": [
+      84,
+      146,
+      756,
+      731
+    ]
+  },
+  "previousAgreement": {
+    "iou": 0.965443,
+    "coveragePixels": [
+      375927,
+      374713
+    ],
+    "extentPixels": [
+      [
+        79,
+        147,
+        761,
+        715
+      ],
+      [
+        84,
+        146,
+        755,
+        730
+      ]
+    ],
+    "meanAbsoluteRGB": 24.127
+  },
+  "currentAgreement": {
+    "iou": 0.961413,
+    "coveragePixels": [
+      380372,
+      374713
+    ],
+    "extentPixels": [
+      [
+        77,
+        145,
+        762,
+        729
+      ],
+      [
+        84,
+        146,
+        755,
+        730
+      ]
+    ],
+    "meanAbsoluteRGB": 21.204
+  },
+  "selected": {
+    "source": "raw-top-r5.png",
+    "source_sha256": "f7e1a6a29d2a58e96c56f90df42e899519a547488539ec794e5a3ee33f89af69",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "projection": "top",
+    "scale": 0.674,
+    "singleUniformInputToOutputAffine": [
+      0.674,
+      0,
+      -2.598000000000013,
+      0,
+      0.674,
+      -1.924000000000035
+    ],
+    "output_to_source_affine": [
+      1.4836795252225519,
+      0,
+      3.854599406528209,
+      0,
+      1.4836795252225519,
+      2.8545994065282416
+    ],
+    "transparentPixels": 322899
+  },
+  "outputSHA256": "7f99000d9ba1e5e41a95c5d9731815d5b3dc6b37ea402ecf8dbfe55fc513bdfa",
+  "rightAlternativeRejected": {
+    "sourceSHA256": "dc13cbb9395bc6c331a6df6dd2012ff744fb1e6d343114420080f290f05ba070",
+    "reason": "Focused imagegen edit overshot required 31-px roof correction by roughly 39 raw px and introduced a fourth stair rise. Kept verified R4 side."
+  }
+}

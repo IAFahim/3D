@@ -1,6 +1,6 @@
 {
   "visual": {
-    "inputSHA256": "aead010e97eecb55701f805992a16f714812301ba04c84096a63996151c28156",
+    "inputSHA256": "f4b636ff345dbb7e67b97512c37477fd33e6e51387a14f8b405db64019022b36",
     "leafMotion0_to90degStepHalf": [
       {
         "component": "Entry left leaf",
@@ -16,23 +16,43 @@
       },
       {
         "component": "West room 1 leaf",
-        "maxRadiusM": 0.872491836302802,
-        "hingeAndStrikeClearanceM": 0.007511112490042493
+        "maxRadiusM": 0.8729169368642121,
+        "hingeSideTotalClearanceM": -0.018000015258789137,
+        "leafAndLatchClearanceM": 0.007085187458583719,
+        "pinRangeS": [
+          -1.304,
+          1
+        ]
       },
       {
         "component": "West room 2 leaf",
-        "maxRadiusM": 0.8704952050750221,
-        "hingeAndStrikeClearanceM": 0.008000007629394457
+        "maxRadiusM": 0.872916911856558,
+        "hingeSideTotalClearanceM": -0.018000015258789137,
+        "leafAndLatchClearanceM": 0.007085212468707747,
+        "pinRangeS": [
+          1.934,
+          -1
+        ]
       },
       {
         "component": "East room 1 leaf",
-        "maxRadiusM": 0.872491836302802,
-        "hingeAndStrikeClearanceM": 0.007511112490042493
+        "maxRadiusM": 0.8729169368642121,
+        "hingeSideTotalClearanceM": -0.018000015258789137,
+        "leafAndLatchClearanceM": 0.007085187458583719,
+        "pinRangeS": [
+          -1.304,
+          1
+        ]
       },
       {
         "component": "East room 2 leaf",
-        "maxRadiusM": 0.8704952050750221,
-        "hingeAndStrikeClearanceM": 0.008000007629394457
+        "maxRadiusM": 0.872916911856558,
+        "hingeSideTotalClearanceM": -0.018000015258789137,
+        "leafAndLatchClearanceM": 0.007085212468707747,
+        "pinRangeS": [
+          1.934,
+          -1
+        ]
       }
     ],
     "centralFloorAndHeadroom": [
@@ -118,22 +138,42 @@
       {
         "component": "West room 1 leaf",
         "maxRadiusM": 0.872491836302802,
-        "hingeAndStrikeClearanceM": 0.007511112490042493
+        "hingeSideTotalClearanceM": 0.007511112490042493,
+        "leafAndLatchClearanceM": 0.007511112490042493,
+        "pinRangeS": [
+          -1.304,
+          1
+        ]
       },
       {
         "component": "West room 2 leaf",
         "maxRadiusM": 0.8704952050750221,
-        "hingeAndStrikeClearanceM": 0.008999963760375929
+        "hingeSideTotalClearanceM": 0.008999963760375929,
+        "leafAndLatchClearanceM": 0.008999963760375929,
+        "pinRangeS": [
+          1.934,
+          -1
+        ]
       },
       {
         "component": "East room 1 leaf",
         "maxRadiusM": 0.872491836302802,
-        "hingeAndStrikeClearanceM": 0.007511112490042493
+        "hingeSideTotalClearanceM": 0.007511112490042493,
+        "leafAndLatchClearanceM": 0.007511112490042493,
+        "pinRangeS": [
+          -1.304,
+          1
+        ]
       },
       {
         "component": "East room 2 leaf",
         "maxRadiusM": 0.8704952050750221,
-        "hingeAndStrikeClearanceM": 0.008999963760375929
+        "hingeSideTotalClearanceM": 0.008999963760375929,
+        "leafAndLatchClearanceM": 0.008999963760375929,
+        "pinRangeS": [
+          1.934,
+          -1
+        ]
       }
     ],
     "centralFloorAndHeadroom": [
@@ -294,11 +334,11 @@
         1
       ],
       "sampleHeightsM": [
-        5.608585,
-        5.129756,
-        4.650927,
-        4.172098,
-        3.693268
+        5.603585,
+        5.124756,
+        4.645927,
+        4.167098,
+        3.688268
       ]
     },
     {
@@ -307,11 +347,11 @@
         -1
       ],
       "sampleHeightsM": [
-        5.608585,
-        5.129756,
-        4.650927,
-        4.172098,
-        3.693268
+        5.603585,
+        5.124756,
+        4.645927,
+        4.167097,
+        3.688268
       ]
     },
     {
@@ -320,11 +360,11 @@
         0
       ],
       "sampleHeightsM": [
-        5.646646,
-        5.143262,
-        4.639877,
-        4.136492,
-        3.633108
+        5.638646,
+        5.135262,
+        4.631877,
+        4.128492,
+        3.625108
       ]
     },
     {
@@ -333,11 +373,11 @@
         0
       ],
       "sampleHeightsM": [
-        5.646646,
-        5.143262,
-        4.639877,
-        4.136492,
-        3.633108
+        5.638646,
+        5.135262,
+        4.631877,
+        4.128492,
+        3.625108
       ]
     }
   ],

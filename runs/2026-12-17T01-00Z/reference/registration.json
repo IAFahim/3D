@@ -1,7 +1,7 @@
 {
   "method": "Generated illustrations only. One global uniform scale and translation per input, bicubic premultiplied alpha, discard alpha 0\u20136 only. Front taken verbatim from Round 3. No local stretching, redrawing or model render used as a reference.",
   "coordinateSystem": "840 by 840, 12.6 m orthographic, 66.6667 pixels per metre, same elevation datum and plan origin. See cameras.json.",
-  "scope": "This is a replacement source set. The pre-interruption R4 side image was not recovered. No previous measurement of that lost image is reused.",
+  "scope": "Original front, R4 genuine replacement side (missing before R4 recovery), and R5 genuine overhead refinement. No earlier measurements of the lost side are reused.",
   "publishedRound3": "https://github.com/IAFahim/3D/tree/804852537fe92045980ee247809788860b87161e/runs/2026-12-17T01-00Z",
   "front": {
     "name": "front",
@@ -435,6 +435,35 @@
     "path": "reference/right.png"
   },
   "top": {
+    "source": "raw-top-r5.png",
+    "source_sha256": "f7e1a6a29d2a58e96c56f90df42e899519a547488539ec794e5a3ee33f89af69",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "projection": "top",
+    "scale": 0.674,
+    "singleUniformInputToOutputAffine": [
+      0.674,
+      0,
+      -2.598000000000013,
+      0,
+      0.674,
+      -1.924000000000035
+    ],
+    "output_to_source_affine": [
+      1.4836795252225519,
+      0,
+      3.854599406528209,
+      0,
+      1.4836795252225519,
+      2.8545994065282416
+    ],
+    "transparentPixels": 322899,
+    "output_sha256": "7f99000d9ba1e5e41a95c5d9731815d5b3dc6b37ea402ecf8dbfe55fc513bdfa",
+    "path": "reference/top.png"
+  },
+  "topR4": {
     "source": "raw-top-r4.png",
     "source_sha256": "bd403c305736e2cfe5df2d0de00c0713f2e07c93fcf0ebe9513386dcd9f65142",
     "dimensions": [

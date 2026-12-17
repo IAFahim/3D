@@ -11,7 +11,7 @@ def load(lod):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.ops.import_scene.gltf(filepath=str(base/'model'/(lod+'.glb')))
     mesh=[o for o in bpy.data.objects if o.type=='MESH']
-    assert len(mesh)==1 and all(min(o.dimensions)>0 for o in mesh)
+    assert len(mesh)==(7 if lod=='interactive' else 1) and all(min(o.dimensions)>0 for o in mesh)
     m=mesh[0]
     if lod!='collision':
         assert len(m.material_slots)==1
@@ -133,3 +133,28 @@ if 'entry' in jobs:
 if 'rain' in jobs:
     s=scene_for('LOD0')
     shot(s,(7.9,-8.0,6.6),(4.22,-4.06,3.301),2.80,680,490,base/'render'/'gutter-detail.png',30)
+
+if 'doors' in jobs:
+    s=scene_for('interactive')
+    h=bpy.data.objects['West room 1 leaf hinge']
+    action=h.animation_data.action or next(t.strips[0].action for t in h.animation_data.nla_tracks if len(t.strips))
+    first,last=action.frame_range
+    assert last>first
+    for a in ((0,-1.07,2.25),(0.,1.25,2.28)):
+        bpy.ops.object.light_add(type='POINT',location=a)
+        bpy.context.object.data.energy=47
+        bpy.context.object.data.shadow_soft_size=.25
+    show=os.getenv("DELTA_DOOR_POSES","closed,45deg,90deg,reclosed,detail").split(",")
+    for fraction,tag in ((0.,'closed'),(.25,'45deg'),(.5,'90deg'),(1.,'reclosed')):
+        if tag not in show:continue
+        when=first+(last-first)*fraction;i=math.floor(when)
+        s.frame_set(i,subframe=when-i)
+        angle=h.matrix_local.to_quaternion().angle
+        assert abs(angle-math.tau*min(fraction,1-fraction)*.5)<.0001,(tag,when,angle)
+        shot(s,(.48,-1.675,1.50),(-1.10,-.875,1.50),1.78,760,704,base/'render'/('room-door-'+tag+'.png'),20)
+    if "detail" in show:
+        s.frame_set(int(first))
+        bpy.ops.object.light_add(type="POINT",location=(-1.72,-1.02,2.34))
+        bpy.context.object.data.energy=31
+        bpy.context.object.data.shadow_soft_size=.18
+        shot(s,(-1.78,-.97,2.17),(-1.029,-1.302,2.155),.47,680,650,base/'render'/'room-hardware-detail.png',24)
