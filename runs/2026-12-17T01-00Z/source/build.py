@@ -3,6 +3,7 @@ from pathlib import Path
 from math import cos,sin,tau
 import json,random,os
 from mesh import Mesh,BASE
+from roof_coat import zinc
 X,YF,YB=4.30,-2.13,3.62
 F,T,TURN=.48,.14,.07
 ENTRY,HEAD,CORE=2.97,2.955,3.36
@@ -405,11 +406,13 @@ def rainwater(m,lod):
 
 def shell_roof(m,lod):
  m.part('Four-way corrugated hipped roof')
+ coated=set()
  N=round if lod==0 else lambda arg:1
  for q in range(4):
   lon=q%2==0
   width=EX if lon else EY
   run=EY if lon else RUN_X
+  skin=[]
   depth=lambda u:min(run,(width-abs(u))*run/(RUN_X if lon else EY))
   def p(u,d,lift=0.):
    x,y=[(u,-EY+d),(EX-d,u),(-u,EY-d),(-EX+d,-u)][q]
@@ -447,11 +450,20 @@ def shell_roof(m,lod):
      corners=[p(a,A*u,raised(a)),p(b,B*u,raised(b))]
      if B>1.e-7:corners.append(p(b,B*v,raised(b)))
      if A>1.e-7:corners.append(p(a,A*v,raised(a)))
+     start=len(m.indices)
      m.face(corners,f'roof{fi}w{tone[j]}')
-   else:m.face(roof,'roof'+str(fi))
+     skin.extend(m.indices[start:])
+   else:
+    start=len(m.indices)
+    m.face(roof,'roof'+str(fi))
+    if lod==1:skin.extend(m.indices[start:])
    lower=[p(a,0,-.053),p(b,0,-.053)]+([p(b,B,-.053)] if B>1e-7 else [])+([p(a,A,-.053)] if A>1e-7 else [])
    if lod!=0:m.face(lower[::-1],'under')
    m.face([lower[0],lower[1],roof[1],roof[0]],'ridge')
+  if lod<=1:
+   zone=zinc(m,skin,q,lod,width,EH,RH)
+   assert not (coated & zone)
+   coated |= zone
  if lod<=1:
   m.part('Standing hip caps and ridge flashing')
   # Thin flashing physically overlaps both slopes at the hipped joints.

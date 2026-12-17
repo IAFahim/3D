@@ -1,0 +1,163 @@
+{
+  "paletteHashes": {
+    "BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5",
+    "Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165",
+    "Attributes": "30474f4b497a7bcc5f2315b432ae172ed4a714c264b6196a81b78fdb9bcefad9"
+  },
+  "singleSidedShutters": {
+    "inputSHA256": "b4553cc3e53fa1e09178f9c1d0c091e5e28528849ef2a2dd734e6d9a928f5f7a",
+    "oneSided": true,
+    "facades": [
+      {
+        "facade": "Front",
+        "triangles": 92,
+        "weakestOutwardDot": 0.41761033587170565,
+        "weakestUpDot": 0.5207815799601068
+      },
+      {
+        "facade": "Right",
+        "triangles": 40,
+        "weakestOutwardDot": 0.8536895627514344,
+        "weakestUpDot": 0.5207815799601068
+      },
+      {
+        "facade": "Back",
+        "triangles": 92,
+        "weakestOutwardDot": 0.6396502516695971,
+        "weakestUpDot": 0.5207815799601068
+      },
+      {
+        "facade": "Left",
+        "triangles": 40,
+        "weakestOutwardDot": 0.8536895627514344,
+        "weakestUpDot": 0.5207815799601068
+      }
+    ]
+  },
+  "allPosesEntryHardware": [
+    {
+      "leaf": "Entry left leaf",
+      "inputSHA256": "d687f706f774ae44ef1b99d23e25dcbad2f5f304d58f9ad4b9d44e4cafb316bf",
+      "probes": [
+        {
+          "side": "exterior",
+          "halfDegreeAngles": 181,
+          "mortiseOverlapM": 0.003,
+          "gripOverlapM": 0.005
+        },
+        {
+          "side": "interior",
+          "halfDegreeAngles": 181,
+          "mortiseOverlapM": 0.003,
+          "gripOverlapM": 0.005
+        }
+      ]
+    },
+    {
+      "leaf": "Entry right leaf",
+      "inputSHA256": "d687f706f774ae44ef1b99d23e25dcbad2f5f304d58f9ad4b9d44e4cafb316bf",
+      "probes": [
+        {
+          "side": "exterior",
+          "halfDegreeAngles": 181,
+          "mortiseOverlapM": 0.003,
+          "gripOverlapM": 0.005
+        },
+        {
+          "side": "interior",
+          "halfDegreeAngles": 181,
+          "mortiseOverlapM": 0.003,
+          "gripOverlapM": 0.005
+        }
+      ]
+    }
+  ],
+  "roofSeatsAndReturn": {
+    "LOD0": {
+      "inputSHA256": "aead010e97eecb55701f805992a16f714812301ba04c84096a63996151c28156",
+      "endSupports": [
+        {
+          "xM": -4.385,
+          "hipKinkInlandM": -3.4219230769230764,
+          "roofContactWitnesses": 30,
+          "smallestUnderlayLapM": 0.006999999999999673,
+          "faceBeamToRafterClearanceM": 0.14807799999999993,
+          "tieIntoRafterM": 0.016999999999999904,
+          "wallHeaderLapM": 0.06400000000000006,
+          "frontBeamHeaderLapM": 0.008999999999999897,
+          "sideHeadroomM": 2.575,
+          "returnPostIntoHeaderM": 0.024
+        },
+        {
+          "xM": 4.385,
+          "hipKinkInlandM": -3.4219230769230764,
+          "roofContactWitnesses": 30,
+          "smallestUnderlayLapM": 0.006999999999999673,
+          "faceBeamToRafterClearanceM": 0.14807799999999993,
+          "tieIntoRafterM": 0.016999999999999904,
+          "wallHeaderLapM": 0.06400000000000006,
+          "frontBeamHeaderLapM": 0.008999999999999897,
+          "sideHeadroomM": 2.575,
+          "returnPostIntoHeaderM": 0.024
+        }
+      ]
+    },
+    "LOD1": {
+      "inputSHA256": "b4553cc3e53fa1e09178f9c1d0c091e5e28528849ef2a2dd734e6d9a928f5f7a",
+      "endSupports": [
+        {
+          "xM": -4.385,
+          "hipKinkInlandM": -3.4219230769230764,
+          "roofContactWitnesses": 30,
+          "smallestUnderlayLapM": 0.006999999999999673,
+          "faceBeamToRafterClearanceM": 0.14807799999999993,
+          "tieIntoRafterM": 0.016999999999999904,
+          "wallHeaderLapM": 0.06400000000000006,
+          "frontBeamHeaderLapM": 0.008999999999999897,
+          "sideHeadroomM": 2.575,
+          "returnPostIntoHeaderM": 0.024
+        },
+        {
+          "xM": 4.385,
+          "hipKinkInlandM": -3.4219230769230764,
+          "roofContactWitnesses": 30,
+          "smallestUnderlayLapM": 0.006999999999999673,
+          "faceBeamToRafterClearanceM": 0.14807799999999993,
+          "tieIntoRafterM": 0.016999999999999904,
+          "wallHeaderLapM": 0.06400000000000006,
+          "frontBeamHeaderLapM": 0.008999999999999897,
+          "sideHeadroomM": 2.575,
+          "returnPostIntoHeaderM": 0.024
+        }
+      ]
+    }
+  },
+  "treadVisibility": {
+    "inputSHA256": "aead010e97eecb55701f805992a16f714812301ba04c84096a63996151c28156",
+    "note": "The upper tread is present but lies under the front roof and gutter.",
+    "treads": [
+      {
+        "riser": 1,
+        "riseM": 0.16,
+        "treadM": 0.3,
+        "raysWithUnobstructedVerticalView": 25,
+        "totalRays": 25
+      },
+      {
+        "riser": 2,
+        "riseM": 0.16,
+        "treadM": 0.3,
+        "raysWithUnobstructedVerticalView": 10,
+        "totalRays": 25
+      },
+      {
+        "riser": 3,
+        "riseM": 0.16,
+        "treadM": 0.3,
+        "raysWithUnobstructedVerticalView": 0,
+        "totalRays": 25
+      }
+    ]
+  },
+  "inspectionOnly": true
+}

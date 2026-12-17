@@ -1,6 +1,6 @@
 {
   "LOD0": {
-    "sha256": "6fe6088a119f96d969a91ccd85053920bc3f9972d264c646c1b9bf5a327e835c",
+    "sha256": "aead010e97eecb55701f805992a16f714812301ba04c84096a63996151c28156",
     "triangles": 12005,
     "vertices": 21531,
     "bounds": [
@@ -21,7 +21,7 @@
     "coplanarSameFacingPairs": 0
   },
   "LOD1": {
-    "sha256": "faedf9910d7bae0b2b9539b26ab6d7ee774f1fdfa3f7c06ebd6c2340e859ced7",
+    "sha256": "b4553cc3e53fa1e09178f9c1d0c091e5e28528849ef2a2dd734e6d9a928f5f7a",
     "triangles": 3570,
     "vertices": 6392,
     "bounds": [
