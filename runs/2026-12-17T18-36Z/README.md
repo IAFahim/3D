@@ -6,10 +6,12 @@ A fictional open-sided Bangladeshi produce-market shed, inspired by the timber-p
 
 | Download | Content |
 | --- | --- |
-| [Haat Pavilion GLB](model/Haat-Pavilion.glb) | Textured exterior, 3,316 triangles, 9.0 m roof width, 4.31 m ridge, separate roof surfaces, stepped brick plinth and ramp. |
+| [Haat Pavilion GLB](model/Haat-Pavilion.glb) | Textured exterior, 3,172 triangles, 9.0 m roof width, 4.31 m ridge, separate roof surfaces, stepped brick plinth and ramp. |
 | [Editable Blender source](model/Haat-Pavilion.blend) | Meter-scale structure, corrugated roof and optional trading fixtures in separate named collections, with packed palette. |
 | [Trading fixtures GLB](model/Trading-Fixtures.glb) | Optional two counters, shared origin and scale, separately loadable, 192 triangles. |
 
 The Blender source opened in a clean process; both GLBs independently imported into an empty scene with their embedded texture and UVs. Exterior and editable extents match. No claim of approval or building-code compliance.
 
-Still needed: complete camera-matched reference and render checks (including the draft ramp extension), playable human-proxy/collision test, LOD1/LOD2 and billboard, orbit and LOD GIFs, the full 1,024-instance performance gate, and independent review. This first checkpoint is for inspecting the actual model while those checks remain open.
+The [compact orthographic contact sheet](orthos.webp) shows generated references above model renders, in front/right/top order. On this revision the palette no longer bleeds across UVs and duplicate purlins no longer poke through the corrugated roof. This is a visual check, not a passed reference or performance gate. The ramp extends beyond the generated right and top silhouettes; clearance and grade still need review.
+
+Still needed: complete camera-matched reference and render checks, playable human-proxy/collision test, LOD1/LOD2 and billboard, orbit and LOD GIFs, the full 1,024-instance performance gate, and independent review. This first checkpoint is for inspecting the actual model while those checks remain open.
