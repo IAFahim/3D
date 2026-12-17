@@ -27,7 +27,8 @@ A scheduled run and a published building are different. This table tracks work b
 | Dec 17, 08:24 | Heritage | Reference alignment failed | The three views are recovered, but the right elevation closes a 169 mm roof opening against a 100 mm limit. No model yet. |
 | Dec 17, 08:36 | Rural infrastructure | Parked · Bhita reference alignment | A new roof solution must preserve the eaves and wall and meet the 100 mm limit. Original slot retained; no model started. |
 | Dec 17, 18:36 | Rural infrastructure | [Draft · Haat Pavilion](https://github.com/IAFahim/3D/tree/a2627d3ab9ad969471b9677fddd513e4622392fd/runs/2026-12-17T18-36Z/model) | Textured GLB, editable Blender source and separate trading fixtures verified; palette and roof fixes captured. Benchmark, LODs and review remain open. |
-| Dec 17, 08:48 | Urban infrastructure | Reference alignment failed | The east doorway is still more than 100 mm off. A rear-only depth correction would leave the fascia 106 mm too low; the two repairs remain separate. No model started. |
+| Dec 17, 18:48 | Urban infrastructure | [Draft · Uttara Corner Pharmacy](https://github.com/IAFahim/3D/tree/0bda2743f65e03e4648cd906ae01d6d993aba719/runs/2026-12-17T18-48Z) | Textured exterior, separate interior and fixtures, and editable Blender source reopened independently. Renders, LODs, benchmark and review remain open. |
+| Dec 17, 08:48 | Urban infrastructure | Parked · Chhaya | The east doorway is still more than 100 mm off. A rear-only depth correction would leave the fascia 106 mm too low; the two repairs remain separate. No model started. |
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
