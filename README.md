@@ -36,6 +36,7 @@ Use one Git-safe UTC branch per scheduled hour, such as `runs/2026-12-16T22-00Z`
 | UTC hour | Asset | Branch | Status |
 | --- | --- | --- | --- |
 | 2026-12-16 22:00 | Delta · Four-post do-chala | [Round 5 checkpoint](https://github.com/IAFahim/3D/tree/77ed413fa01788c7dfb0f67127354f13f5a4e2b7/runs/2026-12-16T22-00Z) | Approved · round 5/5 |
+| 2026-12-17 00:00 | Conch Court · Old Dhaka shophouse | [Round 1 checkpoint](https://github.com/IAFahim/3D/tree/868cfac0636e534ff9d4521d77008e8b3e60a714/runs/2026-12-17T00-00Z) | Approved · round 1/5 |
 
 ## Texture pack
 
