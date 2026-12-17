@@ -75,12 +75,13 @@ class Mesh:
             vi.append(idx)
         for i in range(1,len(p)-1):
             self.indices.extend((vi[0],vi[i],vi[i+1]))
-    def prism(self,poly,offset,m,edge_ink=None):
+    def prism(self,poly,offset,m,edge_ink=None,omit_sides=()):
         p=np.array(poly,float); off=np.array(offset,float)
         if np.dot(np.cross(p[1]-p[0],p[2]-p[0]),off)<0:p=p[::-1]
         q=p+off
         self.face(p[::-1],m); self.face(q,m)
         for i in range(len(p)):
+            if i in omit_sides:continue
             j=(i+1)%len(p)
             self.face([p[i],p[j],q[j],q[i]],edge_ink.get(i,m) if edge_ink else m)
     def box(self,x0,x1,y0,y1,z0,z1,m):

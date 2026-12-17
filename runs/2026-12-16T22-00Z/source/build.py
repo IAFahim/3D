@@ -151,7 +151,7 @@ class Wall:
                 for z in HINGE_HEIGHTS:
                     b(a,c,.002,.054,z-.012,z+.102,'hinge')
                     for zl,zh in [(z,z+.022),(z+.068,z+.090)]:
-                        b(u,v,.019,.027,zl,zh,'hinge')
+                        b(u,v,.019,.027,zl+.0007,zh-.0007,'hinge')
                         cylinder(self.m,ax,cy,zl,zh,KNUCKLE_R,'hinge',BORE_R)
             self.m.part('Exposed hinge pins')
             for s in [-1,1]:
@@ -188,7 +188,7 @@ class Wall:
                     u,v=sorted((s*.627,s*.697))
                     b(u,v,.011,.017,z+.025,z+.065,'hinge')
                     u,v=sorted((s*.674,s*.6865))
-                    b(u,v,.016,.026,z+.025,z+.065,'hinge')
+                    b(u,v,.016,.026,z+.0257,z+.0643,'hinge')
                     cylinder(self.m,s*HINGE_X,-D+HINGE_IN,z+.023,z+.067,KNUCKLE_R,'hinge',BORE_R)
             else:
                 b(a,c,-.033,.013,bottom,top,'timber')
@@ -223,22 +223,22 @@ class Wall:
         if self.lod<2:
             if self.long:
                 for u in [l,r]:
-                    self.b(u-.024,u+.024,-.036,.017,SILL,top(u),'leaf')
+                    self.b(u-.024,u+.024,-.036,.017,SILL+.0007,top(u)-.0007,'leaf')
 
-def support(m,x0,x1,ys,setback,depth):
+def support(m,x0,x1,ys,setback,depth,ink='rafter'):
     low=[];high=[]
     for y in ys:
         top=height(y)-setback
         low.append(((x0,y,top-depth),(x1,y,top-depth)))
         high.append(((x0,y,top),(x1,y,top)))
-    m.face([*low[0],*high[0][::-1]],'rafter')
-    m.face([*high[-1],*low[-1][::-1]],'rafter')
+    m.face([*low[0],*high[0][::-1]],ink)
+    m.face([*high[-1],*low[-1][::-1]],ink)
     for a in range(len(ys)-1):
         b=a+1
-        m.face([*low[b],*low[a][::-1]],'rafter')
-        m.face([*high[a],*high[b][::-1]],'rafter')
-        m.face([low[a][0],high[a][0],high[b][0],low[b][0]],'rafter')
-        m.face([high[a][1],low[a][1],low[b][1],high[b][1]],'rafter')
+        m.face([*low[b],*low[a][::-1]],ink)
+        m.face([*high[a],*high[b][::-1]],ink)
+        m.face([low[a][0],high[a][0],high[b][0],low[b][0]],ink)
+        m.face([high[a][1],low[a][1],low[b][1],high[b][1]],ink)
 
 def porch_beam(m):
     y0,y1=FRONT-.085,FRONT+.085
@@ -268,7 +268,10 @@ def roof(m,lod):
     m.part('Folded zinc: main pitches and lean-to')
     for y0,y1,h0,h1,w in ROOF:
         lean=y1==-D
-        m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.054),'white' if lean else 'roof')
+        # The shared median is a mated interface, not two coincident endcaps.
+        omit=(0,) if y1==0 else ((2,) if y0==0 else ())
+        m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.054),
+                'white' if lean else 'roof',omit_sides=omit)
         if not lod:
             n=round(w*2/.109)
             for i in range(n):
@@ -280,9 +283,13 @@ def roof(m,lod):
                 for y,h,order in [(y0,h0,1),(y1,h1,-1)]:
                     if y==0: continue
                     m.face([(x,y,h),(b,y,h),(a,y,h+.014)][::order],'tin')
-        if lod<2:
+        if lod<2 and lean:
             for s in (-1,1):
                 m.beam((s*w,y0,h0-.026),(s*w,y1,h1-.026),.044,.086,'zinc')
+    if lod<2:
+        for s in (-1,1):
+            x=s*ROOF[0][-1]
+            support(m,x-.022,x+.022,[-RUN+.0007,0,RUN-.0007],-.010,.081,'zinc')
     for s in (-1,1):
         y=s*.102
         m.prism([(-4.009,0,RIDGE+.044),(4.009,0,RIDGE+.044),(4.009,y,height(y)+.027),(-4.009,y,height(y)+.027)],(0,0,-.03),'fold')
@@ -312,7 +319,8 @@ def collider(m):
     for x in POSTS:b(x-.076,x+.076,FRONT-.076,FRONT+.076,FLOOR,2.72,'cement')
     porch_beam(m)
     for y0,y1,h0,h1,w in ROOF:
-        m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.08),'cement')
+        omit=(0,) if y1==0 else ((2,) if y0==0 else ())
+        m.prism([(-w,y0,h0),(w,y0,h0),(w,y1,h1),(-w,y1,h1)],(0,0,-.08),'cement',omit_sides=omit)
 
 if __name__=='__main__':
     for lod in range(4):
