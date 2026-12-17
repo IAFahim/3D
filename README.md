@@ -1,5 +1,7 @@
 # 3D Workshop
 
+[Open the buildings and downloads](#run-branches-and-index) · [See what is still in progress](#work-in-progress)
+
 The hourly runners read `main` at the start of a run. Each runner selects only its assigned lane from the table and pins the README, texture files, and actual scheduled UTC minute. Changes apply to future runs only; candidates already in review retain their pinned brief.
 
 ## Active building lanes
@@ -13,6 +15,20 @@ The hourly runners read `main` at the start of a run. Each runner selects only i
 | `urban-infrastructure` | :48 | Contemporary Bangladeshi urban infrastructure and public/commercial buildings, such as modern mosques, shops, shopping centers and civic buildings. Rotate among types and locations. |
 
 Each lane wakes once per hour at its listed minute. Reuse a lane's active worker or resume its last verified checkpoint before starting a new asset; if capacity or tools are busy, record the reason rather than opening a duplicate or promising one completed asset per wake. Independent reviews and shared timed benchmark resources are coordinated across all lanes.
+
+## Work in progress
+
+A scheduled run and a published building are different. This table tracks work before its first reviewed asset is public. The [run index](#run-branches-and-index) links to complete review checkpoints. Unfinished assets stay off `main`.
+
+| Original UTC slot | Lane | Current stage | Next step |
+| --- | --- | --- | --- |
+| Dec 17, 08:00 | Village homes | LOD correction | Verify the roof color fix in the runtime and correct the far-distance billboard transition. |
+| Dec 17, 08:12 | Modern homes | Checking reference views | Roof edges now align in the reference test. Finish the trim and verify guardrail height before modeling. |
+| Dec 17, 08:24 | Heritage | Reference incomplete | Get a verified full copy, or regenerate once the full image can be saved reliably. |
+| Dec 17, 08:36 | Rural infrastructure | Reference needs correction | Save a corrected school reference with roof alignment verified before modeling. |
+| Dec 17, 08:48 | Urban infrastructure | Reference staging blocked | Exterior and interior guides exist. Save the full generated reference set before modeling. |
+
+Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
 ## Building workflow
 
@@ -60,7 +76,7 @@ Build one distinct, plausible Bangladeshi building per run using the three commi
 - **Craft and delivery:** Inspect all sides of the real model, not only the hero GIF. Reject gaps, floating parts, unwanted intersections, flipped normals, UV or material faults, and discrepancies with the orthographics. Open the textured GLB independently, check the transparent PNGs and corresponding cameras, and watch the actual orbit through its loop. Check whether the composition and modeling hold up under close inspection and flag any concrete improvement that remains. Review both directions of the actual zoom GIF, then verify the LODs, billboard, collision proxy, optional interior isolation and reference provenance when applicable, and exact 1,024-instance benchmark before approval.
 - **Early pass:** The candidate can pass in round one or any later round if all three critics independently approve the exact same revision, all required evidence exists, and none identifies a defect or actionable improvement. That is the only early stop. A changed artifact needs a new round on the new revision; prior votes do not carry forward. Split verdicts, skipped checks, unavailable reviewers, and missing evidence are not passes.
 - **Checkpoint each round:** As soon as all three independent verdicts for a round are recorded, push the exact reviewed candidate, its manifest and complete review results to that run’s dated branch. Do not wait for later rounds. Record the commit, round number and status in the index on `main` immediately. Use **In review (round N/5)** until approval or the last unsuccessful round; never imply a draft has passed. Keep later unpublished work private and resume from the newest verified checkpoint if interrupted.
-- **No early pass:** Complete all five review rounds, revising where needed. If there is no unanimous pass after round five, mark the last checkpoint **Needs work** and record the remaining findings. Keep the branch separate and never list it as approved.
+- **If no round passes early:** Complete all five review rounds, revising where needed. If there is no unanimous pass after round five, mark the last checkpoint **Needs work** and record the remaining findings. Keep the branch separate and never list it as approved.
 
 ## Run branches and index
 
