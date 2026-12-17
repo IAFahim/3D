@@ -1,0 +1,387 @@
+"""Fictional Sylhet Bangla Baton study. Metric Z-up source; author Y inland. Licensed palette hashes pinned."""
+from pathlib import Path
+from math import cos,sin,tau
+import json,random
+from mesh import Mesh,BASE
+X,YF,YB=4.30,-2.13,3.62
+F,T,TURN=.48,.14,.07
+ENTRY,HEAD,CORE=2.97,2.955,3.36
+EX,EY,EH,RH=5.03,4.10,3.376,5.57
+RIDGE=1.05
+RUN_X=EX-RIDGE
+WINDOWS=[
+ ("front",(-3.36,-1.71,1.71,3.36)),("right",(-.65,2.28)),
+ ("back",(-3.36,-1.71,0,1.71,3.36)),("left",(-.65,2.28))]
+POSTS=[-4.385,-2.60,-.84,.84,2.60,4.385]
+BEAM_Z=3.36
+BEAM_T=3.49
+INK={
+ 'riser':'6e6052','stone':'695c53','stone2':'7c6c60','landing':'9b8a73','mortar':'8e685c','brick0':'824b39','brick1':'9d5b43','brick2':'a36348','brick3':'a77056','brick4':'83594b',
+ 'lime':'eee5d0','limeShade':'d7ccb1','warm':'d8bfa0','pale':'e7d7b6','plaster':'d6c6ab','groundSeal':'3b342e',
+ 'frame':'4f3125','edge':'684435','timber':'5e3929','stile':'744b36','rail':'815740','panel':'7b5036','panel2':'8b5d44','dark':'503228','hinge':'646365','brass':'988468',
+ 'teal':'437f78','sunSL':'5a8e80','shadowSL':'3a746a','trim':'3f6862',
+ 'roof0':'81503e','roof1':'a2614d','roof2':'975845','roof3':'754736','ridge':'86553e','flashing':'ad7458','under':'624237','bracket':'795947',
+}
+def paint(m):
+ for k,v in INK.items():m.tint(k,v,k.startswith('roof') or k in ('ridge','under','hinge','brass','flashing'))
+def rh(x,y):
+ return EH+(RH-EH)*min((EX-abs(x))/RUN_X,(EY-abs(y))/EY)
+
+def base(m, lod):
+ m.part('Raised masonry plinth, entry steps, continuous finished floor')
+ b=m.box
+ if lod<2:
+  b(-4.63,4.63,-3.62,3.72,0,.381,'stone')
+  b(-4.63,4.63,-3.62,3.72,.381,.45,'stone2')
+  b(-4.63,4.63,-3.62,3.72,.45,.48,'landing')
+ else:b(-4.63,4.63,-3.62,3.72,0,.48,'stone2')
+ for k in range(3):
+  yf=-4.52+.30*k
+  m.prism([(-.73,yf,0),(.73,yf,0),(.73,yf+.30,0),(-.73,yf+.30,0)],(0,0,.16*(k+1)),'landing',{0:'riser'})
+
+def open_dims(kind,u,side):
+ if kind=='window':return (u-.51,u+.51,1.75,2.95) if side=='front' else (u-.51,u+.51,1.46,2.728)
+ if kind=='vent':return (u-.48,u+.48,2.40,2.87)
+ if kind=='door':return (-.63,.63,F,ENTRY)
+ if kind=='transom':return (-.63,.63,3.00,3.345)
+ assert False
+
+class Wall:
+ def __init__(self,m,side,lod):
+  self.m,self.side,self.lod=m,side,lod
+  self.long=side in ('front','back')
+  self.bound=(-X,X) if self.long else (YF+T,YB-T)
+  self.rng=random.Random(10820+[k for k,v in WINDOWS].index(side))
+  self.brick=1.745 if side=='front' else 1.455
+ def p(self, u,v,z):
+  return {'front':(u,YF+v,z),'back':(u,YB-v,z),'right':(X-v,u,z),'left':(-X+v,u,z)}[self.side]
+ def box(self, l,r,v0,v1,b,t,ink):
+  if r-l<1e-5 or t-b<1e-5:return
+  p=self.p
+  self.m.prism([p(l,v0,b),p(r,v0,b),p(r,v1,b),p(l,v1,b)],(0,0,t-b),ink)
+ def pane(self,l,r,v,b,t,ink):
+  if r-l<1e-5 or t-b<1e-5:return
+  p=self.p
+  corners=[p(l,v,b),p(r,v,b),p(r,v,t),p(l,v,t)]
+  self.m.face(corners[::-1] if self.side in ('left','back') else corners,ink)
+ def roof_z(self,u,v):
+  x,y,z=self.p(u,v,0)
+  return rh(x,y)-.053
+ def infill(self,l,r):
+  p=self.p
+  breakers=[l,r]
+  for v in (0,T):
+   if self.long:
+    _,y,_=p(0,v,0)
+    k=EX-(EY-abs(y))*RUN_X/EY;breakers.extend(x for x in (-k,k) if l<x<r)
+   else:
+    x,_,_=p(0,v,0)
+    k=EY-(EX-abs(x))*EY/RUN_X;breakers.extend(y for y in (-k,k) if l<y<r)
+  cuts=sorted(set(breakers))
+  for i,(a,b) in enumerate(zip(cuts,cuts[1:])):
+   q=[p(a,0,CORE),p(b,0,CORE),p(b,T,CORE),p(a,T,CORE)]
+   u=[(x,y,self.roof_z(b if j in (1,2) else a,T if j>=2 else 0)) for j,(x,y,z) in enumerate(q)]
+   if self.side in ('left','back'):q=q[::-1];u=u[::-1]
+   self.m.face([q[0],q[1],u[1],u[0]],'lime')
+   self.m.face([q[2],q[3],u[3],u[2]],'plaster')
+   # The reverse side is closed at the foundation of this filler.
+   self.m.face(q[::-1],'timber')
+   if i==0:self.m.face([q[3],q[0],u[0],u[3]],'plaster')
+   if i==len(cuts)-2:self.m.face([q[1],q[2],u[2],u[1]],'plaster')
+   for j in (1,2):self.m.face([u[0],u[j],u[j+1]],'plaster')
+ def louver(self,l,r,b,t,kind,collider):
+  m=self.m;p=self.p
+  if collider:
+   self.box(l,r,0,T,b,t,'teal')
+   return
+  openingkind=kind in ('door','transom')
+  w=.066 if kind in ('door','window') else .050
+  def surround(p,q,ink='frame'):
+   # Frame lies in the wall cut, not across the glassless opening.
+   out=-.041 if kind=='window' else -.029
+   self.box(l,l+w,out,.10,b,t,ink)
+   self.box(r-w,r,out,.10,b,t,ink)
+   if kind!='door':self.box(l+w,r-w,out-.012,.10,b,b+w,ink)
+   self.box(l+w,r-w,out,.10,t-w,t,ink)
+  # The exact front door edges are formed by jamb plates outside the clear hole.
+  if kind=='door':
+   self.box(l-.044,l+.003,-.063,.08,b+.0008,t-.015,'edge')
+   self.box(r-.003,r+.044,-.063,.08,b+.0008,t-.015,'edge')
+   self.box(l+.003,r-.003,-.063,.08,t-.014,t,'edge')
+   return
+  surround(l,r,'teal' if kind in ('vent','transom') else 'trim')
+  self.box(-.025+(l+r)/2,.025+(l+r)/2,-.047,.066,b+w,t-w,'trim')
+  a,b1=b+w,t-w
+  nm=([8,5,2][min(self.lod,2)] if kind=='window' else [4,3,2][min(self.lod,2)])
+  for i in range(nm):
+   z=a+(b1-a)*i/nm
+   step=(b1-a)/nm
+   for j,(left,right) in enumerate(((l+w,(l+r)/2-.025),((l+r)/2+.025,r-w))):
+    anchors=[p(left,-.024,z+.023),p(right,-.024,z+.023),p(right,.061,z+step*.76),p(left,.061,z+step*.76)]
+    ink=('teal','sunSL','shadowSL')[(i+j)%3]
+    if self.lod==0:m.prism(anchors,(0,0,.016),ink,omit_sides=(1,3))
+    else:m.face(anchors if self.side in ('back','left') else anchors[::-1],ink)
+ def normal(self):
+  m=self.m;b=self.box
+  l,r=self.bound
+  row=dict(WINDOWS)[self.side]
+  openings=[(*open_dims('vent' if self.side=='back' and u==0 else 'window',u,self.side),'vent' if self.side=='back' and u==0 else 'window') for u in row]
+  if self.side=='front':openings.extend([(*open_dims('door',0,self.side),'door'),(*open_dims('transom',0,self.side),'transom')])
+  m.part(self.side.title()+' lime-bamboo infill and shutters')
+  if self.lod==3:
+   openings=[w for w in openings if w[-1]=='door']
+  if self.lod==2:
+   self.box(l,r,0,T,F,self.brick,'mortar')
+   self.box(l,r,0,T,self.brick,CORE,'lime')
+   self.infill(l,r)
+   self.pane(l,r,-.024,3.14,CORE,'timber')
+   for a,c,z0,z1,k in openings:
+    if k=='door':continue
+    self.pane(a,c,-.027,z0,z1,'trim')
+    mid=(a+c)/2
+    for A,C in [(a+.048,mid-.020),(mid+.020,c-.048)]:
+     self.pane(A,C,-.031,z0+.05,z1-.05,'teal')
+     for i in (1,2,3):
+      v=z0+.05+(z1-z0-.10)*i/4
+      self.pane(A,C,-.036,v,v+.022,'sunSL')
+   return
+  intervals=sorted(set([l,r]+[x for a,c,z0,z1,k in openings for x in (a,c)]))
+  heights=sorted(set([F,self.brick,CORE]+[z for x,y,z0,z1,k in openings for z in (z0,z1)]))
+  active=lambda x,z: l<x<r and F<z<CORE and not any(a<x<c and z0<z<z1 for a,c,z0,z1,k in openings)
+  cols=list(zip(intervals,intervals[1:]))
+  p=self.p
+  for a,c in cols:
+   t=(a+c)/2
+   span=[o for o in openings if o[0]<=a+1e-8 and o[1]>=c-1e-8]
+   for z0,z1 in zip(heights,heights[1:]):
+    z=(z0+z1)/2
+    if not active(t,z):continue
+    ink='mortar' if z1<=self.brick else 'lime'
+    self.pane(a,c,0,z0,z1,ink)
+    # The reverse panel uses the true interior outward normal.
+    self.pane(c,a,T,z0,z1,'plaster')
+    for j,(u,d) in enumerate(((a,-.00001),(c,.00001))):
+     if active(u+d,z):continue
+     q=[p(u,0,z0),p(u,T,z0),p(u,T,z1),p(u,0,z1)]
+     if (j==0)!=(self.side in ('left','back')):q=q[::-1]
+     self.m.face(q,'plaster')
+    for j,(h,d) in enumerate(((z0,-.00001),(z1,.00001))):
+     if active(t,h+d) or abs(h-F)<1e-8 or abs(h-CORE)<1e-8:continue
+     q=[p(a,0,h),p(c,0,h),p(c,T,h),p(a,T,h)]
+     if (j==0)!=(self.side in ('left','back')):q=q[::-1]
+     self.m.face(q,'plaster')
+   # Render the true half-height rough brick in warm low-frequency tones.
+   if self.lod==0 and not any(o[-1]=='door' for o in span):
+    j0=int((a+4.5)/.24)-2
+    for j in range(7):
+     z=F+(self.brick-F)*j/7
+     start=-4.5+j0*.24-(j%2)*.12
+     for q in range(45):
+      x=start+.24*q
+      xx=max(a,x+.004);yy=min(c,x+.234)
+      if yy-xx>.01:self.pane(xx,yy,-.0025,z+.005,z+(self.brick-F)/7-.004,self.rng.choice(['brick0','brick1','brick2','brick2','brick3','brick4']))
+      if x>c:break
+  self.infill(l,r)
+  if self.lod<=2:
+   # Plain continuous perimeter ring beam; avoid covering the entry/transom.
+   if self.side=='front':
+    b(l,-.633,-.025,0,3.16,CORE,'timber')
+    b(.633,r,-.025,0,3.16,CORE,'timber')
+   else:b(l,r,-.025,0,3.16,CORE,'timber')
+  if self.lod<=1:
+   postcoords=([-4.43,-2.60,-.84,.84,2.60,4.43] if self.long else [l+.07,-1.23,-.075,.68,1.71,2.85,r-.07])
+   for u in postcoords:
+    b(u-.044,u+.044,-.030,-.001,self.brick+.045,3.159,'timber')
+   breaks=([l,-.636,.636,r] if self.side=='front' else [l,r])
+   for q in range(0,len(breaks),2):
+    a,c=breaks[q:q+2]
+    b(a,c,-.023,-.001,self.brick-.037,self.brick+.045,'edge')
+   railz=2.962 if self.side=='front' else 2.752
+   for a,c in zip([l]+[u+.046 for u in postcoords],[u-.046 for u in postcoords]+[r]):
+    if self.side=='front' and a<.635 and c>-.635:continue
+    if self.side=='back' and a<.49 and c>-.49:continue
+    b(a,c,-.021,-.001,railz,railz+.045,'edge')
+  for a,c,z0,z1,k in openings:
+   self.louver(a,c,z0,z1,k,self.lod==3 and k!='door')
+
+def cylinder(m,x,y,z,r,h,ink,n=8,bore=0.):
+ loop=lambda radius,z1:[(x+radius*cos(tau*i/n),y+radius*sin(tau*i/n),z1) for i in range(n)]
+ lo=loop(r,z)
+ if bore==0.:
+  m.prism(lo,(0,0,h),ink);return
+ hi=loop(r,z+h);inner=loop(bore,z);top=loop(bore,z+h)
+ for i in range(n):
+  j=(i+1)%n
+  m.face([lo[i],lo[j],hi[j],hi[i]],ink)
+  m.face([inner[j],inner[i],top[i],top[j]],ink)
+  m.face([top[i],hi[i],hi[j],top[j]],ink)
+  m.face([inner[j],lo[j],lo[i],inner[i]],ink)
+
+def entry(m,lod,state=False):
+ piv=[]
+ for sign,name in ((-1,'Entry left leaf'),(1,'Entry right leaf')):
+  m.part(name)
+  a,c=sorted((sign*.0075,sign*.619))
+  rear=YF+.039;front=YF-.010
+  m.box(a,c,front,rear,F+.009,HEAD-.001,'timber')
+  if lod==0:
+   for x0,x1 in [(a,a+.072),(c-.072,c)]:
+    m.box(x0,x1,front-.013,front,F+.02,HEAD-.006,'stile')
+   for z0,z1 in [(F+.017,F+.13),(1.39,1.49),(HEAD-.113,HEAD-.007)]:
+    m.box(a+.072,c-.072,front-.011,front,z0,z1,'rail')
+   for z0,z1 in [(F+.131,1.385),(1.496,HEAD-.118)]:
+    for j in range(4):
+     L=a+.076+j*(c-a-.156)/4
+     m.face([(L,front-.001,z0),(L+(c-a-.156)/4-.004,front-.001,z0),(L+(c-a-.156)/4-.004,front-.001,z1),(L,front-.001,z1)],'panel' if j%2 else 'panel2')
+   for y in (front-.035,rear+.010):
+    m.box(sign*.075-.023,sign*.075+.023,y,y+.012,1.40,1.47,'brass')
+    m.box(sign*.075-.010,sign*.075+.010,y-.006,y+.019,1.415,1.460,'dark')
+   for z in (.75,1.72,2.65):
+    cylinder(m,sign*.616,rear+.012,z+.012,.0078,.020,'hinge',bore=.0045)
+    u,v=sorted((sign*.592,sign*.617))
+    m.box(u,v,rear-.002,rear+.007,z+.013,z+.031,'hinge')
+  if lod!=3:piv.append(dict(name=name,pivot=[sign*.616,F,-(rear+.012)],degreesOpenY=-sign*90))
+ if lod==0:
+  m.part('Fixed entry hinge cheeks')
+  for s in (-1,1):
+   for z in (.75,1.72,2.65):
+    for zs in (z,z+.034):
+     cylinder(m,s*.616,YF+.051,zs,.0078,.01,'hinge',bore=.0045)
+     x0,x1=sorted((s*.621,s*.640))
+     m.box(x0,x1,YF+.049,YF+.058,zs+.001,zs+.009,'hinge')
+    cylinder(m,s*.616,YF+.051,z-.004,.0032,.051,'brass')
+    cylinder(m,s*.616,YF+.051,z-.005,.0047,.002,'brass')
+    cylinder(m,s*.616,YF+.051,z+.046,.0047,.002,'brass')
+ return piv
+
+def inside(m,lod):
+ # Four rooms on either side of continuous central hall, doors recess into the rooms.
+ b=m.box
+ p=[]
+ wall=.14
+ for s in (-1,1):
+  a,c=sorted((s*.93,s*1.07))
+  m.part(('West' if s==-1 else 'East')+' hall partition')
+  if lod!=3:
+   for lo,hi in [(YF+T,-1.33),(-.41,1.04),(1.96,YB-T)]:
+    b(a,c,lo,hi,F,3.27,'plaster')
+   for lo,hi in [(-1.33,-.41),(1.04,1.96)]:
+    b(a,c,lo,hi,2.53,3.27,'limeShade')
+    b(a,c,lo,lo+.014,F,2.53,'edge')
+    b(a,c,hi-.014,hi,F,2.53,'edge')
+   b(a,c,YF+T,YB-T,3.27,3.33,'timber')
+  else:
+   # Same door holes in the collision proxy.
+   for lo,hi in [(YF+T,-1.316),(-.424,1.054),(1.946,YB-T)]:
+    b(a,c,lo,hi,F,3.33,'plaster')
+   for lo,hi in [(-1.316,-.424),(1.054,1.946)]:
+    b(a,c,lo,hi,2.53,3.33,'limeShade')
+  a,c=sorted((s*1.07,s*(X-T)))
+  m.part(('West' if s==-1 else 'East')+' cross room timber partition')
+  b(a,c,.47,.61,F,3.33,'plaster')
+  for i,(lo,hi) in enumerate([(-1.316,-.424),(1.054,1.946)]):
+   name=('West' if s==-1 else 'East')+f' room {i+1} leaf'
+   m.part(name)
+   a,c=sorted((s*.978,s*1.023))
+   b(a,c,lo+.011,hi-.009,F+.009,2.518,'panel')
+   h=lo+.012 if i==0 else hi-.012
+   p.append(dict(name=name,pivot=[s*1.029,F,-h],degreesOpenY=(-s if i==0 else s)*90))
+   if lod!=0:continue
+   # Basic two faces recessed toward the leaf center rather than floating.
+   for xx in (a-.010,c):
+    b(xx,xx+.010,lo+.028,hi-.023,F+.060,F+.115,'stile')
+    b(xx,xx+.010,lo+.028,hi-.023,1.389,1.474,'stile')
+    b(xx,xx+.010,lo+.028,hi-.023,2.39,2.48,'stile')
+ return p
+
+def veranda(m,lod):
+ m.part('Full-length veranda posts, bearing beam and raised ties')
+ b=m.box
+ for x in POSTS:
+  b(x-.071,x+.071,-3.541,-3.399,F,BEAM_Z,'timber')
+  if lod==0:
+   b(x-.090,x-.071,-3.549,-3.391,F,.655,'edge')
+   b(x+.071,x+.090,-3.549,-3.391,F,.655,'edge')
+   b(x-.071,x+.071,-3.549,-3.541,F,.655,'edge')
+   b(x-.071,x+.071,-3.399,-3.391,F,.655,'edge')
+  h=rh(x,-3.47)-.060
+  b(x-.051,x+.051,-3.52,-3.42,BEAM_T,h,'timber')
+  if lod==0:
+   for s in (-1,1):
+    if (x==POSTS[0] and s<0) or (x==POSTS[-1] and s>0):continue
+    m.beam((x+s*.064,-3.47,BEAM_Z-.32),(x+s*.35,-3.47,BEAM_Z+.009),.066,.07,'bracket')
+ b(-4.52,4.52,-3.57,-3.37,BEAM_Z,BEAM_T,'edge')
+ for x in (POSTS[0],POSTS[-1]):
+  b(x-.063,x+.063,-3.258,-3.132,F,BEAM_Z,'timber')
+  b(x-.070,x+.070,-3.37,YF,BEAM_Z,BEAM_T,'edge')
+ if lod<=1:
+  m.part('Veranda rafters meet the continuous roof slope')
+  for x in POSTS:
+   a,c=-4.045,YF
+   m.beam((x,a,rh(x,a)-.08),(x,c,rh(x,c)-.080),.065,.07,'bracket')
+
+def shell_roof(m,lod):
+ m.part('Four-way corrugated hipped roof')
+ N=round if lod==0 else lambda arg:1
+ for q in range(4):
+  lon=q%2==0
+  width=EX if lon else EY
+  run=EY if lon else RUN_X
+  depth=lambda u:min(run,(width-abs(u))*run/(RUN_X if lon else EY))
+  def p(u,d,lift=0.):
+   x,y=[(u,-EY+d),(EX-d,u),(-u,EY-d),(-EX+d,-u)][q]
+   return (x,y,EH+(RH-EH)/run*d+lift)
+  kk=[-RIDGE,RIDGE] if lon else [0.]
+  n=N(width*2/.176)
+  mids=[(-width+(i+.5)*2*width/n) for i in range(n)] if lod==0 else []
+  cuts=sorted(set([-width+2*width*i/n for i in range(n+1)]+mids+kk))
+  def raised(x):
+   if lod==0:
+    a=((x+width)*n/(width*2))%1
+    return .018*(1-abs(2*a-1))
+   return 0.
+  for i,(a,b) in enumerate(zip(cuts,cuts[1:])):
+   A,B=depth(a),depth(b)
+   if b-a<1e-6:continue
+   roof=[p(a,0,raised(a)),p(b,0,raised(b))]
+   if B>1e-7:roof.append(p(b,B,raised(b)))
+   if A>1e-7:roof.append(p(a,A,raised(a)))
+   fi=((i%2) if lod==0 else 0)+(0 if q<2 else 2)
+   m.face(roof,'roof'+str(fi))
+   lower=[p(a,0,-.053),p(b,0,-.053)]+([p(b,B,-.053)] if B>1e-7 else [])+([p(a,A,-.053)] if A>1e-7 else [])
+   m.face(lower[::-1],'under')
+   m.face([lower[0],lower[1],roof[1],roof[0]],'ridge')
+ if lod<=1:
+  m.part('Standing hip caps and ridge flashing')
+  # Thin flashing physically overlaps both slopes at the hipped joints.
+  for s in (-1,1):
+   for q in (-1,1):
+    a=(s*(EX-.028),q*(EY-.028),EH+.013)
+    b=(s*RIDGE,0,RH+.016)
+    m.beam(a,b,.095,.042,'flashing')
+  m.beam((-RIDGE+.001,0,RH+.016),(RIDGE-.001,0,RH+.016),.112,.037,'flashing')
+
+def make(lod):
+ m=Mesh();paint(m)
+ base(m,lod)
+ for side in ('front','right','back','left'):Wall(m,side,lod).normal()
+ d=entry(m,lod);i=inside(m,lod) if lod in (0,3) else []
+ veranda(m,lod);shell_roof(m,lod)
+ m.write(f'LOD{lod}' if lod<3 else 'collision')
+ return d+i
+
+def main():
+ ds=make(0)
+ for level in (1,2,3):make(level)
+ rig=dict(units='metres; Blender X right Y inward Z up; GLB X,Z,-Y',
+   illumination=dict(sky=[.58,.59,.58],lights=[
+   dict(directionToLight=[-5,-4,8],angle=30,energy=1.93,color=[1,.93,.81]),
+   dict(directionToLight=[3,2,7],angle=40,energy=.70,color=[.82,.91,1]),
+   dict(directionToLight=[1,-8,3],angle=55,energy=1.02,color=[1,.94,.83])]),orthographic={},
+   orbit=dict(target=[0,0,2.68],span=15.,size=[476,352],frames=48,elevation=23),
+   impostor=dict(target=[0,0,2.68],span=15.,size=[224,224],frames=16,elevation=15,highElevation=55),
+   doors=ds)
+ for name,eye,target in [('front',[0,-22,2.8],[0,0,2.8]),('right',[22,0,2.8],[0,0,2.8]),('top',[0,0,22],[0,0,0])]:
+  rig['orthographic'][name]=dict(eye=eye,target=target,span=12.6,size=[840,840])
+ (BASE/'cameras.json').write_text(json.dumps(rig,indent=2)+'\n')
+if __name__=='__main__':main()

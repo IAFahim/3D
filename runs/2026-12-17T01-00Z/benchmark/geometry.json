@@ -1,0 +1,86 @@
+{
+  "LOD0": {
+    "sha256": "9acfd2ff95c0b1c82c167076a6bb091f6409c6a0d57021b44f14dfb56148c6c7",
+    "triangles": 11966,
+    "vertices": 20692,
+    "bounds": [
+      [
+        -5.0413665771484375,
+        0.0,
+        -4.110522747039795
+      ],
+      [
+        5.0413665771484375,
+        5.605583190917969,
+        4.519999980926514
+      ]
+    ],
+    "glbBytes": 841480,
+    "groups": 20,
+    "materialSlots": 1,
+    "coplanarSameFacingPairs": 0
+  },
+  "LOD1": {
+    "sha256": "2f34fae8134287adbe0a761aaa4f99cfcac87f1a626dd44675bf354e1d72491f",
+    "triangles": 3002,
+    "vertices": 5276,
+    "bounds": [
+      [
+        -5.0413665771484375,
+        0.0,
+        -4.110522747039795
+      ],
+      [
+        5.0413665771484375,
+        5.605583190917969,
+        4.519999980926514
+      ]
+    ],
+    "glbBytes": 232416,
+    "groups": 11,
+    "materialSlots": 1,
+    "coplanarSameFacingPairs": 0
+  },
+  "LOD2": {
+    "sha256": "63a7600c6d0e81b4c462eb43f6e09e0595beec37eb2219ecbfff1c9a735a1486",
+    "triangles": 788,
+    "vertices": 1492,
+    "bounds": [
+      [
+        -5.03000020980835,
+        0.0,
+        -4.099999904632568
+      ],
+      [
+        5.03000020980835,
+        5.570000171661377,
+        4.519999980926514
+      ]
+    ],
+    "glbBytes": 82792,
+    "groups": 9,
+    "materialSlots": 1,
+    "coplanarSameFacingPairs": 0
+  },
+  "collision": {
+    "sha256": "16a9f64a139c66e15b794c4e3aaffe3bd99198638460e7680ad36bc8f168adfa",
+    "triangles": 732,
+    "vertices": 1336,
+    "bounds": [
+      [
+        -5.03000020980835,
+        0.0,
+        -4.099999904632568
+      ],
+      [
+        5.03000020980835,
+        5.570000171661377,
+        4.519999980926514
+      ]
+    ],
+    "glbBytes": 37980,
+    "groups": 17,
+    "materialSlots": 0,
+    "coplanarSameFacingPairs": 0
+  }
+}

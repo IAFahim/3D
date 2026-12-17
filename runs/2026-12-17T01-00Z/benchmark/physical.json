@@ -1,0 +1,345 @@
+{
+  "visual": {
+    "inputSHA256": "9acfd2ff95c0b1c82c167076a6bb091f6409c6a0d57021b44f14dfb56148c6c7",
+    "leafMotion0_to90degStepHalf": [
+      {
+        "component": "Entry left leaf",
+        "maxRadiusM": 0.6129830890192425,
+        "meetingClearanceM": 0.003017320968599302,
+        "trimClearanceM": 0.0031998939514162883
+      },
+      {
+        "component": "Entry right leaf",
+        "maxRadiusM": 0.6129830890192425,
+        "meetingClearanceM": 0.003017320968599302,
+        "trimClearanceM": 0.0031998939514162883
+      },
+      {
+        "component": "West room 1 leaf",
+        "maxRadiusM": 0.872491836302802,
+        "hingeAndStrikeClearanceM": 0.007511112490042493
+      },
+      {
+        "component": "West room 2 leaf",
+        "maxRadiusM": 0.8704952050750221,
+        "hingeAndStrikeClearanceM": 0.008000007629394457
+      },
+      {
+        "component": "East room 1 leaf",
+        "maxRadiusM": 0.872491836302802,
+        "hingeAndStrikeClearanceM": 0.007511112490042493
+      },
+      {
+        "component": "East room 2 leaf",
+        "maxRadiusM": 0.8704952050750221,
+        "hingeAndStrikeClearanceM": 0.008000007629394457
+      }
+    ],
+    "centralFloorAndHeadroom": [
+      {
+        "forwardM": 4.38,
+        "surfaceM": 0.16,
+        "headroomM": null
+      },
+      {
+        "forwardM": 4.08,
+        "surfaceM": 0.32,
+        "headroomM": 2.853702
+      },
+      {
+        "forwardM": 3.78,
+        "surfaceM": 0.48,
+        "headroomM": 3.014239
+      },
+      {
+        "forwardM": 3.55,
+        "surfaceM": 0.48,
+        "headroomM": 2.88
+      },
+      {
+        "forwardM": 3.05,
+        "surfaceM": 0.48,
+        "headroomM": 3.404878
+      },
+      {
+        "forwardM": 2.4,
+        "surfaceM": 0.48,
+        "headroomM": 3.7527070000000005
+      },
+      {
+        "forwardM": 1.88,
+        "surfaceM": 0.48,
+        "headroomM": 4.030970999999999
+      },
+      {
+        "forwardM": 1.4,
+        "surfaceM": 0.48,
+        "headroomM": 4.287829
+      },
+      {
+        "forwardM": 0.45,
+        "surfaceM": 0.48,
+        "headroomM": 4.796195000000001
+      },
+      {
+        "forwardM": -0.6,
+        "surfaceM": 0.48,
+        "headroomM": 4.715927000000001
+      },
+      {
+        "forwardM": -2.15,
+        "surfaceM": 0.48,
+        "headroomM": 3.8864880000000004
+      },
+      {
+        "forwardM": -3.2,
+        "surfaceM": 0.48,
+        "headroomM": 3.32461
+      }
+    ],
+    "closedVsOpenEntryRays": 25,
+    "openRoomDoorRays": 6
+  },
+  "collision": {
+    "inputSHA256": "16a9f64a139c66e15b794c4e3aaffe3bd99198638460e7680ad36bc8f168adfa",
+    "leafMotion0_to90degStepHalf": [
+      {
+        "component": "Entry left leaf",
+        "maxRadiusM": 0.6115498859474474,
+        "meetingClearanceM": 0.004454812168352196,
+        "trimClearanceM": 0.007999982357025148
+      },
+      {
+        "component": "Entry right leaf",
+        "maxRadiusM": 0.6115498859474474,
+        "meetingClearanceM": 0.004454812168352196,
+        "trimClearanceM": 0.007999982357025148
+      },
+      {
+        "component": "West room 1 leaf",
+        "maxRadiusM": 0.872491836302802,
+        "hingeAndStrikeClearanceM": 0.007511112490042493
+      },
+      {
+        "component": "West room 2 leaf",
+        "maxRadiusM": 0.8704952050750221,
+        "hingeAndStrikeClearanceM": 0.008999963760375929
+      },
+      {
+        "component": "East room 1 leaf",
+        "maxRadiusM": 0.872491836302802,
+        "hingeAndStrikeClearanceM": 0.007511112490042493
+      },
+      {
+        "component": "East room 2 leaf",
+        "maxRadiusM": 0.8704952050750221,
+        "hingeAndStrikeClearanceM": 0.008999963760375929
+      }
+    ],
+    "centralFloorAndHeadroom": [
+      {
+        "forwardM": 4.38,
+        "surfaceM": 0.16,
+        "headroomM": null
+      },
+      {
+        "forwardM": 4.08,
+        "surfaceM": 0.32,
+        "headroomM": 2.853702
+      },
+      {
+        "forwardM": 3.78,
+        "surfaceM": 0.48,
+        "headroomM": 3.014239
+      },
+      {
+        "forwardM": 3.55,
+        "surfaceM": 0.48,
+        "headroomM": 2.88
+      },
+      {
+        "forwardM": 3.05,
+        "surfaceM": 0.48,
+        "headroomM": 3.404878
+      },
+      {
+        "forwardM": 2.4,
+        "surfaceM": 0.48,
+        "headroomM": 3.7527070000000005
+      },
+      {
+        "forwardM": 1.88,
+        "surfaceM": 0.48,
+        "headroomM": 4.030970999999999
+      },
+      {
+        "forwardM": 1.4,
+        "surfaceM": 0.48,
+        "headroomM": 4.287829
+      },
+      {
+        "forwardM": 0.45,
+        "surfaceM": 0.48,
+        "headroomM": 4.796195000000001
+      },
+      {
+        "forwardM": -0.6,
+        "surfaceM": 0.48,
+        "headroomM": 4.715927000000001
+      },
+      {
+        "forwardM": -2.15,
+        "surfaceM": 0.48,
+        "headroomM": 3.8864880000000004
+      },
+      {
+        "forwardM": -3.2,
+        "surfaceM": 0.48,
+        "headroomM": 3.32461
+      }
+    ],
+    "closedVsOpenEntryRays": 25,
+    "openRoomDoorRays": 6
+  },
+  "ventilation": [
+    {
+      "facade": "Front",
+      "center": -3.36,
+      "samples": 49,
+      "openRays": 13,
+      "blockedRays": 36
+    },
+    {
+      "facade": "Front",
+      "center": -1.71,
+      "samples": 49,
+      "openRays": 13,
+      "blockedRays": 36
+    },
+    {
+      "facade": "Front",
+      "center": 1.71,
+      "samples": 49,
+      "openRays": 13,
+      "blockedRays": 36
+    },
+    {
+      "facade": "Front",
+      "center": 3.36,
+      "samples": 49,
+      "openRays": 13,
+      "blockedRays": 36
+    },
+    {
+      "facade": "Right",
+      "center": -0.65,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Right",
+      "center": 2.28,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Back",
+      "center": -3.49,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Back",
+      "center": -1.73,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Back",
+      "center": 1.73,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Back",
+      "center": 3.49,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Left",
+      "center": -0.65,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    },
+    {
+      "facade": "Left",
+      "center": 2.28,
+      "samples": 49,
+      "openRays": 10,
+      "blockedRays": 39
+    }
+  ],
+  "rainDrainage": [
+    {
+      "direction": [
+        0,
+        1
+      ],
+      "sampleHeightsM": [
+        5.373951,
+        4.945854,
+        4.517756,
+        4.089658,
+        3.661561
+      ]
+    },
+    {
+      "direction": [
+        0,
+        -1
+      ],
+      "sampleHeightsM": [
+        5.373951,
+        4.945854,
+        4.517756,
+        4.089658,
+        3.661561
+      ]
+    },
+    {
+      "direction": [
+        1,
+        0
+      ],
+      "sampleHeightsM": [
+        5.367497,
+        4.926492,
+        4.485487,
+        4.044482,
+        3.603478
+      ]
+    },
+    {
+      "direction": [
+        -1,
+        0
+      ],
+      "sampleHeightsM": [
+        5.367497,
+        4.926492,
+        4.485487,
+        4.044482,
+        3.603478
+      ]
+    }
+  ],
+  "caveats": "This is a game asset use/proportion check, not building code, historic measured survey, or cyclone resistance certification."
+}

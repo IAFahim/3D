@@ -1,0 +1,119 @@
+{
+  "images": [
+    {
+      "name": "front",
+      "path": "reference/front.png",
+      "source": "workshop-01-sylhet-raw.png",
+      "source_sha256": "4c8bd09dee521882847fba0f685867b0447facbd98e3bbe0d13f63ced4315343",
+      "source_roi": [
+        4,
+        193,
+        785,
+        612
+      ],
+      "source_crop": [
+        0,
+        0,
+        800,
+        724
+      ],
+      "destination_roi": [
+        85,
+        235,
+        755,
+        607
+      ],
+      "output_sha256": "71dc72e4b86ffbae2d4dea0f25dd815c3b387206b9e9400dd878db87a3bd0804",
+      "size_bytes": 398326,
+      "nonempty_box": [
+        85,
+        236,
+        755,
+        607
+      ],
+      "fully_clear": 513070,
+      "output_to_source_affine": [
+        1.1656716417910449,
+        0,
+        -95.08208955223881,
+        0,
+        1.1263440860215055,
+        -71.69086021505382
+      ]
+    },
+    {
+      "name": "right",
+      "path": "reference/right.png",
+      "source": "workshop-01-sylhet-side-raw.png",
+      "source_sha256": "ecb3b7138911fdf4f6b26602b7fd0f00ff6fa7b89f816601f5ed2cad134daf89",
+      "source_roi": [
+        293,
+        85,
+        1505,
+        818
+      ],
+      "source_crop": null,
+      "destination_roi": [
+        147,
+        235,
+        693,
+        607
+      ],
+      "output_sha256": "37506151183f01f20e43b32f278fd2e320cf9e17c5de363d7af81353efdaa139",
+      "size_bytes": 338827,
+      "nonempty_box": [
+        126,
+        235,
+        694,
+        607
+      ],
+      "fully_clear": 567699,
+      "output_to_source_affine": [
+        2.21978021978022,
+        0,
+        -33.30769230769232,
+        0,
+        1.9704301075268817,
+        -378.0510752688172
+      ]
+    },
+    {
+      "name": "top",
+      "path": "reference/top.png",
+      "source": "workshop-01-sylhet-top-raw.png",
+      "source_sha256": "07b9b039f661811a524d736e1713f86e2d57b56ba13676a885fa41a95c0ca2fb",
+      "source_roi": [
+        59.61262553802008,
+        78.0,
+        1316.445480631277,
+        1050.0
+      ],
+      "source_crop": null,
+      "destination_roi": [
+        85,
+        147,
+        755,
+        693
+      ],
+      "output_sha256": "53b090a9edb5c78d57ed7196ef93f1db3e189422332ce8ff0eb439ded90eb400",
+      "size_bytes": 916878,
+      "nonempty_box": [
+        86,
+        146,
+        759,
+        710
+      ],
+      "fully_clear": 336199,
+      "output_to_source_affine": [
+        1.8758699329750104,
+        0,
+        -99.83631876485579,
+        0,
+        1.7802197802197801,
+        -183.69230769230768
+      ]
+    }
+  ],
+  "normalization": "Single affine per reference; original alpha below 16 cleared. No shapes repainted. Transparent 840x840, matching 12.60m orthographic framing.",
+  "observed": "Front eave approx y374; side eave approx y391 (about 14 pixels below geometry target y377); centered top ridge about 140 px wide, front step nose about y715 versus model target y721. Compare with pixel landmarks and report differences; do not claim identical."
+}
