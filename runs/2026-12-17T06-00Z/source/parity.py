@@ -8,6 +8,7 @@ import json
 import numpy as np
 
 base=Path(__file__).resolve().parents[1]
+sys.dont_write_bytecode=True
 sys.path.insert(0,str(base/'source'))
 from audit import axis_hits
 

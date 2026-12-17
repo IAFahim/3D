@@ -34,6 +34,7 @@ def scene_for(lod):
     s.render.use_persistent_data=True
     s.render.resolution_percentage=100
     s.render.film_transparent=True
+    s.render.use_stamp_filename=False
     s.render.image_settings.file_format='PNG'
     s.render.image_settings.color_mode='RGBA'
     s.render.image_settings.color_depth='8'

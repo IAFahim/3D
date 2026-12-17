@@ -1,6 +1,6 @@
 # Barind Courtyard House · Rajshahi
 
-17 December 2026 · 06:00 UTC · Round 3 candidate, not approved. [Production brief](https://github.com/IAFahim/3D/blob/d11584ebf210e3d67bb0a0cd2fbf3972539ea9b7/README.md)
+17 December 2026 · 06:00 UTC · Round 4 candidate, not approved. [Production brief](https://github.com/IAFahim/3D/blob/d11584ebf210e3d67bb0a0cd2fbf3972539ea9b7/README.md)
 
 ![A full turn around the earthen courtyard room](orbit.gif)
 
@@ -16,16 +16,16 @@ A fictional living and sleeping room facing a shared courtyard, not the whole co
 | ![Right reference](reference/right.png) | ![Right GLB](render/right.png) |
 | ![Roof reference](reference/top.png) | ![Roof GLB](render/top.png) |
 
-The [original transparent sheet](reference/generated-orthographic-atlas.png) predates the mesh. [Calibration](reference/calibrate.py) straightens the front pitch taper and re-registers the generated eaves, footing and stair planes with piecewise, nonuniform resampling. All pixels derive from the unchanged sheet. No mesh renders substitute for targets. All three transparent pairs are 864 × 648, 72 px/m. [Cameras](cameras.json): Blender X right, Y rear, Z up; glTF (X,Z,−Y). Front from −Y, side from +X, plan from +Z with front down; origin x432, elevation ground y524, plan origin y324. Renders use re-imported GLBs and Cycles. The orbit uses 48 distinct 7.5° views, 90 ms each. End-to-start mean change 11.00 against 8.87–12.36 between other frames.
+The [original transparent sheet](reference/generated-orthographic-atlas.png) predates the mesh. [Calibration](reference/calibrate.py) straightens the front pitch taper and re-registers the generated eaves, footing and stair planes with piecewise, nonuniform resampling. All pixels derive from the unchanged sheet. No mesh renders substitute for targets. All three transparent pairs are 864 × 648, 72 px/m. [Cameras](cameras.json): Blender X right, Y rear, Z up; glTF (X,Z,−Y). Front from −Y, side from +X, plan from +Z with front down; origin x432, elevation ground y524, plan origin y324. Renders use re-imported GLBs and Cycles. The orbit uses 48 distinct 7.5° views, 90 ms each. End-to-start mean change 11.01 against 8.88–12.38 between other frames.
 
-[Coverage checks](benchmark/checks.json) use alpha ≥128. Silhouette IoU is 99.39% front, 98.24% right, 99.34% plan; mean absolute RGB differences on common coverage are 25.07, 13.46, 25.22 on 0–255. [Landmarks](benchmark/landmarks.json) below are inclusive pixel ranges from alpha and teal segmentation, not claims of exact identity.
+[Coverage checks](benchmark/checks.json) use alpha ≥128. Silhouette IoU is 99.39% front, 98.24% right, 99.34% plan; mean absolute RGB differences on common coverage are 24.73, 13.20, 25.22 on 0–255. [Landmarks](benchmark/landmarks.json) below are inclusive pixel ranges from alpha and teal segmentation, not claims of exact identity.
 
 | Landmark | Reference | Render |
 |---|---|---|
 | Entry frame x / y | 390–473 / 333–484 | 390–473 / 331–485 |
 | Left opening x / y | 225–285 / 347–428 | 224–285 / 346–428 |
 | Right opening x / y | 582–641 / 347–427 | 578–639 / 346–428 |
-| Gable opening x / y | 433–502 / 342–427 | 433–502 / 341–427 |
+| Gable opening x / y | 433–502 / 342–427 | 433–502 / 342–427 |
 | Gable ridge / base y | 216 / 523 | 216 / 523 |
 | Gable eave tips x | 228–633 | 230–633 |
 | Eave top y at side pixels x233, x630 | 310, 310 | 309, 309 |
@@ -37,7 +37,9 @@ The [original transparent sheet](reference/generated-orthographic-atlas.png) pre
 | Side timber cheek band y | 311–321 | 311–321 |
 | Median louver pitch | 8 px | 8 px |
 
-The original illustration gave the front stair a different grade from the plinth, showed three exposed tread bands from above, and gave the side roof unequal eaves. The calibration projects a level grade, three equal rises and symmetric pitches at 72 px/m. It omits one extra painted front nosing band rather than creating a fourth rise. In the plan image, the eave covers the upper tread along with the whole room, veranda and doorway; the two visible painted bands come from the lower two on the original sheet. See the [tread close-up](render/tread-detail.png). Each window has ten pitched blades, 105 mm spacing front and rear, 110 mm on gables. A clean palette simplifies mottled plaster, aged tin and brick weathering; frame, lintel and sill colors differ slightly from the drawing.
+The original illustration gave the front stair a different grade from the plinth, showed three exposed tread bands from above, and gave the side roof unequal eaves. The calibration projects a level grade, three equal rises and symmetric pitches at 72 px/m. It omits one extra painted front nosing band rather than creating a fourth rise. In the plan image, the eave covers the upper tread along with the whole room, veranda and doorway; the two visible painted bands come from the lower two on the original sheet. See the [tread close-up](render/tread-detail.png). Each window has ten pitched blades, 105 mm spacing front and rear, 110 mm on gables. A clean palette simplifies mottled plaster, aged tin and brick weathering; frame and sill colors differ slightly from the drawing.
+
+[Façade at 3×](benchmark/facade.png) compares the reference above with the re-imported GLB below. Each lintel sits flush with the plaster and spans the full 240 mm wall depth, with 160 mm height and 150 mm bearing on both jambs. [Checks](benchmark/facade.json) confirm all 84 seat samples across seven openings. Above the three visible windows and the door, local green-channel contrast against the wall is within two levels of the reference. Bevels on both sides of each door leaf define the recessed panels without changing the swing envelope. The eight sampled vertical panel edges land within two pixels of their targets; mean absolute contrast error is 6.88 on a 0–255 scale.
 
 ## Entry and shelter
 
@@ -61,7 +63,7 @@ Two 150 mm porch cheek beams bear between the transverse post beam and the earth
 
 | Mesh | Triangles | Vertices | Materials / visual draws | GLB bytes |
 |---|---:|---:|---:|---:|
-| [LOD0](model/LOD0.glb) | 10,118 | 17,994 | 1 / 1 | 733,200 |
+| [LOD0](model/LOD0.glb) | 10,630 | 18,818 | 1 / 1 | 765,948 |
 | [LOD1](model/LOD1.glb) | 1,532 | 2,884 | 1 / 1 | 137,664 |
 | [LOD2](model/LOD2.glb) | 788 | 1,424 | 1 / 1 | 80,568 |
 | [Collision](model/collision.glb) | 836 | 1,520 | 0 / 0 | 42,996 |
@@ -76,12 +78,12 @@ Switch by projected longest footprint at [320 px](benchmark/LOD0-LOD1.png), [88 
 
 | Screenshot | Setup | First | Fixed median / p95 / max | Moving median / p95 / max | Encode |
 |---|---:|---:|---:|---:|---:|
-| [Repeated full](benchmark/forced.png) | 105.85 | 426.14 | 356.21 / 380.18 / 383.16 | 552.65 / 679.29 / 726.33 | 53.58 |
-| [Repeated auto](benchmark/auto.png) | 242.46 | 118.94 | 41.50 / 44.35 / 45.56 | 66.76 / 87.60 / 92.03 | 58.37 |
-| [Mixed full](benchmark/mixed-forced.png) | 123.61 | 647.92 | 354.16 / 484.77 / 527.73 | 535.36 / 549.61 / 555.74 | 61.40 |
-| [Mixed auto](benchmark/mixed-auto.png) | 74.60 | 104.67 | 50.60 / 81.49 / 105.22 | 82.72 / 111.73 / 123.48 | 70.95 |
+| [Repeated full](benchmark/forced.png) | 100.77 | 525.59 | 433.66 / 696.35 / 721.03 | 564.38 / 830.06 / 856.83 | 55.30 |
+| [Repeated auto](benchmark/auto.png) | 34.75 | 100.42 | 42.30 / 42.95 / 42.98 | 67.55 / 73.85 / 74.57 | 60.28 |
+| [Mixed full](benchmark/mixed-forced.png) | 251.32 | 572.94 | 367.23 / 538.92 / 556.74 | 533.10 / 688.75 / 708.25 | 67.84 |
+| [Mixed auto](benchmark/mixed-auto.png) | 78.27 | 368.80 | 63.36 / 77.25 / 79.89 | 91.27 / 111.42 / 118.66 | 91.53 |
 
-Linux AMD EPYC 9V74, software llvmpipe LLVM 19.1.7 256-bit, Mesa 25.0.7-2+deb13u1 GLES 3.2, RGBA8 depth24, no MSAA, backface culling, fixed PBR approximation without shadows. Not a device or frame-rate guarantee. Auto chose LOD2, never cards. Repeated: 9.9 m pitch, 323.7696 m vertical span, ≥530 covered pixels per cell, one draw submitting 10,360,832 / 806,912 triangles. Mixed: 342 Barind, 341 Delta and 341 Conch, 12.7 m pitch, 415.3408 m span, ≥314 pixels per cell, three draws submitting 9,470,140 / 1,061,298 triangles. Counts use the uncropped overhead alpha buffer.
+Linux AMD EPYC 9V74, software llvmpipe LLVM 19.1.7 256-bit, Mesa 25.0.7-2+deb13u1 GLES 3.2, RGBA8 depth24, no MSAA, backface culling, fixed PBR approximation without shadows. Not a device or frame-rate guarantee. Auto chose LOD2, never cards. Repeated: 9.9 m pitch, 323.7696 m vertical span, ≥530 covered pixels per cell, one draw submitting 10,885,120 / 806,912 triangles. Mixed: 342 Barind, 341 Delta and 341 Conch, 12.7 m pitch, 415.3408 m span, ≥314 pixels per cell, three draws submitting 9,645,244 / 1,061,298 triangles. Counts use the uncropped overhead alpha buffer.
 
 ## Rebuild
 
@@ -92,11 +94,12 @@ sha256sum -c SHA256SUMS
 export PYTHONDONTWRITEBYTECODE=1 BARIND_INTERMEDIATES="$(mktemp -d)" OPENBLAS_NUM_THREADS=1
 python source/build.py
 python source/audit.py --report
-blender -b -t 6 --factory-startup --python-exit-code 1 -P source/render.py -- ortho checks orbit billboard lod edit entry details
+HOME=/ blender -b -t 6 --factory-startup --python-exit-code 1 -P source/render.py -- ortho checks orbit billboard lod edit entry details
 cp "$BARIND_INTERMEDIATES/edit-proof.png" benchmark/
 python source/clearance.py
 python source/landmarks.py
-blender -b -t 1 --factory-startup --python-exit-code 1 -P source/parity.py
+python source/facade.py
+HOME=/ blender -b -t 1 --factory-startup --python-exit-code 1 -P source/parity.py
 export LP_NUM_THREADS=6 MESA_SHADER_CACHE_DISABLE=true
 taskset -c 0,1,5,6,7,8 python source/benchmark.py
 python source/verify.py

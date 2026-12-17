@@ -22,7 +22,7 @@ def ink(m):
         wdw='1d6561',rail='3a817c',palm='235a54',slat='27726d',slat2='286360',
         steel='66696e',rib='868789',zinc='585b60',cool='6a6c6d',metal='828589',south='464749',south2='505153',south3='48494b',glint='727777',southflat='515457',
         patina='a79a60',brass='7b764b',gap='1d2d25',panel='236361',glass='277871',wax='46918b',
-        floor='b7653b',straw='b5763e',apron='a66646',lintel='8b582e')
+        floor='b7653b',straw='b5763e',apron='a66646',field='347f7c',board='358280',stile='398e88',bevel='163d3a')
     for name,rgb in paints.items():m.tint(name,rgb,name in ['steel','rib','zinc','metal','cool','patina','south','south2','south3','glint','southflat'])
 def foundations(m,l):
     m.part('Burnt brick plinth and terracotta wearing surface')
@@ -91,10 +91,21 @@ def wall(m,l,side,sign,openings):
             box(a,b,0,.24,z,z+.087,'sill')
             z+=.087
         box(a,b,0,.24,z,t,'ochre' if side else 'earth')
+    seat=.15; rise=.16
     cursor=first
     for center,width,h0,h1 in openings:
         u=center-width/2; v=u+width
-        strip(cursor,u,F,ht);strip(u,v,F,h0);strip(u,v,h1,ht);cursor=v
+        if l:
+            strip(cursor,u,F,ht);strip(u,v,F,h0);strip(u,v,h1,ht);cursor=v
+            continue
+        # Leave a through-wall seat for the flush plaster-faced header,
+        # bearing on 150 mm of each jamb, rather than a surface trim.
+        strip(cursor,u-seat,F,ht)
+        strip(u-seat,u,F,h1)
+        strip(u,v,F,h0)
+        strip(v,v+seat,F,h1)
+        strip(u-seat,v+seat,h1+rise,ht)
+        cursor=v+seat
     strip(cursor,last,F,ht)
     if side:
         def wedge(a,b,z):
@@ -131,7 +142,7 @@ def wall(m,l,side,sign,openings):
         # Chamfered drip. The outer lip is lower than the inside ledge.
         p=[pt(a,d,h0+z) for d,z in [(-.075,-.045),(0,-.045),(0,-.004),(-.075,-.016)]]
         m.prism(p,(0,width,0) if side else (width,0,0),'straw')
-        box(a-.08,b+.08,0-.014,0,h1,h1+.07,'lintel')
+        box(a-seat,b+seat,0,.24,h1,h1+rise,'ochre' if side else 'earth')
 def door(m,l):
     b=m.box
     m.part('Timber jambs and head')
@@ -143,30 +154,34 @@ def door(m,l):
     for s in [-1,1]:
         b(*sorted((s*.493,s*.52)),YH-.086,YH-.042,F,2.62,'deep')
     if l==0:
-        m.part('Lintel apron')
-        b(-.69,.69,J-.018,J,2.68,2.763,'lintel')
+        m.part('Plastered door lintel')
+        b(-.74,.74,J,J+.24,2.68,2.84,'earth')
     for s,tag in [(-1,'West'),(1,'East')]:
         m.part(tag+' entry')
         def part(a,c,d,e,z,t,col):b(*sorted((a*s,c*s)),YH+d,YH+e,z,t,col)
         if l==0:
             part(.003,.502,-.010,.012,F+.009,2.613,'panel')
-            side=((.004,.078,.040),(.427,.435,.040),(.435,.501,.027))
+            side=((.004,.013,.040),(.013,.091,.040),(.427,.435,.040),(.435,.501,.027))
             boards=((.671,1.525),(1.671,2.457))
             rails=((F+.010,.671),(1.525,1.671),(2.457,2.612))
             for hand in [-1,1]:
                 def overlay(a,c,d,e,z,t,col):
                     part(a,c,*sorted((hand*d,hand*e)),z,t,col)
                 for a,c,d in side:
-                    overlay(a,c,.010 if hand<0 else .012,d,F+.010,2.612,'teal')
+                    overlay(a,c,.010 if hand<0 else .012,d,F+.010,2.612,'deep' if a<.01 else 'stile')
                 for z,t in rails:
-                    overlay(.078,.427,.010 if hand<0 else .012,.040,z,t,'rail')
+                    overlay(.091,.427,.010 if hand<0 else .012,.040,z,t,'stile')
                 for z,t in boards:
-                    overlay(.079,.426,.010 if hand<0 else .012,.022,z,t,'panel')
+                    overlay(.091,.427,.010 if hand<0 else .012,.022,z,t,'board')
+                    # Genuine sloping mouldings, held inside the existing swing envelope.
+                    for edge,inside in [(.091,.112),(.427,.407)]:
+                        section=[(s*x,YH+hand*d,z) for x,d in [(edge,.022),(edge,.040),(inside,.022)]]
+                        m.prism(section,(0,0,t-z),'bevel')
                     for a in [.168,.252,.336]:
                         # Narrow flush-toned joint between the painted panel boards.
-                        overlay(a,a+.006,.022,.023,z+.012,t-.012,'deep')
+                        overlay(a,a+.008,.022,.023,z+.012,t-.012,'deep')
         else:
-            col='teal' if l==3 else 'panel'
+            col='teal' if l==3 else 'field'
             part(.003,.435,-.040,.040,F+.009,2.613,col)
             part(.435,.502,-.027,.027,F+.009,2.613,col)
         if l==0:

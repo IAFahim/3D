@@ -24,42 +24,42 @@
         "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
         "api": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
       },
-      "sceneLoadMs": 105.854507,
-      "encodingMs": 53.579167,
-      "firstUncachedMs": 426.143378,
+      "sceneLoadMs": 100.766532,
+      "encodingMs": 55.302473,
+      "firstUncachedMs": 525.594258,
       "staticMs": {
         "samples": [
-          341.450564,
-          371.748999,
-          347.697137,
-          383.16121,
-          345.954766,
-          351.341756,
-          376.527179,
-          361.084365,
-          342.113651,
-          374.430303
+          721.034488,
+          400.776168,
+          449.51214,
+          417.798449,
+          548.463188,
+          409.596118,
+          392.795817,
+          408.242897,
+          458.424043,
+          666.172501
         ],
-        "median": 356.2130605,
-        "p95": 380.17589605,
-        "maximum": 383.16121
+        "median": 433.65529449999997,
+        "p95": 696.34659385,
+        "maximum": 721.034488
       },
       "movingMs": {
         "samples": [
-          517.897606,
-          512.161544,
-          545.240931,
-          726.325285,
-          540.349043,
-          621.805484,
-          613.730727,
-          560.061516,
-          593.402597,
-          535.295093
+          562.363967,
+          609.979741,
+          856.82736,
+          565.160626,
+          556.857412,
+          563.368707,
+          797.348649,
+          554.795883,
+          563.598378,
+          796.551452
         ],
-        "median": 552.6512235,
-        "p95": 679.2913745499999,
-        "maximum": 726.325285
+        "median": 564.379502,
+        "p95": 830.06194005,
+        "maximum": 856.82736
       },
       "selectedLOD": 0,
       "buildingSpanPx": 28.82049560546875,
@@ -93,22 +93,22 @@
           156.85899991989137
         ]
       ],
-      "trianglesSubmitted": 10360832,
+      "trianglesSubmitted": 10885120,
       "drawCalls": 1,
       "lods": [
         {
           "file": "LOD0.glb",
-          "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
-          "bytes": 733200,
+          "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
+          "bytes": 765948,
           "texBytes": 21850,
-          "triangles": 10118,
-          "vertices": 17994,
+          "triangles": 10630,
+          "vertices": 18818,
           "materialSlots": 1,
           "drawCalls": 1
         },
         {
           "file": "LOD1.glb",
-          "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
+          "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
           "bytes": 137664,
           "texBytes": 21850,
           "triangles": 1532,
@@ -118,7 +118,7 @@
         },
         {
           "file": "LOD2.glb",
-          "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
+          "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
           "bytes": 80568,
           "texBytes": 21850,
           "triangles": 788,
@@ -131,17 +131,17 @@
         "barind": [
           {
             "file": "LOD0.glb",
-            "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
-            "bytes": 733200,
+            "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
+            "bytes": 765948,
             "texBytes": 21850,
-            "triangles": 10118,
-            "vertices": 17994,
+            "triangles": 10630,
+            "vertices": 18818,
             "materialSlots": 1,
             "drawCalls": 1
           },
           {
             "file": "LOD1.glb",
-            "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
+            "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
             "bytes": 137664,
             "texBytes": 21850,
             "triangles": 1532,
@@ -151,7 +151,7 @@
           },
           {
             "file": "LOD2.glb",
-            "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
+            "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
             "bytes": 80568,
             "texBytes": 21850,
             "triangles": 788,
@@ -173,42 +173,42 @@
         "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
         "api": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
       },
-      "sceneLoadMs": 242.455517,
-      "encodingMs": 58.373434,
-      "firstUncachedMs": 118.939279,
+      "sceneLoadMs": 34.751089,
+      "encodingMs": 60.28314,
+      "firstUncachedMs": 100.422204,
       "staticMs": {
         "samples": [
-          40.835624,
-          41.880532,
-          42.862488,
-          42.289544,
-          41.112552,
-          39.746239,
-          45.560872,
-          40.763368,
-          42.010393,
-          40.526909
+          42.174489,
+          42.984615,
+          41.915888,
+          42.416397,
+          42.684789,
+          40.901525,
+          42.907656,
+          42.635568,
+          40.869578,
+          41.23243
         ],
-        "median": 41.496542000000005,
-        "p95": 44.3465992,
-        "maximum": 45.560872
+        "median": 42.295443000000006,
+        "p95": 42.94998345,
+        "maximum": 42.984615
       },
       "movingMs": {
         "samples": [
-          75.123817,
-          66.903996,
-          63.861216,
-          62.96785,
-          61.187559,
-          73.498695,
-          65.51511,
-          66.624794,
-          82.181134,
-          92.032447
+          63.686579,
+          66.970043,
+          69.937634,
+          64.944174,
+          68.122353,
+          65.565215,
+          70.695265,
+          74.56938,
+          72.974447,
+          66.163652
         ],
-        "median": 66.76439500000001,
-        "p95": 87.59935614999999,
-        "maximum": 92.032447
+        "median": 67.546198,
+        "p95": 73.85166015,
+        "maximum": 74.56938
       },
       "selectedLOD": 2,
       "buildingSpanPx": 28.82049560546875,
@@ -247,17 +247,17 @@
       "lods": [
         {
           "file": "LOD0.glb",
-          "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
-          "bytes": 733200,
+          "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
+          "bytes": 765948,
           "texBytes": 21850,
-          "triangles": 10118,
-          "vertices": 17994,
+          "triangles": 10630,
+          "vertices": 18818,
           "materialSlots": 1,
           "drawCalls": 1
         },
         {
           "file": "LOD1.glb",
-          "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
+          "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
           "bytes": 137664,
           "texBytes": 21850,
           "triangles": 1532,
@@ -267,7 +267,7 @@
         },
         {
           "file": "LOD2.glb",
-          "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
+          "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
           "bytes": 80568,
           "texBytes": 21850,
           "triangles": 788,
@@ -280,17 +280,17 @@
         "barind": [
           {
             "file": "LOD0.glb",
-            "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
-            "bytes": 733200,
+            "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
+            "bytes": 765948,
             "texBytes": 21850,
-            "triangles": 10118,
-            "vertices": 17994,
+            "triangles": 10630,
+            "vertices": 18818,
             "materialSlots": 1,
             "drawCalls": 1
           },
           {
             "file": "LOD1.glb",
-            "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
+            "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
             "bytes": 137664,
             "texBytes": 21850,
             "triangles": 1532,
@@ -300,7 +300,7 @@
           },
           {
             "file": "LOD2.glb",
-            "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
+            "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
             "bytes": 80568,
             "texBytes": 21850,
             "triangles": 788,

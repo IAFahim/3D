@@ -1,6 +1,6 @@
 {
   "LOD0": {
-    "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
+    "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
     "doors": {
       "West entry": {
         "degrees": [
@@ -139,7 +139,7 @@
     "coplanarOverlap": 0
   },
   "LOD1": {
-    "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
+    "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
     "doors": {
       "West entry": {
         "degrees": [
@@ -201,7 +201,7 @@
     "coplanarOverlap": 0
   },
   "LOD2": {
-    "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
+    "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
     "doors": {
       "West entry": {
         "degrees": [
@@ -385,8 +385,8 @@
     ]
   },
   "editable": {
-    "sha256": "57643a6fae3e4f51ebc9abf1b162f9f976228397aadbec47c560ebbb84003c9d",
-    "frontDifference": 6.702128050101135,
+    "sha256": "34fe97825c17b9ab6645877faa07c7dca66937b1705e9b6b55dfb7e0be2c6a02",
+    "frontDifference": 6.804498263544718,
     "comparison": "Reopened 16-sample Blender file versus GLB 96-sample front, mean absolute 8-bit sRGB over common opaque area"
   }
 }

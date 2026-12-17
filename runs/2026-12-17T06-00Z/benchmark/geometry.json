@@ -1,8 +1,8 @@
 {
   "LOD0": {
-    "sha256": "eebf5fff7744695693effbe816a0b51fdfc713af0c4a33b91c4478ddb22f2206",
-    "triangles": 10118,
-    "vertices": 17994,
+    "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
+    "triangles": 10630,
+    "vertices": 18818,
     "bounds": [
       [
         -4.320000171661377,
@@ -15,13 +15,13 @@
         3.4089999198913574
       ]
     ],
-    "glbBytes": 733200,
+    "glbBytes": 765948,
     "groups": 24,
     "materialSlots": 1,
     "coplanarSameFacingPairs": 0
   },
   "LOD1": {
-    "sha256": "9db806584a80bcae94423ca7969f793e036c7ea22cff8b10d4782d5856d47025",
+    "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
     "triangles": 1532,
     "vertices": 2884,
     "bounds": [
@@ -42,7 +42,7 @@
     "coplanarSameFacingPairs": 0
   },
   "LOD2": {
-    "sha256": "340a101aba2bf3fd04d23eca1a8c6287dcea386e3647677b86fa5d75dcb28cc1",
+    "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
     "triangles": 788,
     "vertices": 1424,
     "bounds": [
