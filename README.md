@@ -37,7 +37,7 @@ Use one Git-safe UTC branch per scheduled hour, such as `runs/2026-12-16T22-00Z`
 | --- | --- | --- | --- |
 | 2026-12-16 22:00 | Delta · Four-post do-chala | [Round 5 checkpoint](https://github.com/IAFahim/3D/tree/77ed413fa01788c7dfb0f67127354f13f5a4e2b7/runs/2026-12-16T22-00Z) | Approved · round 5/5 |
 | 2026-12-17 00:00 | Conch Court · Old Dhaka shophouse | [Round 1 checkpoint](https://github.com/IAFahim/3D/tree/868cfac0636e534ff9d4521d77008e8b3e60a714/runs/2026-12-17T00-00Z) | Approved · round 1/5 |
-| 2026-12-17 01:00 | Surma Veranda · Sylhet Bangla Baton | [Round 1 checkpoint](https://github.com/IAFahim/3D/tree/013200df3a10580a355d0426b2b28272e8a437e0/runs/2026-12-17T01-00Z) | Needs work · round 1/5 |
+| 2026-12-17 01:00 | Surma Veranda · Sylhet Bangla Baton | [Round 2 checkpoint](https://github.com/IAFahim/3D/tree/b0e5b6b6d26457e074bc8b2195cda67e433ad26b/runs/2026-12-17T01-00Z) | In review · round 2/5 |
 
 ## Texture pack
 
