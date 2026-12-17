@@ -1,0 +1,326 @@
+{
+  "front": {
+    "rawDigest": "b164de5d9b77138d6e36b6f08bfd5c6669a112e5cc9a69058078d2eccb183b3f",
+    "cropSize": [
+      475,
+      652
+    ],
+    "anchorExtentMetres": [
+      -0.165,
+      6.165,
+      0,
+      7.4
+    ],
+    "scaleXY": [
+      0.96,
+      0.8159509202453987
+    ],
+    "offset": [
+      197,
+      166
+    ],
+    "method": "Independent horizontal and vertical rescale of full alpha crop to specified metric extents. No internal warps.",
+    "landmarks": {
+      "West wall": {
+        "original": [
+          14,
+          620
+        ],
+        "metres": [
+          0,
+          0.35
+        ],
+        "registeredErrorPx": [
+          1.64,
+          -1.31
+        ]
+      },
+      "East wall": {
+        "original": [
+          461,
+          620
+        ],
+        "metres": [
+          6,
+          0.35
+        ],
+        "registeredErrorPx": [
+          -1.24,
+          -1.31
+        ]
+      },
+      "Slab top": {
+        "original": [
+          232,
+          353
+        ],
+        "metres": [
+          3,
+          3.35
+        ],
+        "registeredErrorPx": [
+          -5.08,
+          -3.17
+        ]
+      },
+      "Rolling shutter lower edge": {
+        "original": [
+          174,
+          474
+        ],
+        "metres": [
+          2.185,
+          2.195
+        ],
+        "registeredErrorPx": [
+          -2.08,
+          12.4
+        ]
+      },
+      "Entry centre": {
+        "original": [
+          380,
+          430
+        ],
+        "metres": [
+          4.935,
+          2.55
+        ],
+        "registeredErrorPx": [
+          -2.32,
+          2.06
+        ]
+      },
+      "Left hood": {
+        "original": [
+          135,
+          141
+        ],
+        "metres": [
+          1.65,
+          5.79
+        ],
+        "registeredErrorPx": [
+          -1.0,
+          -0.47
+        ]
+      },
+      "Right hood": {
+        "original": [
+          345,
+          141
+        ],
+        "metres": [
+          4.4,
+          5.79
+        ],
+        "registeredErrorPx": [
+          2.6,
+          -0.47
+        ]
+      }
+    }
+  },
+  "right": {
+    "rawDigest": "64a10e446b9c91d479901b49268de42436a274970ba86a065f800695209a6c4e",
+    "cropSize": [
+      949,
+      652
+    ],
+    "anchorExtentMetres": [
+      -0.95,
+      10.165,
+      0,
+      7.4
+    ],
+    "scaleXY": [
+      0.8429926238145417,
+      0.8159509202453987
+    ],
+    "offset": [
+      32,
+      166
+    ],
+    "method": "Independent horizontal and vertical rescale of full alpha crop to specified metric extents. No internal warps.",
+    "landmarks": {
+      "Street wall": {
+        "original": [
+          73,
+          619
+        ],
+        "metres": [
+          0,
+          0.38
+        ],
+        "registeredErrorPx": [
+          -6.54,
+          0.03
+        ]
+      },
+      "Back wall": {
+        "original": [
+          942,
+          619
+        ],
+        "metres": [
+          10,
+          0.38
+        ],
+        "registeredErrorPx": [
+          6.02,
+          0.03
+        ]
+      },
+      "Lower window": {
+        "original": [
+          781,
+          412
+        ],
+        "metres": [
+          8.165,
+          2.63
+        ],
+        "registeredErrorPx": [
+          2.42,
+          -6.87
+        ]
+      },
+      "Upper window": {
+        "original": [
+          781,
+          139
+        ],
+        "metres": [
+          8.165,
+          5.83
+        ],
+        "registeredErrorPx": [
+          2.42,
+          0.78
+        ]
+      },
+      "Downpipe": {
+        "original": [
+          921,
+          253
+        ],
+        "metres": [
+          9.66,
+          4.53
+        ],
+        "registeredErrorPx": [
+          12.8,
+          0.2
+        ]
+      },
+      "Slab top": {
+        "original": [
+          490,
+          353
+        ],
+        "metres": [
+          4.75,
+          3.35
+        ],
+        "registeredErrorPx": [
+          2.99,
+          -3.17
+        ]
+      }
+    }
+  },
+  "top": {
+    "rawDigest": "fa75999e1bbfd150f904eeff5de2b5bb1fe12fd4eebfffbfeda0f21b3f024229",
+    "cropSize": [
+      299,
+      653
+    ],
+    "anchorExtentMetres": [
+      -0.165,
+      6.165,
+      -0.95,
+      10.165
+    ],
+    "scaleXY": [
+      1.5250836120401339,
+      1.225114854517611
+    ],
+    "offset": [
+      197,
+      32
+    ],
+    "method": "Independent horizontal and vertical rescale of full alpha crop to specified metric extents. No internal warps.",
+    "landmarks": {
+      "Well NW": {
+        "original": [
+          94,
+          190
+        ],
+        "metres": [
+          1.85,
+          6.95
+        ],
+        "registeredErrorPx": [
+          -1.64,
+          1.25
+        ]
+      },
+      "Well NE": {
+        "original": [
+          205,
+          190
+        ],
+        "metres": [
+          4.15,
+          6.95
+        ],
+        "registeredErrorPx": [
+          2.04,
+          1.25
+        ]
+      },
+      "Well SW": {
+        "original": [
+          94,
+          305
+        ],
+        "metres": [
+          1.85,
+          4.95
+        ],
+        "registeredErrorPx": [
+          -1.64,
+          -1.86
+        ]
+      },
+      "Well SE": {
+        "original": [
+          205,
+          305
+        ],
+        "metres": [
+          4.15,
+          4.95
+        ],
+        "registeredErrorPx": [
+          2.04,
+          -1.86
+        ]
+      },
+      "Parapet front": {
+        "original": [
+          149,
+          600
+        ],
+        "metres": [
+          3,
+          0
+        ],
+        "registeredErrorPx": [
+          -0.56,
+          3.15
+        ]
+      }
+    }
+  }
+}

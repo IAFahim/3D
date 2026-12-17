@@ -1,0 +1,248 @@
+{
+  "runtime": "Mesa EGL OpenGL ES 3, offscreen RGBA8 + depth24, 1920x1080, 1x, nearest, backface cull, shared atlas PBR approximation",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cpuAffinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "threads": "5",
+  "startup": "Per mode: initialize EGL, shader setup, GLB load, GPU upload and finish, no warm-up draws",
+  "timing": "Wall ms: camera set, clear, single instanced draw, ReadPixels all RGBA, Finish. Encoding excluded. Moving: 10 views, tilt 4..8.95 degrees; yaw 1..4.6 degrees.",
+  "repeatedInstance": true,
+  "modes": [
+    {
+      "mode": "forced",
+      "driver": {
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "api": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      },
+      "sceneLoadMs": 189.029158,
+      "encodingMs": 68.615338,
+      "firstUncachedMs": 655.34745,
+      "staticMs": {
+        "samples": [
+          401.916053,
+          401.773305,
+          393.587885,
+          418.330801,
+          416.534199,
+          431.053588,
+          373.005089,
+          376.724258,
+          385.02653,
+          374.301276
+        ],
+        "median": 397.68059500000004,
+        "p95": 425.32833385,
+        "maximum": 431.053588
+      },
+      "movingMs": {
+        "samples": [
+          572.405058,
+          568.970232,
+          553.715174,
+          576.368099,
+          604.316257,
+          574.634093,
+          554.370302,
+          615.920318,
+          581.776748,
+          573.133575
+        ],
+        "median": 573.883834,
+        "p95": 610.69849055,
+        "maximum": 615.920318
+      },
+      "selectedLOD": 0,
+      "buildingSpanPx": 28.902050018310547,
+      "modelBounds": [
+        [
+          -3.1649999618530273,
+          0.0,
+          -5.164999961853027
+        ],
+        [
+          3.1740000247955322,
+          7.400000095367432,
+          5.949999809265137
+        ]
+      ],
+      "columns": 32,
+      "rows": 32,
+      "visible": 1024,
+      "minimumPixelsPerCell": 462,
+      "sceneHeight": 415.3408,
+      "cellPitch": 12.7,
+      "sceneBounds": [
+        [
+          -200.01499996185302,
+          0.0,
+          -202.01499996185302
+        ],
+        [
+          200.02400002479553,
+          7.400000095367432,
+          202.79999980926513
+        ]
+      ],
+      "trianglesSubmitted": 8787968,
+      "drawCalls": 1,
+      "lods": [
+        {
+          "file": "LOD0.glb",
+          "sha256": "a9463856629952e3481b82fd3255752bbbd392d6000a2efe53bbe7f08a4c54b3",
+          "bytes": 907380,
+          "texBytes": 266581,
+          "triangles": 8582,
+          "vertices": 16243,
+          "materialSlots": 1,
+          "drawCalls": 1
+        },
+        {
+          "file": "LOD1.glb",
+          "sha256": "cca7356e6e0ae2336d76515c53393a478afc88efab86dbb21b9158133c74a266",
+          "bytes": 510508,
+          "texBytes": 266581,
+          "triangles": 3262,
+          "vertices": 6107,
+          "materialSlots": 1,
+          "drawCalls": 1
+        },
+        {
+          "file": "LOD2.glb",
+          "sha256": "457dc7c815586b8567f02b0a8d19f15e50b0c883bb23adef17310272793461c8",
+          "bytes": 391740,
+          "texBytes": 266581,
+          "triangles": 1704,
+          "vertices": 3111,
+          "materialSlots": 1,
+          "drawCalls": 1
+        }
+      ],
+      "gatePassed": true
+    },
+    {
+      "mode": "auto",
+      "driver": {
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+        "api": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+      },
+      "sceneLoadMs": 60.516347,
+      "encodingMs": 54.725246,
+      "firstUncachedMs": 123.501234,
+      "staticMs": {
+        "samples": [
+          65.755794,
+          66.675429,
+          92.39583,
+          69.97309,
+          67.113369,
+          74.499366,
+          64.380462,
+          67.995247,
+          67.320767,
+          66.303396
+        ],
+        "median": 67.21706800000001,
+        "p95": 84.34242119999998,
+        "maximum": 92.39583
+      },
+      "movingMs": {
+        "samples": [
+          121.0775,
+          114.383446,
+          126.77655,
+          124.038435,
+          135.114575,
+          135.284317,
+          120.412955,
+          121.856158,
+          124.828684,
+          125.069776
+        ],
+        "median": 124.4335595,
+        "p95": 135.2079331,
+        "maximum": 135.284317
+      },
+      "selectedLOD": 2,
+      "buildingSpanPx": 28.902050018310547,
+      "modelBounds": [
+        [
+          -3.1649999618530273,
+          0.0,
+          -5.164999961853027
+        ],
+        [
+          3.1740000247955322,
+          7.400000095367432,
+          5.949999809265137
+        ]
+      ],
+      "columns": 32,
+      "rows": 32,
+      "visible": 1024,
+      "minimumPixelsPerCell": 462,
+      "sceneHeight": 415.3408,
+      "cellPitch": 12.7,
+      "sceneBounds": [
+        [
+          -200.01499996185302,
+          0.0,
+          -202.01499996185302
+        ],
+        [
+          200.02400002479553,
+          7.400000095367432,
+          202.79999980926513
+        ]
+      ],
+      "trianglesSubmitted": 1744896,
+      "drawCalls": 1,
+      "lods": [
+        {
+          "file": "LOD0.glb",
+          "sha256": "a9463856629952e3481b82fd3255752bbbd392d6000a2efe53bbe7f08a4c54b3",
+          "bytes": 907380,
+          "texBytes": 266581,
+          "triangles": 8582,
+          "vertices": 16243,
+          "materialSlots": 1,
+          "drawCalls": 1
+        },
+        {
+          "file": "LOD1.glb",
+          "sha256": "cca7356e6e0ae2336d76515c53393a478afc88efab86dbb21b9158133c74a266",
+          "bytes": 510508,
+          "texBytes": 266581,
+          "triangles": 3262,
+          "vertices": 6107,
+          "materialSlots": 1,
+          "drawCalls": 1
+        },
+        {
+          "file": "LOD2.glb",
+          "sha256": "457dc7c815586b8567f02b0a8d19f15e50b0c883bb23adef17310272793461c8",
+          "bytes": 391740,
+          "texBytes": 266581,
+          "triangles": 1704,
+          "vertices": 3111,
+          "materialSlots": 1,
+          "drawCalls": 1
+        }
+      ],
+      "gatePassed": true
+    }
+  ]
+}
