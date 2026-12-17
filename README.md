@@ -26,7 +26,7 @@ A scheduled run and a published building are different. This table tracks work b
 | Dec 17, 08:12 | Modern homes | Checking reference views | Roof trim seam improved. The front and side views disagree on the guardrail by 44–46 cm; reconcile them before modeling. |
 | Dec 17, 08:24 | Heritage | Reference incomplete | Get a verified full copy, or regenerate once the full image can be saved reliably. |
 | Dec 17, 08:36 | Rural infrastructure | Reference alignment failed | The revised school image is retained. The roof ridge disagrees by 429–459 mm between views; the limit is 100 mm. No model started. |
-| Dec 17, 08:48 | Urban infrastructure | Reference usability failed | Transparent reference saved. The roof-off plan blocks both the public and service doorways; validate open paths and the matched exterior before modeling. |
+| Dec 17, 08:48 | Urban infrastructure | Reference alignment failed | Revised plan opens both doorways, but the service opening is offset 122–129 mm (100 mm limit). Exterior alignment still needs validation. No model started. |
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
