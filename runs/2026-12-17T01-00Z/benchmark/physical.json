@@ -1,6 +1,6 @@
 {
   "visual": {
-    "inputSHA256": "9acfd2ff95c0b1c82c167076a6bb091f6409c6a0d57021b44f14dfb56148c6c7",
+    "inputSHA256": "4d5156bb319b5bfac2153dc25039c42dae1b1164480073f8ce554ed75e63e164",
     "leafMotion0_to90degStepHalf": [
       {
         "component": "Entry left leaf",
@@ -37,71 +37,71 @@
     ],
     "centralFloorAndHeadroom": [
       {
-        "forwardM": 4.38,
+        "forwardM": 4.53,
         "surfaceM": 0.16,
         "headroomM": null
       },
       {
-        "forwardM": 4.08,
+        "forwardM": 4.2299999999999995,
         "surfaceM": 0.32,
-        "headroomM": 2.853702
+        "headroomM": null
       },
       {
-        "forwardM": 3.78,
+        "forwardM": 3.9299999999999997,
         "surfaceM": 0.48,
-        "headroomM": 3.014239
+        "headroomM": 2.944751
       },
       {
-        "forwardM": 3.55,
+        "forwardM": 3.7,
         "surfaceM": 0.48,
-        "headroomM": 2.88
+        "headroomM": 3.082415
       },
       {
         "forwardM": 3.05,
         "surfaceM": 0.48,
-        "headroomM": 3.404878
+        "headroomM": 3.471463
       },
       {
         "forwardM": 2.4,
         "surfaceM": 0.48,
-        "headroomM": 3.7527070000000005
+        "headroomM": 3.8605120000000004
       },
       {
         "forwardM": 1.88,
         "surfaceM": 0.48,
-        "headroomM": 4.030970999999999
+        "headroomM": 4.171751
       },
       {
         "forwardM": 1.4,
         "surfaceM": 0.48,
-        "headroomM": 4.287829
+        "headroomM": 4.459049
       },
       {
         "forwardM": 0.45,
         "surfaceM": 0.48,
-        "headroomM": 4.796195000000001
+        "headroomM": 5.027658000000001
       },
       {
         "forwardM": -0.6,
         "surfaceM": 0.48,
-        "headroomM": 4.715927000000001
+        "headroomM": 4.9378779999999995
       },
       {
         "forwardM": -2.15,
         "surfaceM": 0.48,
-        "headroomM": 3.8864880000000004
+        "headroomM": 4.010146000000001
       },
       {
         "forwardM": -3.2,
         "surfaceM": 0.48,
-        "headroomM": 3.32461
+        "headroomM": 3.381683
       }
     ],
     "closedVsOpenEntryRays": 25,
     "openRoomDoorRays": 6
   },
   "collision": {
-    "inputSHA256": "16a9f64a139c66e15b794c4e3aaffe3bd99198638460e7680ad36bc8f168adfa",
+    "inputSHA256": "bbd9a44bc9145de516a2217dbab1864babeef0fc32231afefc7a296ade4238a8",
     "leafMotion0_to90degStepHalf": [
       {
         "component": "Entry left leaf",
@@ -138,64 +138,64 @@
     ],
     "centralFloorAndHeadroom": [
       {
-        "forwardM": 4.38,
+        "forwardM": 4.53,
         "surfaceM": 0.16,
         "headroomM": null
       },
       {
-        "forwardM": 4.08,
+        "forwardM": 4.2299999999999995,
         "surfaceM": 0.32,
-        "headroomM": 2.853702
+        "headroomM": null
       },
       {
-        "forwardM": 3.78,
+        "forwardM": 3.9299999999999997,
         "surfaceM": 0.48,
-        "headroomM": 3.014239
+        "headroomM": 2.944751
       },
       {
-        "forwardM": 3.55,
+        "forwardM": 3.7,
         "surfaceM": 0.48,
-        "headroomM": 2.88
+        "headroomM": 3.082415
       },
       {
         "forwardM": 3.05,
         "surfaceM": 0.48,
-        "headroomM": 3.404878
+        "headroomM": 3.471463
       },
       {
         "forwardM": 2.4,
         "surfaceM": 0.48,
-        "headroomM": 3.7527070000000005
+        "headroomM": 3.8605120000000004
       },
       {
         "forwardM": 1.88,
         "surfaceM": 0.48,
-        "headroomM": 4.030970999999999
+        "headroomM": 4.171751
       },
       {
         "forwardM": 1.4,
         "surfaceM": 0.48,
-        "headroomM": 4.287829
+        "headroomM": 4.459049
       },
       {
         "forwardM": 0.45,
         "surfaceM": 0.48,
-        "headroomM": 4.796195000000001
+        "headroomM": 5.027658000000001
       },
       {
         "forwardM": -0.6,
         "surfaceM": 0.48,
-        "headroomM": 4.715927000000001
+        "headroomM": 4.9378779999999995
       },
       {
         "forwardM": -2.15,
         "surfaceM": 0.48,
-        "headroomM": 3.8864880000000004
+        "headroomM": 4.010146000000001
       },
       {
         "forwardM": -3.2,
         "surfaceM": 0.48,
-        "headroomM": 3.32461
+        "headroomM": 3.381683
       }
     ],
     "closedVsOpenEntryRays": 25,
@@ -234,57 +234,57 @@
       "facade": "Right",
       "center": -0.65,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Right",
       "center": 2.28,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Back",
       "center": -3.49,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Back",
       "center": -1.73,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Back",
       "center": 1.73,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Back",
       "center": 3.49,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Left",
       "center": -0.65,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     },
     {
       "facade": "Left",
       "center": 2.28,
       "samples": 49,
-      "openRays": 10,
-      "blockedRays": 39
+      "openRays": 13,
+      "blockedRays": 36
     }
   ],
   "rainDrainage": [
@@ -294,11 +294,11 @@
         1
       ],
       "sampleHeightsM": [
-        5.373951,
-        4.945854,
-        4.517756,
-        4.089658,
-        3.661561
+        5.608585,
+        5.129756,
+        4.650927,
+        4.172098,
+        3.693268
       ]
     },
     {
@@ -307,11 +307,11 @@
         -1
       ],
       "sampleHeightsM": [
-        5.373951,
-        4.945854,
-        4.517756,
-        4.089658,
-        3.661561
+        5.608585,
+        5.129756,
+        4.650927,
+        4.172098,
+        3.693268
       ]
     },
     {
@@ -320,11 +320,11 @@
         0
       ],
       "sampleHeightsM": [
-        5.367497,
-        4.926492,
-        4.485487,
-        4.044482,
-        3.603478
+        5.646646,
+        5.143262,
+        4.639877,
+        4.136492,
+        3.633108
       ]
     },
     {
@@ -333,13 +333,369 @@
         0
       ],
       "sampleHeightsM": [
-        5.367497,
-        4.926492,
-        4.485487,
-        4.044482,
-        3.603478
+        5.646646,
+        5.143262,
+        4.639877,
+        4.136492,
+        3.633108
       ]
     }
   ],
+  "studSeats": {
+    "LOD0": [
+      {
+        "facade": "Front",
+        "axisOffsetM": -4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": -2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": -0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": 0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": 2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": 4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": -4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": -2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": -0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": 0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": 2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": 4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -3.409,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -2.85,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -1.71,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -0.68,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": 0.075,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": 1.23,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": 1.919,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -3.409,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -2.85,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -1.71,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -0.68,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": 0.075,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": 1.23,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": 1.919,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      }
+    ],
+    "LOD1": [
+      {
+        "facade": "Front",
+        "axisOffsetM": -4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": -2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": -0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": 0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": 2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Front",
+        "axisOffsetM": 4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": -4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": -2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": -0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": 0.84,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": 2.6,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Back",
+        "axisOffsetM": 4.229,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -3.409,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -2.85,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -1.71,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": -0.68,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": 0.075,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": 1.23,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Right",
+        "axisOffsetM": 1.919,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -3.409,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -2.85,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -1.71,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": -0.68,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": 0.075,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": 1.23,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      },
+      {
+        "facade": "Left",
+        "axisOffsetM": 1.919,
+        "wallSeatM": 0.009,
+        "plinthTopM": 0.48
+      }
+    ]
+  },
+  "frontStepRainDiversion": {
+    "dropWitnesses": 17,
+    "protectedSpanM": [
+      -0.87,
+      0.87
+    ],
+    "directRoofDripGLBZ": 4.1,
+    "outlets": [
+      {
+        "side": -1,
+        "outletX": -4.989,
+        "outletGLBZ": 4.1549,
+        "collectorHeightsM": [
+          3.277296,
+          3.272313,
+          3.266896,
+          3.261208,
+          3.25525,
+          3.252217
+        ],
+        "lastOutletHeightM": 3.206127
+      },
+      {
+        "side": 1,
+        "outletX": 4.989,
+        "outletGLBZ": 4.1549,
+        "collectorHeightsM": [
+          3.277296,
+          3.272313,
+          3.266896,
+          3.261208,
+          3.25525,
+          3.252217
+        ],
+        "lastOutletHeightM": 3.206127
+      }
+    ]
+  },
   "caveats": "This is a game asset use/proportion check, not building code, historic measured survey, or cyclone resistance certification."
 }

@@ -126,3 +126,10 @@ if 'shell' in jobs:
     bmesh.ops.delete(bm,geom=selected,context='FACES')
     bm.to_mesh(obj.data);bm.free()
     shot(s,(8,-12,17),(0,0,1.65),13.9,840,710,base/'render'/'shell.png',36)
+
+if 'entry' in jobs:
+    s=scene_for('LOD0')
+    shot(s,(1.35,-8.7,2.40),(0.,-3.44,1.47),4.50,720,520,base/'render'/'entry-detail.png',30)
+if 'rain' in jobs:
+    s=scene_for('LOD0')
+    shot(s,(7.9,-8.0,6.6),(4.22,-4.06,3.301),2.80,680,490,base/'render'/'gutter-detail.png',30)

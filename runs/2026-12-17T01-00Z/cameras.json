@@ -133,6 +133,7 @@
     "elevation": 15,
     "highElevation": 55
   },
+  "roofFinish": "slate",
   "doors": [
     {
       "name": "Entry left leaf",
