@@ -1,0 +1,96 @@
+{
+  "status": "Draft \u00b7 not approved",
+  "utcSlot": "2026-12-18T07:00:00Z",
+  "scope": "Original Bangladesh exterior study; no claimed playable interior, surveyed building or certification.",
+  "verifiedOpenWith": "Blender 4.3.2",
+  "meshCount": 22,
+  "triangles": 1292,
+  "boundsMetres": [
+    [
+      -0.22,
+      6.02
+    ],
+    [
+      -0.8,
+      3.88
+    ],
+    [
+      0.0,
+      3.37
+    ]
+  ],
+  "openings": {
+    "door": {
+      "closed": 0,
+      "preview": 45,
+      "open": 100
+    },
+    "shutter": {
+      "closed": 0,
+      "preview": -45,
+      "open": -100
+    }
+  },
+  "sampledSurfaceOverlap": {
+    "samplesPerLeaf": 401,
+    "doorCollisions": 0,
+    "shutterCollisions": 0
+  },
+  "entryRoute": {
+    "clearProbes": 7350,
+    "supportProbes": 799
+  },
+  "benchmark": {
+    "status": "not attempted",
+    "required": "1024 visible instances, 32x32, 1920x1080, cold overhead first frame <=1s at full and automatic LOD"
+  },
+  "pending": [
+    "three independent reviews",
+    "LOD meshes and billboard",
+    "orbit and LOD transition GIFs",
+    "exclusive runtime benchmark",
+    "appearance review: render still darker and simpler than reference"
+  ],
+  "source": {
+    "mainCommit": "76613e52379db3b80242a69af86c138f567b4b80",
+    "editableBlendSha256": "c6080cd4c8b8d3c04b935321bc253ceac8f9131dea3c020a66af41cc4928a6ca",
+    "texturedGlbSha256": "82cfe30406db6cc54b4e131aea25cd9949dc53742ba7c675085e51e3868eeb01",
+    "embeddedBaseColorSha256": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5",
+    "originalGeneratedBoardSha256": "41551c06cabd01f0f3ca63ec92686d3f5de83c3e8bc30893ec49e30ab09c53e1",
+    "registeredBoardSha256": "142d4aa0bf729d7080ef098326847a65344a5043953af486418980798ca0e479",
+    "registration": "Common 0.99 scale for all panels and translations only. Native generated views retained privately as source custody; exact registered PNGs supplied."
+  },
+  "renders": {
+    "projection": {
+      "front": {
+        "rawSha256": "d3ccdccf76467f1b9fa71fb9dedf6b9aa1468ffef9818f4e0dbf15ba98d8a61c",
+        "renderTopFlippedForGuide": false
+      },
+      "right": {
+        "rawSha256": "b04aac7bf8717a78e49fe79fac12a7a52cf09639a54da8dd6562045bf83b0b6b",
+        "renderTopFlippedForGuide": false
+      },
+      "top": {
+        "rawSha256": "93352e3b8056008fc7e64c829e9518a2b25404b759d80f5df5cd1f30bbe4cde4",
+        "renderTopFlippedForGuide": true
+      }
+    },
+    "matching": [
+      {
+        "view": "front",
+        "iou": 0.9824469765068876,
+        "meanAbsoluteRgb": 66.86186843395939
+      },
+      {
+        "view": "right",
+        "iou": 0.9860393426626156,
+        "meanAbsoluteRgb": 73.64942328381484
+      },
+      {
+        "view": "top",
+        "iou": 0.9731377770640688,
+        "meanAbsoluteRgb": 63.0277244272908
+      }
+    ]
+  }
+}
