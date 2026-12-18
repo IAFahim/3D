@@ -14,7 +14,7 @@
       3.1
     ],
     "exteriorMeshes": 24,
-    "exteriorTriangles": 672,
+    "exteriorTriangles": 732,
     "interiorMeshes": 2,
     "interiorTriangles": 60,
     "doorJambClearM": 0.881,
@@ -24,8 +24,8 @@
       -45,
       -92
     ],
-    "sweptComparisonsIncludingReverse": 40568,
-    "routeSamplesIncludingReverse": 780,
+    "sweptComparisonsIncludingReverse": 45178,
+    "routeSamplesIncludingReverse": 992,
     "proxyMeters": [
       0.64,
       0.22,
@@ -178,8 +178,8 @@
   "downloads": [
     {
       "path": "model/Exterior.glb",
-      "bytes": 84140,
-      "sha256": "3fb90fa19cc4163edbdfbe48d9d7cd2c0d39ca171d7fac11a5dd82ea441fde53"
+      "bytes": 88616,
+      "sha256": "8018a3527e9518f9e381e3916621144d05bb9a7cb7e009b48c24c02bb588126b"
     },
     {
       "path": "model/Interior.glb",
@@ -188,8 +188,8 @@
     },
     {
       "path": "model/Dhaka-Ticket-Shelter.blend",
-      "bytes": 120613,
-      "sha256": "cf6b153f0798f22af66497f4e0d22301d2dd963b1453bb8ba28d26af3dc72c23"
+      "bytes": 121218,
+      "sha256": "a89856101727835d75171880a3dc568fa669ec8f67d3168c09c97f9cfcc2f478"
     },
     {
       "path": "references/front.png",
@@ -213,7 +213,8 @@
   "verified": [
     "Original transparent reference registration and occupied/clear gates",
     "Exact GLBs freshly read with packed maps",
-    "Editable Blender file freshly opened with three cameras and all three packed maps"
+    "Editable Blender file freshly opened with three cameras and all three packed maps",
+    "Service opening verified by identical baseline and candidate ray tests on fresh imports; see service-opening-checks.json"
   ],
   "notVerified": [
     "Matched renders",

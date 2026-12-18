@@ -1,0 +1,111 @@
+{
+  "baseline": "3522ca6be44dd0770870ac59efc5bcdfcab2f23e",
+  "stage": "Draft · not approved",
+  "nominalServiceOpeningM": [
+    0.422,
+    0.203
+  ],
+  "exterior": {
+    "asset": "Exterior",
+    "bytes": 88616,
+    "sha": "8018a3527e9518f9e381e3916621144d05bb9a7cb7e009b48c24c02bb588126b",
+    "git": "d31e6885f8ebec11efe4a1aa18e0e69ad0b6eb62",
+    "meshes": 24,
+    "triangles": 732,
+    "images": {
+      "ImphenziaPixPal_Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165",
+      "ImphenziaPixPal_BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+    }
+  },
+  "optionalInterior": {
+    "asset": "Interior",
+    "bytes": 28268,
+    "sha": "5be47fd791476a320083dfea8f64f6417a8482e942a06d6aabb62aa0881a70bf",
+    "git": "01efc36e649617a7fd7467fb782bee134fbf9ccf",
+    "meshes": 2,
+    "triangles": 60,
+    "images": {
+      "ImphenziaPixPal_Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165",
+      "ImphenziaPixPal_BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+    }
+  },
+  "coldImport": {
+    "throughGrid": {
+      "count": 373239,
+      "beforeAfter": [
+        [
+          0,
+          null
+        ],
+        [
+          16968,
+          [
+            [
+              5.18,
+              1.203
+            ],
+            [
+              5.595,
+              1.404
+            ]
+          ]
+        ]
+      ]
+    },
+    "propDimensionsM": [
+      0.076,
+      0.078
+    ],
+    "propRaysOutOf578BaselineExteriorCandidateExteriorCandidateWithInterior": [
+      0,
+      578,
+      578
+    ],
+    "reachMExteriorOperatorWithAndWithoutInterior": [
+      [
+        0.33869,
+        0.5463
+      ],
+      [
+        0.33869,
+        0.5463
+      ]
+    ],
+    "baselineMeshCount": 24,
+    "candidateMeshCount": 24,
+    "interiorMeshCount": 2,
+    "onlyChangedImportedNamedMesh": "Ticket frosted removable panel 1",
+    "doorPreservedExact": true,
+    "framePreservedExact": true,
+    "rightPanePreservedExact": true,
+    "blockingControls": 5
+  },
+  "authored": {
+    "nodes": 26,
+    "doorGuard": {
+      "angles": 461,
+      "sweepComparisonsIncReverse": 45178,
+      "testedAnglesDegrees": [
+        0,
+        -45,
+        -92
+      ],
+      "purpose": "inward door, full geometry and optional fixture"
+    },
+    "nominalOpeningM": 0.929,
+    "jambClearM": 0.881,
+    "sampledProxyM": [
+      0.64,
+      0.22,
+      1.72
+    ],
+    "routeSamplesIncReverse": 992,
+    "supportsAndCollisions": "authored geometry volume test and closed-door/solid-wall controls; public outside grade supplied by world",
+    "externalDimsM": [
+      7.2,
+      4,
+      3.1
+    ]
+  },
+  "limitations": "Geometric checks only. No accessibility, in-engine playability, benchmark, or approval claim."
+}
