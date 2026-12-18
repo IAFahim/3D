@@ -1,0 +1,499 @@
+{
+  "scope": "Collider geometry and named state reference only; not a production game engine binding. Do not draw proxy alongside exterior. Asset preserves intentional raised storage-only use and no public inside/under/roof route.",
+  "exactReviewZIP": "d8f766afc8f27751dffb96177b0bd9b16b7f18386791ae0cce8e3916e9ba7f57",
+  "exactVisualBlend": "8e5ea258f4ed5f28593c6a7fb3d7679492c40700ed1b4e9f39a88883189573ec",
+  "exactVisualGLB": "d90a7445b261b3cc69ca00b4815feed8af65d30a8f9509af464d9ddc9274085a",
+  "nativeProxySHA256": "f0ca3405a1d34755d6b1c1f86ce180e8c7c6023a294efc3114e1f6a6ba43d378",
+  "gltfProxySHA256": "7e3860b37ea3a3dd067473600431641d2a754bac4917bc700cb999a5269764f8",
+  "alignment": {
+    "units": "meter",
+    "native": "right-handed Z up",
+    "gltf": "right-handed Y up",
+    "pointRule": "GLTF [X,Z,-Y] from Blender [X,Y,Z]",
+    "layer": "collision only, import separate"
+  },
+  "fixedNodes": [
+    "Fixed_00",
+    "Fixed_01",
+    "Fixed_02",
+    "Fixed_03",
+    "Fixed_04",
+    "Fixed_05",
+    "Fixed_06",
+    "Fixed_07",
+    "Fixed_08",
+    "Fixed_09",
+    "Fixed_10",
+    "Fixed_11",
+    "Fixed_12",
+    "Fixed_13",
+    "Fixed_14",
+    "Fixed_15"
+  ],
+  "nodes": [
+    {
+      "id": "Fixed_00",
+      "sealedVisualNode": "Bearing pier 1 | footing, clay courses and cap",
+      "role": "fixed",
+      "derivation": "separate exact footing and cap, continuous shaft union",
+      "triangles": 36,
+      "bboxWorldM": [
+        [
+          0.15000000596046448,
+          0.14000000059604645,
+          0.0
+        ],
+        [
+          0.5699999928474426,
+          0.5400000214576721,
+          0.6679999828338623
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 0
+    },
+    {
+      "id": "Fixed_01",
+      "sealedVisualNode": "Bearing pier 2 | footing, clay courses and cap",
+      "role": "fixed",
+      "derivation": "separate exact footing and cap, continuous shaft union",
+      "triangles": 36,
+      "bboxWorldM": [
+        [
+          3.0299999713897705,
+          0.14000000059604645,
+          0.0
+        ],
+        [
+          3.450000047683716,
+          0.5400000214576721,
+          0.6679999828338623
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 1
+    },
+    {
+      "id": "Fixed_02",
+      "sealedVisualNode": "Bearing pier 3 | footing, clay courses and cap",
+      "role": "fixed",
+      "derivation": "separate exact footing and cap, continuous shaft union",
+      "triangles": 36,
+      "bboxWorldM": [
+        [
+          0.15000000596046448,
+          2.1600000858306885,
+          0.0
+        ],
+        [
+          0.5699999928474426,
+          2.559999942779541,
+          0.6679999828338623
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 2
+    },
+    {
+      "id": "Fixed_03",
+      "sealedVisualNode": "Bearing pier 4 | footing, clay courses and cap",
+      "role": "fixed",
+      "derivation": "separate exact footing and cap, continuous shaft union",
+      "triangles": 36,
+      "bboxWorldM": [
+        [
+          3.0299999713897705,
+          2.1600000858306885,
+          0.0
+        ],
+        [
+          3.450000047683716,
+          2.559999942779541,
+          0.6679999828338623
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 3
+    },
+    {
+      "id": "Fixed_04",
+      "sealedVisualNode": "Floor beam and bearing deck",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          -0.05999999865889549,
+          -0.03500000014901161,
+          0.6299999952316284
+        ],
+        [
+          3.6600000858306885,
+          2.734999895095825,
+          0.7799999713897705
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 4
+    },
+    {
+      "id": "Fixed_05",
+      "sealedVisualNode": "Sealed raised plank floor",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          0.0,
+          0.0,
+          0.777999997138977
+        ],
+        [
+          3.5999999046325684,
+          2.700000047683716,
+          0.8240000009536743
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 5
+    },
+    {
+      "id": "Fixed_06",
+      "sealedVisualNode": "Left raised woven gable 1",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          0.0,
+          0.0,
+          0.8199999928474426
+        ],
+        [
+          0.11999999731779099,
+          1.350000023841858,
+          2.996999979019165
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 6
+    },
+    {
+      "id": "Fixed_07",
+      "sealedVisualNode": "Left raised woven gable 2",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          0.0,
+          1.350000023841858,
+          0.8199999928474426
+        ],
+        [
+          0.11999999731779099,
+          2.700000047683716,
+          2.996999979019165
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 7
+    },
+    {
+      "id": "Fixed_08",
+      "sealedVisualNode": "Right raised woven gable 1",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          3.4800000190734863,
+          0.0,
+          0.8199999928474426
+        ],
+        [
+          3.5999999046325684,
+          1.350000023841858,
+          2.996999979019165
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 8
+    },
+    {
+      "id": "Fixed_09",
+      "sealedVisualNode": "Right raised woven gable 2",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          3.4800000190734863,
+          1.350000023841858,
+          0.8199999928474426
+        ],
+        [
+          3.5999999046325684,
+          2.700000047683716,
+          2.996999979019165
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 9
+    },
+    {
+      "id": "Fixed_10",
+      "sealedVisualNode": "Rear closed woven wall",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          0.0,
+          2.5799999237060547,
+          0.8209999799728394
+        ],
+        [
+          3.5999999046325684,
+          2.700000047683716,
+          2.309999942779541
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 10
+    },
+    {
+      "id": "Fixed_11",
+      "sealedVisualNode": "Front woven panels | true elevated hatch opening",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 48,
+      "bboxWorldM": [
+        [
+          0.0,
+          0.0,
+          0.8209999799728394
+        ],
+        [
+          3.5999999046325684,
+          0.11999999731779099,
+          2.309999942779541
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 11
+    },
+    {
+      "id": "Fixed_12",
+      "sealedVisualNode": "H1 narrow structural jamb and lintel",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 48,
+      "bboxWorldM": [
+        [
+          1.2400000095367432,
+          -0.019999999552965164,
+          0.9900000095367432
+        ],
+        [
+          2.2200000286102295,
+          0.11999999731779099,
+          1.940000057220459
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 12
+    },
+    {
+      "id": "Fixed_13",
+      "sealedVisualNode": "Front wooden framing posts",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 48,
+      "bboxWorldM": [
+        [
+          0.0,
+          -0.01600000075995922,
+          0.8199999928474426
+        ],
+        [
+          3.5940001010894775,
+          0.01899999938905239,
+          2.2929999828338623
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 13
+    },
+    {
+      "id": "Fixed_14",
+      "sealedVisualNode": "Front wooden edge plate",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 12,
+      "bboxWorldM": [
+        [
+          -0.009999999776482582,
+          -0.01899999938905239,
+          0.824999988079071
+        ],
+        [
+          3.609999895095825,
+          0.020999999716877937,
+          0.8529999852180481
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 14
+    },
+    {
+      "id": "Fixed_15",
+      "sealedVisualNode": "Continuous double-pitch bundled thatch structure",
+      "role": "fixed",
+      "derivation": "sealed visual collision surface",
+      "triangles": 20,
+      "bboxWorldM": [
+        [
+          -0.20999999344348907,
+          -0.23000000417232513,
+          2.184999942779541
+        ],
+        [
+          3.809999942779541,
+          2.930000066757202,
+          3.119999885559082
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "glbNodeIndex": 15
+    },
+    {
+      "id": "H1_Leaf",
+      "sealedVisualNode": "H1 | storage hatch, independent outward left hinge",
+      "role": "movingHatch",
+      "derivation": "sealed visual collision surface",
+      "triangles": 24,
+      "bboxWorldM": [
+        [
+          1.2740000486373901,
+          -0.03200000151991844,
+          1.0089999437332153
+        ],
+        [
+          2.180999994277954,
+          -0.006999999284744263,
+          1.8969999551773071
+        ]
+      ],
+      "pivotBlenderXYZ": [
+        1.274999976158142,
+        -0.024000000208616257,
+        0.9929999709129333
+      ],
+      "glbNodeIndex": 16
+    }
+  ],
+  "hatch": {
+    "collider": "H1_Leaf",
+    "visual": "H1 | storage hatch, independent outward left hinge",
+    "nativeLocalAxis": [
+      0,
+      0,
+      1
+    ],
+    "gltfLocalAxis": [
+      0,
+      1,
+      0
+    ],
+    "closedDeg": 0,
+    "midDeg": -45,
+    "fullDeg": -90,
+    "minimumDeg": -90,
+    "maximumDeg": 0,
+    "states": {
+      "intact": "Synchronize signed rotation angle; collider present.",
+      "detached": "Only from closed; remove or disable H1_Leaf collider and matching visual leaf. No free-falling physics supplied.",
+      "reset": "Restore sealed pivot translation, set 0 degrees, mark connected, enable both nodes."
+    },
+    "rejections": [
+      "Detach at nonzero rotation",
+      "Rotate while detached",
+      "Angles outside range",
+      "Detach any fixed wall, pier, floor, roof or frame"
+    ]
+  },
+  "navigation": {
+    "playable": "Horizontal ground fixture routes around the asset only. Ground is level-fixture terrain, not exported as a room/floor.",
+    "nonTraversable": [
+      "Raised storage loft and aperture",
+      "Roof without access",
+      "Underfloor void too short for standing body"
+    ],
+    "actorConservativeTestThenNotEngine": "0.50 m square footprint, 1.75 m high proxy; cannot walk the storage aperture."
+  }
+}

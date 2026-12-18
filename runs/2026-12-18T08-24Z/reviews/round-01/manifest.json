@@ -1,0 +1,117 @@
+{
+  "status": "needs work; not approved",
+  "round": 1,
+  "approved": 0,
+  "reviewers": 3,
+  "slot": "2026-12-18T08:24:00Z",
+  "files": [
+    {
+      "path": "lod0/Barguna-Courtyard-Gola-Ghor.blend",
+      "bytes": 138332,
+      "sha256": "8e5ea258f4ed5f28593c6a7fb3d7679492c40700ed1b4e9f39a88883189573ec",
+      "git_blob": "2791e6cb176eaed7535a7490c3849c4fd7dd6af5"
+    },
+    {
+      "path": "views/front-render.png",
+      "bytes": 500626,
+      "sha256": "dbe2c3af109ddff1600aad96d3d07c70f8bba653d2bab1e44dc624b3fb623b02",
+      "git_blob": "c8882b1488f50cd0a982c57e273b5b6c3d40f55b"
+    },
+    {
+      "path": "views/right-render.png",
+      "bytes": 416878,
+      "sha256": "039f8d0a19de067accd093b92d2d662a54bac4cb7bc49da534ccbd92dd422cfe",
+      "git_blob": "99fd0be1438c6e0fa96f8a22cbf977d52b96509a"
+    },
+    {
+      "path": "views/top-render.png",
+      "bytes": 540461,
+      "sha256": "c61cfd72c3f2f1ad665c47ec0042b25664ea20ea323dc99bcc005c0723c1a7b0",
+      "git_blob": "0350b47d443a82c32808250eb814a4cd9207f362"
+    },
+    {
+      "path": "lod0/Exterior.glb",
+      "bytes": 106364,
+      "sha256": "d90a7445b261b3cc69ca00b4815feed8af65d30a8f9509af464d9ddc9274085a",
+      "git_blob": "e19d022e07cb6c89511e1d755febc824201fe412"
+    },
+    {
+      "path": "lod1/Barguna-Courtyard-Gola-Ghor.blend",
+      "bytes": 138684,
+      "sha256": "bef6d2647efbcc3b4d7a22c6c9e6da830e3c58d3cd02ae717f9ac2495a2e0867",
+      "git_blob": "6f60e0e96d2c1df2368a25d375c6246d58c2f662"
+    },
+    {
+      "path": "lod1/Exterior.glb",
+      "bytes": 90036,
+      "sha256": "dbb1ccb9581c6f6aeee297853faea8b2b53495fc67a5e3bc6869eaac5ca228e7",
+      "git_blob": "934ef82040da9cf832cb83ea7e6c7846e23827ed"
+    },
+    {
+      "path": "lod2/Barguna-Courtyard-Gola-Ghor.blend",
+      "bytes": 131072,
+      "sha256": "cbe50443e68a10633876522ef7865605bfc5b8ffb0da3a3719604f318ae289d8",
+      "git_blob": "8ffaf66585c63347a4b67c67102293f5564b7bc2"
+    },
+    {
+      "path": "lod2/Exterior.glb",
+      "bytes": 68996,
+      "sha256": "ab1317894626dbd8ba745f94a6e7f1897150c7e17d1c2d0bbcfad4b1636e83be",
+      "git_blob": "c01b81b8759ee48612ac93b7c9a5a4ea94b6a473"
+    },
+    {
+      "path": "views/front-reference.png",
+      "bytes": 404999,
+      "sha256": "8945d1cf350ba4e3180da626ac57b09df2b39f848a8d7bd4c6974b0a59830b03",
+      "git_blob": "a732860297e928c63965a7a301bc44fce7aaab43"
+    },
+    {
+      "path": "views/right-reference.png",
+      "bytes": 272529,
+      "sha256": "0b52a39346a9a33acd7f55ee463c26936da3657cb58849eaf70eec4b638c01dc",
+      "git_blob": "2f5768c4ca0b07f4da081b710a4358c891c3cefe"
+    },
+    {
+      "path": "views/top-reference.png",
+      "bytes": 553330,
+      "sha256": "bbaf3dbd6dd73b640c2a553c82258ce87d91f508471c347a5311a6968bb42985",
+      "git_blob": "9bc3646d01a01af64b7ce4fe7291aedb3a9ffea7"
+    },
+    {
+      "path": "billboard/Barguna-Billboard.glb",
+      "bytes": 428888,
+      "sha256": "deae388069552681ba360dfbe2ddbb391d750158b0b7b69692023d987945ed2e",
+      "git_blob": "167afb8b61953882cf1990c4e1b756fb02adce08"
+    },
+    {
+      "path": "previews/Barguna-Near-Far-Near-LOD.gif",
+      "bytes": 603925,
+      "sha256": "8b04dfadd9d378cf85c9ff4d3991bd213bdaba0c9bfb725ce1fc4ff4ca773fea",
+      "git_blob": "431efb127714c9e49909bbc5e80347b3e773f93e"
+    },
+    {
+      "path": "previews/Barguna-Granary-360-Orbit.gif",
+      "bytes": 993731,
+      "sha256": "0da0c9b7dac8dd68746a5ae4d2bfcbc837b84440109c9264fcbba4e4682e0689",
+      "git_blob": "9652472e9c48e85aaa6c799bc7cbb3b4a785ae40"
+    },
+    {
+      "path": "collision/Barguna-Collision.blend",
+      "bytes": 91204,
+      "sha256": "f0ca3405a1d34755d6b1c1f86ce180e8c7c6023a294efc3114e1f6a6ba43d378",
+      "git_blob": "14ecdfe5b2aef7377530e1c6aee5ee471bd1c348"
+    },
+    {
+      "path": "collision/Barguna-Collision.glb",
+      "bytes": 13440,
+      "sha256": "7e3860b37ea3a3dd067473600431641d2a754bac4917bc700cb999a5269764f8",
+      "git_blob": "64c1b69cd2c05910cdb58bdd86f7321caf554b0f"
+    },
+    {
+      "path": "collision/interaction-manifest.json",
+      "bytes": 11777,
+      "sha256": "9a8dc928835d43c9bc4a94560e7761e28cc24257fa714e0b716b6965e5f155ef",
+      "git_blob": "3c578d2c85537cd1f3682b8a37d3f9b75fb06163"
+    }
+  ]
+}
