@@ -1,0 +1,225 @@
+{
+  "stage": "Draft · not approved",
+  "slotUtc": "2026-12-18T02:48:00Z",
+  "lane": "urban-infrastructure",
+  "pinnedMain": "5ed29e31736598d0c96f0e170ca22b83b087b87d",
+  "format": {
+    "Blender": "4.3.2",
+    "glTF": "2.0"
+  },
+  "geometry": {
+    "dimensionsMeters": [
+      7.2,
+      4,
+      3.1
+    ],
+    "exteriorMeshes": 24,
+    "exteriorTriangles": 672,
+    "interiorMeshes": 2,
+    "interiorTriangles": 60,
+    "doorJambClearM": 0.881,
+    "angles": 461,
+    "doorDegrees": [
+      0,
+      -45,
+      -92
+    ],
+    "sweptComparisonsIncludingReverse": 40568,
+    "routeSamplesIncludingReverse": 780,
+    "proxyMeters": [
+      0.64,
+      0.22,
+      1.72
+    ],
+    "runtimeCollisionCertified": false
+  },
+  "sourceReference": {
+    "dimension": [
+      2172,
+      724
+    ],
+    "pngBytes": 775264,
+    "pngSha256": "ef08728689bb007f61e410a49222ad8452ad89a6511897aaa7111aa87d5d800b",
+    "rawSha256": "9398c913c554a62e766121966d282067606f24b8ccc6bc621abc2f2f4d343bca",
+    "box": [
+      [
+        56,
+        278,
+        665,
+        544
+      ],
+      [
+        915,
+        278,
+        1256,
+        544
+      ],
+      [
+        1504,
+        164,
+        2118,
+        503
+      ]
+    ],
+    "commonScalePixelsPerMeter": 85.0535829567463,
+    "dimensionErrorsMm": [
+      [
+        -39.8,
+        27.4
+      ],
+      [
+        9.2,
+        27.4
+      ],
+      [
+        19,
+        -14.3
+      ]
+    ],
+    "unassignedSolid": 0,
+    "transparentPixels": 1134008,
+    "regions": [
+      {
+        "name": "front shelter clear queue",
+        "expected": "clear",
+        "solid": 0,
+        "fullyClear": 0.9996083039561301,
+        "samples": 53613
+      },
+      {
+        "name": "right shelter clear nave",
+        "expected": "clear",
+        "solid": 0,
+        "fullyClear": 1,
+        "samples": 15939
+      },
+      {
+        "name": "front left upright",
+        "expected": "solid",
+        "solid": 1,
+        "fullyClear": 0,
+        "samples": 1212
+      },
+      {
+        "name": "right street upright",
+        "expected": "solid",
+        "solid": 1,
+        "fullyClear": 0,
+        "samples": 1212
+      },
+      {
+        "name": "front booth shell",
+        "expected": "solid",
+        "solid": 1,
+        "fullyClear": 0,
+        "samples": 31500
+      },
+      {
+        "name": "right booth shell",
+        "expected": "solid",
+        "solid": 1,
+        "fullyClear": 0,
+        "samples": 25134
+      },
+      {
+        "name": "right rear overhang clearance",
+        "expected": "clear",
+        "solid": 0,
+        "fullyClear": 0.9987373737373737,
+        "samples": 1584
+      },
+      {
+        "name": "top opaque continuous canopy",
+        "expected": "solid",
+        "solid": 1,
+        "fullyClear": 0,
+        "samples": 190946
+      }
+    ],
+    "horizontalEdgeOffsetMmAndStrength": {
+      "front booth left": [
+        4.65,
+        [
+          -52.9,
+          156.29
+        ]
+      ],
+      "front glazing left": [
+        4.92,
+        [
+          -41.2,
+          108.11
+        ]
+      ],
+      "front glazing right": [
+        6.64,
+        [
+          -41.2,
+          100.9
+        ]
+      ],
+      "right door left": [
+        2.18,
+        [
+          5.9,
+          103.86
+        ]
+      ],
+      "right door right": [
+        3.11,
+        [
+          5.9,
+          113.68
+        ]
+      ]
+    },
+    "mechanicalGuideGate": true
+  },
+  "downloads": [
+    {
+      "path": "model/Exterior.glb",
+      "bytes": 84140,
+      "sha256": "3fb90fa19cc4163edbdfbe48d9d7cd2c0d39ca171d7fac11a5dd82ea441fde53"
+    },
+    {
+      "path": "model/Interior.glb",
+      "bytes": 28268,
+      "sha256": "5be47fd791476a320083dfea8f64f6417a8482e942a06d6aabb62aa0881a70bf"
+    },
+    {
+      "path": "model/Dhaka-Ticket-Shelter.blend",
+      "bytes": 120613,
+      "sha256": "cf6b153f0798f22af66497f4e0d22301d2dd963b1453bb8ba28d26af3dc72c23"
+    },
+    {
+      "path": "references/front.png",
+      "bytes": 170438,
+      "sha256": "a3963dd0de942b7e68bfb03cfa879874ac31cfa7818e2779f993a6589af9f235",
+      "transparentPixels": 398166
+    },
+    {
+      "path": "references/right.png",
+      "bytes": 126366,
+      "sha256": "7f14e59d007dc22f0c222a5e06c31cdb2e38c975f9d1b14397014e2dcbaac835",
+      "transparentPixels": 450275
+    },
+    {
+      "path": "references/top.png",
+      "bytes": 370232,
+      "sha256": "47cc9553a989d00947f3439d92ed58dc7af162e7513a95b9f4b222f74b60a951",
+      "transparentPixels": 285567
+    }
+  ],
+  "verified": [
+    "Original transparent reference registration and occupied/clear gates",
+    "Exact GLBs freshly read with packed maps",
+    "Editable Blender file freshly opened with three cameras and all three packed maps"
+  ],
+  "notVerified": [
+    "Matched renders",
+    "Orbit and LOD transition GIFs",
+    "Additional LOD meshes and billboard",
+    "1,024-instance benchmark",
+    "Game collision integration and independent approvals"
+  ]
+}
