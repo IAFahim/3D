@@ -1,0 +1,266 @@
+{
+  "LOD0": {
+    "sha256": "a9463856629952e3481b82fd3255752bbbd392d6000a2efe53bbe7f08a4c54b3",
+    "triangles": 8582,
+    "coincidentFacePairs": 0,
+    "stairRisers": 18,
+    "nominalRise": 0.17777777777777778,
+    "treads": 17,
+    "treadDepth": 0.27,
+    "testedWidthStair": 1.16,
+    "testedHeadroomStair": 2.1,
+    "testedDoorWidth": 0.83,
+    "testedShopPassage": 0.81,
+    "upperRouteCentreline": [
+      [
+        5.04,
+        6.23
+      ],
+      [
+        5.04,
+        8.06
+      ],
+      [
+        0.98,
+        8.06
+      ],
+      [
+        0.98,
+        1.06
+      ],
+      [
+        3.58,
+        1.06
+      ]
+    ],
+    "upperHeadroomVerified": 2.1,
+    "lightwellRayFloorZM": [
+      0.14825,
+      0.14825,
+      0.14825,
+      0.1325,
+      0.1325,
+      0.1325,
+      0.11675,
+      0.11675,
+      0.11675
+    ],
+    "movingLeaves": [
+      {
+        "name": "Shop E1 \u2022 left",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002855,
+        "maximumRadiusM": 0.536034
+      },
+      {
+        "name": "Shop E1 \u2022 right",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002855,
+        "maximumRadiusM": 0.536034
+      },
+      {
+        "name": "Shop W1 \u2022 left",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop W1 \u2022 right",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop W2 \u2022 left",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop W2 \u2022 right",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop N1 \u2022 left",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop N1 \u2022 right",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop N2 \u2022 left",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Shop N2 \u2022 right",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Stair door",
+        "jambClearanceM": 0.0028755,
+        "strikeOrHalfMeetingClearanceM": 0.0035073,
+        "maximumRadiusM": 0.976033
+      },
+      {
+        "name": "Home S1 \u2022 left",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.0033105,
+        "maximumRadiusM": 0.681026
+      },
+      {
+        "name": "Home S1 \u2022 right",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.0033105,
+        "maximumRadiusM": 0.681026
+      },
+      {
+        "name": "Home S2 \u2022 left",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.0033105,
+        "maximumRadiusM": 0.681026
+      },
+      {
+        "name": "Home S2 \u2022 right",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.0033105,
+        "maximumRadiusM": 0.681026
+      },
+      {
+        "name": "Home E1 \u2022 left",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002855,
+        "maximumRadiusM": 0.536034
+      },
+      {
+        "name": "Home E1 \u2022 right",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002855,
+        "maximumRadiusM": 0.536034
+      },
+      {
+        "name": "Home W1 \u2022 left",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home W1 \u2022 right",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home W2 \u2022 left",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home W2 \u2022 right",
+        "jambClearanceM": 0.0035836,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home N1 \u2022 left",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home N1 \u2022 right",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home N2 \u2022 left",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      },
+      {
+        "name": "Home N2 \u2022 right",
+        "jambClearanceM": 0.0035835,
+        "strikeOrHalfMeetingClearanceM": 0.002986,
+        "maximumRadiusM": 0.571032
+      }
+    ]
+  },
+  "LOD1": {
+    "sha256": "cca7356e6e0ae2336d76515c53393a478afc88efab86dbb21b9158133c74a266",
+    "triangles": 3262,
+    "coincidentFacePairs": 0
+  },
+  "LOD2": {
+    "sha256": "457dc7c815586b8567f02b0a8d19f15e50b0c883bb23adef17310272793461c8",
+    "triangles": 1704,
+    "coincidentFacePairs": 0
+  },
+  "collision": {
+    "sha256": "541eda9e2c02b8cd4b7877ab1d7690fecfa2371ebd051a1494b6003e8f6180ac",
+    "triangles": 1076,
+    "coincidentFacePairs": 0,
+    "stairRisers": 18,
+    "nominalRise": 0.17777777777777778,
+    "treads": 17,
+    "treadDepth": 0.27,
+    "testedWidthStair": 1.16,
+    "testedHeadroomStair": 2.1,
+    "testedDoorWidth": 0.83,
+    "testedShopPassage": 0.81,
+    "upperRouteCentreline": [
+      [
+        5.04,
+        6.23
+      ],
+      [
+        5.04,
+        8.06
+      ],
+      [
+        0.98,
+        8.06
+      ],
+      [
+        0.98,
+        1.06
+      ],
+      [
+        3.58,
+        1.06
+      ]
+    ],
+    "upperHeadroomVerified": 2.1,
+    "lightwellRayFloorZM": [
+      0.124,
+      0.124,
+      0.124,
+      0.124,
+      0.124,
+      0.124,
+      0.124,
+      0.124,
+      0.124
+    ],
+    "movingLeaves": [
+      {
+        "name": "Stair door",
+        "jambClearanceM": 0.0028755,
+        "strikeOrHalfMeetingClearanceM": 0.0035073,
+        "maximumRadiusM": 0.976033
+      }
+    ]
+  }
+}

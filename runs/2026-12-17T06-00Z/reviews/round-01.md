@@ -1,0 +1,23 @@
+# Round 1 — In review (0/3 approved)
+
+**Barind Courtyard House, Rajshahi study · 2026-12-17T06-00Z.** Reviewed against [the pinned workshop brief](https://github.com/IAFahim/3D/blob/d11584ebf210e3d67bb0a0cd2fbf3972539ea9b7/README.md). Sealed archive SHA-256 `6c16757b434f2d3c00b7ec7c12d33f143933a776501acda18bf2ebcae9e96ec9`; [SHA256SUMS](../SHA256SUMS) checksum `55bd159fd47ccb342ad64dd5affb5f78f6e801f39d0747c10fa8dbc423812dcb`. Each of three independent Astra 6.3 Ultra reviewers checked the whole candidate, not a shared checklist or a builder's vote. None approved. The asset stays on this branch.
+
+| Reviewer | Vote | Repeated forced first / max (ms) | Repeated auto first / max (ms) | Supplemental mixed max forced / auto (ms) |
+| --- | --- | ---: | ---: | ---: |
+| A | FAIL | 452.66 / 686.00 | 100.03 / 100.03 | 667.27 / 230.67 independently timed |
+| B | FAIL | 498.41 / 629.20 | 95.41 / 179.99 | 756.32 / 207.23 sealed data and screenshots checked; not retimed |
+| C | FAIL | 626.35 / 626.35 | 117.73 / 117.73 | 663.25 / 112.09 independently timed |
+
+All three independently passed the mandatory 42-sample repeated test: six threads and pinned cores, 32 × 32 fully visible buildings, 1920 × 1080, fresh renderer in each mode, textured forced LOD0 and automatic LOD2, full pixel readback. Sample figures include first frame. A and C also replicated the 42 mixed samples and checked the four image hashes. B's single-thread diagnostic was outside the pinned reference specification (1,024.35 ms moving forced) and is not a gate failure or a hardware guarantee. See [raw bench files](../benchmark/).
+
+## Independent verdicts
+
+- **A:** Physical stair has three equal rises and a level landing, but the independently generated front reference base ends at y515 while the step and grade end at y523. Right plate implies three lower treads plus a rise to the plinth; top plate has three exposed bands, not two. Both open door pulls are outside the moving collision envelope: .776 m visual vs .932 m proxy; even the nominal .740 m walkway clips a pull with 40 mm offset. Closed leaf-to-jamb gaps allow a ray from exterior to the back wall at x=±.511 m, z=1.5 m. Ten lath ends sit 50–91 mm below soffit. Both editable corrugated sheets have open uphill edges under the attached ridge cap. Reopened all six GLBs and packed Blender, independently projected GLBs to ≥99.85% of the authored raster silhouettes, checked all 33 impostors, 48 orbit frames, joint and step sweeps, mapped textures and topology.
+- **B:** Independently found the mismatch between front plinth and shared grade (8 px at 72 px/m), plan stair visibility 3 vs 2, right back eave x643 vs render x633, and front door detail (reference inset panels and ring-shaped handles vs straight pulls and vertical strips). Ten projecting lath heads attached to walls but not roof: at x4.10 m, y1.225 m, timber z3.547245 vs soffit z3.617787. Measured interactive proxy misses either open pull (.932 vs .776 m). Reopened all editable groups and GLBs, checked silhouette LODs, exact textures, 48-frame seam, all impostors, collisions and raw benchmarks. Interior and regional identity otherwise plausible.
+- **C:** Independently reproduced contradictory front/right/top reference ground and stair geometry (side reference y514/503/494 then y487 landing; render y511/499/486). At fully open y−.65 m, z1.55 m, east visual pull occupies x=.388–.406 m but the proxy starts at .466 m. A ray at x=.397, z=1.55 hits the visual pull at y−.663…−.634 but never the collider. Checked all GLBs and Blender groups, exact inputs, 48 distinct orbit frames, 33 distinct transparent impostors, and transitions without large jumps. Swept both leaves at 361 positions and checked 75 step supports, 21 head/floor rays. The 84 repeated/mixed frames passed; all four render bytes matched.
+
+All reviewers found the low raised masonry/earthen room, tin roof, shaded verandah and openings credible as an adapted Barind study, not a surveyed address. All measured front/right/top reference silhouette IoUs were 97.29% / 95.55% / 98.37%; silhouette overlap does not excuse the specific reference and collision defects.
+
+## Next revision
+
+Keep a level foundation and usable equal risers. Reconcile independently generated reference plates to one ground datum, stair/roof occlusion and rear-eave position. Model the matching front door details; move pull collision bounds with the leaf and test off-center passage, add matching closed stops without obstructing inward swings, seat or tie the projecting timber to the soffit, and watertight-close each pitch's uphill profile. Recheck every deliverable and run a fresh full round; no votes carry over.

@@ -1,0 +1,11 @@
+# Round 4 — changes required
+
+Two of three independent reviewers found overlapping metal endcaps. The real coupling, through-pins, exposed jamb plates, swing and grip clearances passed, but this checkpoint is not approved. It remains on its dated branch, unmerged.
+
+Candidate manifest SHA-256: `12b4c2c1eeeca713259e7094ca0e9a389b1db33a982f86a5727912d22b178890` (79 files). LOD0 SHA-256: `e959093396d57b54a15f7d410b9e157f76432c6ef5232dda03d8928e82700a42`.
+
+- **A — changes required.** Independent triangle separating-axis tests found 96 same-facing positive-area pairs between fixed connectors and barrel endcaps and 30 pairs across moving elbows and straps. At x=.700 m, z=2.6779 m an upward ray intersects faces 1161 and 1234 at exactly y=.740 m. The metal shares one ink: no visible flicker claimed. Inset connector ends and elbow caps or unify the mating solids; test actual overlapping area. Full physical, texture, reference, orbit and benchmark criteria otherwise checked.
+- **B — changes required.** Separate test reproduces the 96/30 pairs and two first hits in all six hinge assemblies. At (±.7001, base−.021, 2.6773) the +Y hits coincide at .021 m for all three base heights. Moving endcap hits coincide at .046 m. Normal appearance and functional swing do not resolve redundant exterior faces; trim or join and test unique first hits. Same authentic model, materials, views and benchmark otherwise passed.
+- **C — pass.** No actionable defect found in that review. Independently confirmed visible steel ahead of the timber by 2 mm, 24 expected head and knuckle ray strikes, <em>real</em> pin and inside pockets, 181 angle sweep samples at each side, unobstructed passage and blocked closed configuration, exact atlases, camera match, 48-frame loop, 33 impostors, and full timing/readback evidence. The unanimous gate remains unmet.
+
+Verified by panel: all 42 actual recorded 1920×1080 frames showed all 1,024 buildings in the overhead 32×32 grid and completed with full readback within 1.000 s; worst forced LOD0 798.372 ms, automatic 95.649 ms. Review audited existing evidence, not a timing rerun. Matched silhouette overlap 97.88% front, 98.78% right, 99.52% top with fixed raw targets.

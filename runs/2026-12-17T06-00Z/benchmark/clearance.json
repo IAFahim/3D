@@ -1,0 +1,392 @@
+{
+  "LOD0": {
+    "sha256": "d14cabbbc54967deb7344fb46c29623d7f86752e2965deb29a9f1ea1bc8e500a",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4806672471557418,
+        "continuousBound": 0.0010486532586706304,
+        "minimumCenterClearanceBound": 0.0012841421440301334,
+        "minimumJambClearanceBound": 0.003501391929676266,
+        "minimumStopClearanceBound": 0.008501395540993183,
+        "openHalfClearance": 0.41580382156372064,
+        "hingeSeats": 24,
+        "sweepExtentY": [
+          -1.14324483169495,
+          -0.5932841401697285
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.4806672471557418,
+        "continuousBound": 0.0010486532586706304,
+        "minimumCenterClearanceBound": 0.0012841421440301334,
+        "minimumJambClearanceBound": 0.003501391929676266,
+        "minimumStopClearanceBound": 0.008501395540993183,
+        "openHalfClearance": 0.41580382156372064,
+        "hingeSeats": 24,
+        "sweepExtentY": [
+          -1.14324483169495,
+          -0.5932841401697285
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.8316076431274413,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "pathOffsetsTested": [
+      -0.04,
+      0,
+      0.04
+    ],
+    "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
+    "roofPitches": {
+      "-1": {
+        "vertices": 692,
+        "edges": 2070,
+        "faces": 1380,
+        "orientedVolume": 1.2477937693004186,
+        "unpairedEdges": 0
+      },
+      "1": {
+        "vertices": 692,
+        "edges": 2070,
+        "faces": 1380,
+        "orientedVolume": 1.2477941029414008,
+        "unpairedEdges": 0
+      }
+    },
+    "lathSeatRays": 120,
+    "outwardRoofTriangles": 688,
+    "coplanarOverlap": 0
+  },
+  "collision": {
+    "sha256": "f16de95f7c01ee4c699886f77e25a8b5b4dfbe54e8dcb0413283feda63431341",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.48166378589764797,
+        "continuousBound": 0.0010508273689418736,
+        "minimumCenterClearanceBound": 0.0002854023679113415,
+        "minimumJambClearanceBound": 0.002934088979384333,
+        "minimumStopClearanceBound": 0.00793409223717282,
+        "openHalfClearance": 0.4149999933242797,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.144050834044662,
+          -0.5922854003936098
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.48166378589764797,
+        "continuousBound": 0.0010508273689418736,
+        "minimumCenterClearanceBound": 0.0002854023679113415,
+        "minimumJambClearanceBound": 0.002934088979384333,
+        "minimumStopClearanceBound": 0.00793409223717282,
+        "openHalfClearance": 0.4149999933242797,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.144050834044662,
+          -0.5922854003936098
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.8299999866485595,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "pathOffsetsTested": [
+      -0.04,
+      0,
+      0.04
+    ],
+    "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
+    "roofPitches": null,
+    "lathSeatRays": null,
+    "outwardRoofTriangles": 4,
+    "coplanarOverlap": 0
+  },
+  "LOD1": {
+    "sha256": "9f1e97afa90373a08754d59f9243146d9dfc1dbb9fb6d5b6b21c77b7aa98ff89",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.48166378589764797,
+        "continuousBound": 0.0010508273689418736,
+        "minimumCenterClearanceBound": 0.0002854023679113415,
+        "minimumJambClearanceBound": 0.002934088979384333,
+        "minimumStopClearanceBound": 0.00793409223717282,
+        "openHalfClearance": 0.4429999904632567,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.116050836905685,
+          -0.5922854003936098
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.48166378589764797,
+        "continuousBound": 0.0010508273689418736,
+        "minimumCenterClearanceBound": 0.0002854023679113415,
+        "minimumJambClearanceBound": 0.002934088979384333,
+        "minimumStopClearanceBound": 0.00793409223717282,
+        "openHalfClearance": 0.4429999904632567,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.116050836905685,
+          -0.5922854003936098
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.8859999809265134,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "pathOffsetsTested": [
+      -0.04,
+      0,
+      0.04
+    ],
+    "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
+    "roofPitches": null,
+    "lathSeatRays": null,
+    "outwardRoofTriangles": 4,
+    "coplanarOverlap": 0
+  },
+  "LOD2": {
+    "sha256": "aa01a58118f105cfef5bf0db0cf23a5d98cb1ceb7f28d4313804076286154784",
+    "doors": {
+      "West entry": {
+        "degrees": [
+          0,
+          90
+        ],
+        "sampleCount": 361,
+        "radius": 0.48166378589764797,
+        "continuousBound": 0.0010508273689418736,
+        "minimumCenterClearanceBound": 0.0002854023679113415,
+        "minimumJambClearanceBound": 0.002934088979384333,
+        "minimumStopClearanceBound": 0.00793409223717282,
+        "openHalfClearance": 0.4429999904632567,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.116050836905685,
+          -0.5922854003936098
+        ]
+      },
+      "East entry": {
+        "degrees": [
+          0,
+          -90
+        ],
+        "sampleCount": 361,
+        "radius": 0.48166378589764797,
+        "continuousBound": 0.0010508273689418736,
+        "minimumCenterClearanceBound": 0.0002854023679113415,
+        "minimumJambClearanceBound": 0.002934088979384333,
+        "minimumStopClearanceBound": 0.00793409223717282,
+        "openHalfClearance": 0.4429999904632567,
+        "hingeSeats": 0,
+        "sweepExtentY": [
+          -1.116050836905685,
+          -0.5922854003936098
+        ]
+      }
+    },
+    "fullyOpenWidth": 0.8859999809265134,
+    "stairRises": [
+      0.175,
+      0.35,
+      0.5249999999999999
+    ],
+    "stepSupportRays": 75,
+    "floorAndHeadRays": 21,
+    "pathWidth": 0.74,
+    "pathHeight": 2.065,
+    "pathOffsetsTested": [
+      -0.04,
+      0,
+      0.04
+    ],
+    "closedJambStopRays": 24,
+    "cheekBearingRays": 18,
+    "roofPitches": null,
+    "lathSeatRays": null,
+    "outwardRoofTriangles": 4,
+    "coplanarOverlap": 0
+  },
+  "hardwareProxy": {
+    "West entry": [
+      {
+        "roomSide": false,
+        "ringFaces": 144,
+        "ringPositiveVolume": 3.058458070748993e-05,
+        "meshBounds": [
+          [
+            -0.17499999701976776,
+            1.569000005722046,
+            1.1150000095367432
+          ],
+          [
+            -0.050999999046325684,
+            1.687000036239624,
+            1.1421961784362793
+          ]
+        ],
+        "colliderBounds": [
+          [
+            -0.17499999701976776,
+            1.569000005722046,
+            1.1150000095367432
+          ],
+          [
+            -0.050999999046325684,
+            1.687000036239624,
+            1.1430000066757202
+          ]
+        ]
+      },
+      {
+        "roomSide": true,
+        "ringFaces": 144,
+        "ringPositiveVolume": 3.05845807074895e-05,
+        "meshBounds": [
+          [
+            -0.17499999701976776,
+            1.569000005722046,
+            1.0078037977218628
+          ],
+          [
+            -0.050999999046325684,
+            1.687000036239624,
+            1.034999966621399
+          ]
+        ],
+        "colliderBounds": [
+          [
+            -0.17499999701976776,
+            1.569000005722046,
+            1.0069999694824219
+          ],
+          [
+            -0.050999999046325684,
+            1.687000036239624,
+            1.034999966621399
+          ]
+        ]
+      }
+    ],
+    "East entry": [
+      {
+        "roomSide": false,
+        "ringFaces": 144,
+        "ringPositiveVolume": 3.058458070749503e-05,
+        "meshBounds": [
+          [
+            0.050999999046325684,
+            1.569000005722046,
+            1.1150000095367432
+          ],
+          [
+            0.17499999701976776,
+            1.687000036239624,
+            1.1421961784362793
+          ]
+        ],
+        "colliderBounds": [
+          [
+            0.050999999046325684,
+            1.569000005722046,
+            1.1150000095367432
+          ],
+          [
+            0.17499999701976776,
+            1.687000036239624,
+            1.1430000066757202
+          ]
+        ]
+      },
+      {
+        "roomSide": true,
+        "ringFaces": 144,
+        "ringPositiveVolume": 3.058458070749116e-05,
+        "meshBounds": [
+          [
+            0.050999999046325684,
+            1.569000005722046,
+            1.0078037977218628
+          ],
+          [
+            0.17499999701976776,
+            1.687000036239624,
+            1.034999966621399
+          ]
+        ],
+        "colliderBounds": [
+          [
+            0.050999999046325684,
+            1.569000005722046,
+            1.0069999694824219
+          ],
+          [
+            0.17499999701976776,
+            1.687000036239624,
+            1.034999966621399
+          ]
+        ]
+      }
+    ]
+  },
+  "editable": {
+    "sha256": "34fe97825c17b9ab6645877faa07c7dca66937b1705e9b6b55dfb7e0be2c6a02",
+    "frontDifference": 6.804498263544718,
+    "comparison": "Reopened 16-sample Blender file versus GLB 96-sample front, mean absolute 8-bit sRGB over common opaque area"
+  }
+}

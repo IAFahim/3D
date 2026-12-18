@@ -1,0 +1,414 @@
+{
+  "units": "metres. X right, Y toward rear, Z up. glTF x,z,-y. Origin at grade below wall centre.",
+  "longestFootprint": 11.115,
+  "illumination": {
+    "sky": [
+      0.42,
+      0.44,
+      0.5
+    ],
+    "lights": [
+      {
+        "directionToLight": [
+          -5,
+          -4,
+          8
+        ],
+        "angle": 15,
+        "energy": 1.65,
+        "color": [
+          1,
+          0.92,
+          0.83
+        ]
+      },
+      {
+        "directionToLight": [
+          5,
+          2,
+          4
+        ],
+        "angle": 27,
+        "energy": 1.31,
+        "color": [
+          0.91,
+          0.96,
+          1
+        ]
+      },
+      {
+        "directionToLight": [
+          1,
+          -10,
+          1
+        ],
+        "angle": 42,
+        "energy": 1.06,
+        "color": [
+          1,
+          0.95,
+          0.87
+        ]
+      }
+    ]
+  },
+  "orthographic": {
+    "front": {
+      "target": [
+        0.1,
+        0,
+        3.7
+      ],
+      "eye": [
+        0.1,
+        -22,
+        3.7
+      ],
+      "span": 12,
+      "size": [
+        864,
+        864
+      ]
+    },
+    "right": {
+      "target": [
+        0,
+        -0.39,
+        3.7
+      ],
+      "eye": [
+        22,
+        -0.39,
+        3.7
+      ],
+      "span": 12,
+      "size": [
+        864,
+        864
+      ]
+    },
+    "top": {
+      "target": [
+        0.1,
+        -0.39,
+        0
+      ],
+      "eye": [
+        0.1,
+        -0.39,
+        22
+      ],
+      "span": 12,
+      "size": [
+        864,
+        864
+      ]
+    }
+  },
+  "orbit": {
+    "target": [
+      0.09,
+      -0.38,
+      3.63
+    ],
+    "span": 14.9,
+    "size": [
+      432,
+      360
+    ],
+    "frames": 48,
+    "elevation": 19
+  },
+  "impostor": {
+    "target": [
+      0.09,
+      -0.38,
+      3.63
+    ],
+    "span": 14.9,
+    "size": [
+      240,
+      240
+    ],
+    "frames": 16,
+    "elevation": 13,
+    "highElevation": 55
+  },
+  "leafPivots": [
+    {
+      "name": "Shop E1 • left",
+      "axis": [
+        2.87,
+        2.6239999999999997,
+        1.091
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.548
+    },
+    {
+      "name": "Shop E1 • right",
+      "axis": [
+        2.87,
+        3.7059999999999995,
+        1.091
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.548
+    },
+    {
+      "name": "Shop W1 • left",
+      "axis": [
+        -2.87,
+        3.726000000000001,
+        1.091
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop W1 • right",
+      "axis": [
+        -2.87,
+        2.574,
+        1.091
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop W2 • left",
+      "axis": [
+        -2.87,
+        -2.523999999999999,
+        1.091
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop W2 • right",
+      "axis": [
+        -2.87,
+        -3.6759999999999984,
+        1.091
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop N1 • left",
+      "axis": [
+        1.846,
+        4.869999999999999,
+        1.091
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop N1 • right",
+      "axis": [
+        0.694,
+        4.869999999999999,
+        1.091
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop N2 • left",
+      "axis": [
+        -0.6739999999999999,
+        4.869999999999999,
+        1.091
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Shop N2 • right",
+      "axis": [
+        -1.8260000000000005,
+        4.869999999999999,
+        1.091
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Stair door",
+      "axis": [
+        2.4160000000000004,
+        -4.862,
+        0.16
+      ],
+      "angleDegrees": -90,
+      "into": "lobby",
+      "width": 0.99
+    },
+    {
+      "name": "Home S1 • left",
+      "axis": [
+        -2.036,
+        -4.87,
+        3.358
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.693
+    },
+    {
+      "name": "Home S1 • right",
+      "axis": [
+        -0.6639999999999997,
+        -4.87,
+        3.358
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.693
+    },
+    {
+      "name": "Home S2 • left",
+      "axis": [
+        0.714,
+        -4.87,
+        3.358
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.693
+    },
+    {
+      "name": "Home S2 • right",
+      "axis": [
+        2.0860000000000003,
+        -4.87,
+        3.358
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.693
+    },
+    {
+      "name": "Home E1 • left",
+      "axis": [
+        2.87,
+        2.6239999999999997,
+        4.291
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.548
+    },
+    {
+      "name": "Home E1 • right",
+      "axis": [
+        2.87,
+        3.7059999999999995,
+        4.291
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.548
+    },
+    {
+      "name": "Home W1 • left",
+      "axis": [
+        -2.87,
+        3.726000000000001,
+        4.291
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home W1 • right",
+      "axis": [
+        -2.87,
+        2.574,
+        4.291
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home W2 • left",
+      "axis": [
+        -2.87,
+        -2.523999999999999,
+        4.291
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home W2 • right",
+      "axis": [
+        -2.87,
+        -3.6759999999999984,
+        4.291
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home N1 • left",
+      "axis": [
+        1.846,
+        4.869999999999999,
+        4.291
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home N1 • right",
+      "axis": [
+        0.694,
+        4.869999999999999,
+        4.291
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home N2 • left",
+      "axis": [
+        -0.6739999999999999,
+        4.869999999999999,
+        4.291
+      ],
+      "angleDegrees": 90,
+      "into": "room",
+      "width": 0.583
+    },
+    {
+      "name": "Home N2 • right",
+      "axis": [
+        -1.8260000000000005,
+        4.869999999999999,
+        4.291
+      ],
+      "angleDegrees": -90,
+      "into": "room",
+      "width": 0.583
+    }
+  ]
+}

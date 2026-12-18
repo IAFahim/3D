@@ -1,0 +1,96 @@
+{
+  "reference": {
+    "headerGreenVsWall": [
+      5,
+      1,
+      1,
+      -6
+    ],
+    "stileEdges": [
+      {
+        "x": 400,
+        "valley": 19
+      },
+      {
+        "x": 424,
+        "valley": 49
+      },
+      {
+        "x": 439,
+        "valley": 47
+      },
+      {
+        "x": 462,
+        "valley": 40
+      },
+      {
+        "x": 400,
+        "valley": 27
+      },
+      {
+        "x": 424,
+        "valley": 61
+      },
+      {
+        "x": 439,
+        "valley": 47
+      },
+      {
+        "x": 462,
+        "valley": 49
+      }
+    ]
+  },
+  "render": {
+    "headerGreenVsWall": [
+      3,
+      0,
+      -1,
+      -4
+    ],
+    "stileEdges": [
+      {
+        "x": 402,
+        "valley": 31
+      },
+      {
+        "x": 424,
+        "valley": 51
+      },
+      {
+        "x": 439,
+        "valley": 48
+      },
+      {
+        "x": 461,
+        "valley": 33
+      },
+      {
+        "x": 402,
+        "valley": 32
+      },
+      {
+        "x": 424,
+        "valley": 52
+      },
+      {
+        "x": 439,
+        "valley": 48
+      },
+      {
+        "x": 461,
+        "valley": 31
+      }
+    ]
+  },
+  "greenEdgeMeanAbsoluteError": 6.875,
+  "seatSamples": {
+    "Front louver 1": 12,
+    "Front louver 3": 12,
+    "Rear louver 1": 12,
+    "Rear louver 2": 12,
+    "West louver 1": 12,
+    "East louver 1": 12,
+    "Plastered door lintel": 12
+  }
+}
