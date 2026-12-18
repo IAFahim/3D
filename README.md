@@ -53,6 +53,7 @@ A scheduled run and a published building are different. This table tracks work b
 | Dec 18, 05:48 | Urban infrastructure | Reference alignment held · Dhaka Louvered Neighborhood Reading Room | The first matched set widened the front by 271 mm and the roof plan by 434 mm. Repair the projections before modeling. |
 | Dec 18, 21:48 | Urban infrastructure | Reference hold · Shaluk Crossdeck Interchange | The first front reference retained the long canopies, but the central stair and bridge opening miss the guide by up to 333 mm (100 mm limit). Next, preserve the stair and openings while correcting materials and transparency. No model started. |
 | Dec 18, 22:12 | Modern homes | Reference hold · Teesta Corner Stair House | The front reference shows roof objects that should be hidden, with up to 640 mm of outline error (100 mm limit). The door and window edges that passed are locked. Resume with a correction that can preserve those edges and leave the roof gaps clear. No model started. |
+| Dec 18, 23:00 | Village homes | Reference hold · Taal Uthan Twin-Hearth Bari | The front outline passes the 100 mm check. The gate was drawn with two leaves instead of one, two roof seams are too low, and the image fails the opacity check. Retain the outline and window positions in a targeted correction. No model started. |
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
