@@ -51,6 +51,7 @@ A scheduled run and a published building are different. This table tracks work b
 | Dec 17, 08:48 | Urban infrastructure | Parked · Chhaya | The east doorway is still more than 100 mm off. A rear-only depth correction would leave the fascia 106 mm too low; the two repairs remain separate. No model started. |
 | Dec 18, 02:48 | Urban infrastructure | [Draft · Dhaka Neighborhood Ticket Shelter](https://github.com/IAFahim/3D/tree/8e88f55b9b205e6e4632b17ce036c9ec9f6c3750/runs/2026-12-18T02-48Z) | A private bench and sill fix removed all 135 right-view silhouette pixels that extended more than 100 mm beyond the reference. All 234 service-opening checks still passed. Published draft unchanged; roof appearance, GIFs, LODs, benchmark and review remain open. |
 | Dec 18, 05:48 | Urban infrastructure | Reference alignment held · Dhaka Louvered Neighborhood Reading Room | The first matched set widened the front by 271 mm and the roof plan by 434 mm. Repair the projections before modeling. |
+| Dec 18, 21:48 | Urban infrastructure | Reference hold · Shaluk Crossdeck Interchange | The first front reference retained the long canopies, but the central stair and bridge opening miss the guide by up to 333 mm (100 mm limit). Next, preserve the stair and openings while correcting materials and transparency. No model started. |
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
