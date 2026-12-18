@@ -2,23 +2,20 @@
   "status": "draft-not-approved",
   "units": "metres",
   "glb": {
-    "bytes": 286960,
-    "sha": "b1778551adfa4bd66f1de973367d792dde8f2c3d395335d497d37674fd0e508b",
-    "git": "c56f1701c27bd5dc02e35fffc7c442808b1d3822",
-    "nodes": 29,
-    "images": [
-      "ImphenziaPixPal_Emission",
-      "ImphenziaPixPal_BaseColor"
-    ]
+    "bytes": 297356,
+    "sha": "d1df14e7be8a098e44d4a9608ad0b3e26f7bbc4385d7f2f8eaa0eb6b5191b894",
+    "git": "e7c9fc1b742970808477c374d0342a86afa9ac80",
+    "nodes": 32,
+    "tri": 3936
   },
   "blend": {
-    "bytes": 162594,
-    "sha": "08c4e74b5e1ff9d01bb59810e9751279df4d5809a15c9b852071eadf5e323fd3",
-    "git": "dae00fe1deec730e2093a460f14859d96c31708b"
+    "bytes": 164290,
+    "sha": "26cd3816b64ef24e0856a8666963e1ecab9fb23dfdb63674d09c407bb549aaba",
+    "git": "d93f7a8092f6977d0bd47376a88f6f9961bcec06"
   },
   "editable": {
-    "meshes": 29,
-    "triangles": 3816,
+    "meshes": 32,
+    "triangles": 3936,
     "cameras": [
       "Haor | Front",
       "Haor | Right",
@@ -63,7 +60,24 @@
     "minimumOuterSkinCoverM": 0.00807,
     "walkingSurfaceSamples": 36,
     "sampledHingePosesPerPart": 401,
-    "hits": 0
+    "hits": 0,
+    "railPatch": {
+      "lateralStandingBodyTrials": 48,
+      "blocked": 48,
+      "clearApproachAndReturnSamples": 308,
+      "originalMeshesExact": 29,
+      "silhouetteAddedPixels": {
+        "front": 0,
+        "right": 572,
+        "top": 0
+      },
+      "silhouetteLostPixels": 0,
+      "proxyWidthDepthHeightM": [
+        0.64,
+        0.22,
+        1.72
+      ]
+    }
   },
   "notVerified": [
     "game interaction and collision",
@@ -71,5 +85,6 @@
     "LOD and billboard transitions",
     "runtime benchmark",
     "full independent review"
-  ]
+  ],
+  "previousGLBSha256": "b1778551adfa4bd66f1de973367d792dde8f2c3d395335d497d37674fd0e508b"
 }

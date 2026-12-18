@@ -6,11 +6,11 @@ An original rural Bangladeshi stilt-house study inspired by flood-prone settleme
 
 | Download | Contents |
 | --- | --- |
-| [Textured GLB](model/Exterior.glb) | 3,816 triangles, 29 mesh nodes, five separately addressable hinges |
+| [Textured GLB](model/Exterior.glb) | 3,936 triangles, 32 mesh nodes, five separately addressable hinges |
 | [Editable Blender source](model/Haor-Raised-Deck-Home.blend) | Named structure, packed PixPal textures and front, right and top cameras |
 | [Draft checks](draft-checks.json) | Reopen, stair, roof bearing and hinge checks |
 
-The exact GLB and Blender file reopened independently. The entrance and four shutters each cleared 401 sampled forward/back poses in the authored model. All 36 sampled tread and landing positions were supported. Both gables met the roof at all 116 sampled points in the exported mesh. These are sampled tests, not a runtime collision certification.
+The exact GLB and Blender file reopened independently. The entrance and four shutters each cleared 401 sampled forward/back poses in the authored model. All 36 sampled tread and landing positions were supported. Both gables met the roof at all 116 sampled points in the exported mesh. A follow-up patch extends the stair rails to the wall on both sides of the entrance. It blocked 48 sampled lateral attempts and preserved all 308 sampled approach/return poses with the door open. Front and top geometric masks are unchanged; the right silhouette adds only the visible rails. The narrow strips beside the entrance are not modeled as walkable porch space. These are sampled model tests, not in-game collision or accessibility certification.
 
 Reference/render comparisons, the orbit and LOD zoom GIFs, game interaction and collision, LOD meshes and billboard, the 1,024-instance benchmark and independent review rounds are still open. The asset stays on this dated branch.
 
