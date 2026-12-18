@@ -1,0 +1,94 @@
+{
+  "stage": "Draft · not approved",
+  "slotUtc": "2026-12-18T02:24:00Z",
+  "lane": "heritage",
+  "pinnedMain": "aa17cbda5c00e5853623b11fc9d6ce02cb3d8fd2",
+  "format": {
+    "Blender": "4.3.2",
+    "glTF": "2.0"
+  },
+  "geometry": {
+    "dimensionsMeters": [
+      7.75,
+      4.1,
+      1.572
+    ],
+    "meshes": 29,
+    "triangles": 6166,
+    "cellsClearMeters": [
+      3.2,
+      3.2
+    ],
+    "bayWidthsMeters": [
+      0.955,
+      0.941
+    ],
+    "purpose": "Walkable fixed open-air heritage study, no movable part.",
+    "runtimeCollisionCertified": false
+  },
+  "geometrySampling": {
+    "proxyMeters": [
+      0.64,
+      0.22,
+      1.72
+    ],
+    "approachAndReturn": 2172,
+    "floorSupportRays": 2592,
+    "maxSupportHeightErrorMeters": 0.0011,
+    "positiveWallControls": 3
+  },
+  "sourceReference": {
+    "originalSha256": "1e0333324a6c0579e409606fac29fa5e5b265dfb001cb7a1f93ea7231261db70",
+    "size": [
+      2172,
+      724
+    ],
+    "pixelsPerMeter": 71.25859,
+    "maxExtentMismatchMillimeters": 31.63,
+    "rightRaisedBandDepthMismatchMillimeters": 41.17,
+    "maxTopCueErrorMillimeters": 24.8,
+    "portalObservation": "bays open to the court in plan, rear wall remains visible through the openings front-on"
+  },
+  "downloads": [
+    {
+      "path": "model/Exterior.glb",
+      "bytes": 467532,
+      "sha256": "188dac180eb5b4041f0bbffdb9e4cd881888b909d7ad5e33de01adc1661da16c"
+    },
+    {
+      "path": "model/Varendra-Roofless-Cell-Court.blend",
+      "bytes": 167025,
+      "sha256": "22c6dc8da010416fefdb074441ac14017084f62e7338a4b30d076c81cd3b8fa2"
+    },
+    {
+      "path": "references/front.png",
+      "bytes": 169715,
+      "sha256": "991ec32930363cdfdeea67ef296020c6c5b5e1a0e78c6f5a4d8fcc9ffc846057",
+      "transparentPixels": 446615
+    },
+    {
+      "path": "references/right.png",
+      "bytes": 83662,
+      "sha256": "f8d5b23096ebc5ef324cf7a64340727a93c222759cfdeb1e7c05837b187c3bb7",
+      "transparentPixels": 489579
+    },
+    {
+      "path": "references/top.png",
+      "bytes": 386278,
+      "sha256": "cf772a98264abbafe6e2d1d11c9e54e0e9f7da2563c91dba822a5b668ff1914a",
+      "transparentPixels": 355894
+    }
+  ],
+  "verified": [
+    "Three registration and cutout checks",
+    "Fresh Blender load of native source",
+    "Fresh Blender import of portable GLB",
+    "Exact PixPal base/emission in GLB; all three maps packed in native"
+  ],
+  "notVerified": [
+    "Reference framing and matched renders",
+    "Runtime interaction/collision or review gate",
+    "Orbit and LOD transition GIFs",
+    "LOD assets, billboard, 1,024-instance timed render"
+  ]
+}
