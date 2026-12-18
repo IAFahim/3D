@@ -1,0 +1,75 @@
+{
+  "status": "draft-not-approved",
+  "units": "metres",
+  "glb": {
+    "bytes": 286960,
+    "sha": "b1778551adfa4bd66f1de973367d792dde8f2c3d395335d497d37674fd0e508b",
+    "git": "c56f1701c27bd5dc02e35fffc7c442808b1d3822",
+    "nodes": 29,
+    "images": [
+      "ImphenziaPixPal_Emission",
+      "ImphenziaPixPal_BaseColor"
+    ]
+  },
+  "blend": {
+    "bytes": 162594,
+    "sha": "08c4e74b5e1ff9d01bb59810e9751279df4d5809a15c9b852071eadf5e323fd3",
+    "git": "dae00fe1deec730e2093a460f14859d96c31708b"
+  },
+  "editable": {
+    "meshes": 29,
+    "triangles": 3816,
+    "cameras": [
+      "Haor | Front",
+      "Haor | Right",
+      "Haor | Top"
+    ],
+    "packedTextureSha256": {
+      "PixPal Attributes": "30474f4b497a7bcc5f2315b432ae172ed4a714c264b6196a81b78fdb9bcefad9",
+      "PixPal BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5",
+      "PixPal Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+    },
+    "hingeAxesInGlTFCoordinates": {
+      "Entrance_Hinge_Right": [
+        0,
+        1,
+        0
+      ],
+      "Front_Shutter_1": [
+        0,
+        1,
+        0
+      ],
+      "Front_Shutter_2": [
+        0,
+        1,
+        0
+      ],
+      "Right_Shutter_1": [
+        0,
+        1,
+        0
+      ],
+      "Right_Shutter_2": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "checks": {
+    "roofSamples": 116,
+    "minimumGableRetentionInRoofM": 0.00355,
+    "minimumOuterSkinCoverM": 0.00807,
+    "walkingSurfaceSamples": 36,
+    "sampledHingePosesPerPart": 401,
+    "hits": 0
+  },
+  "notVerified": [
+    "game interaction and collision",
+    "matched render fidelity",
+    "LOD and billboard transitions",
+    "runtime benchmark",
+    "full independent review"
+  ]
+}
