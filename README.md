@@ -49,6 +49,14 @@ A scheduled run and a published building are different. This table tracks work b
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
 
+## Scale-up target: 50 additional buildings
+
+Starting December 18, 2026, use the five existing lanes to build 50 distinct, ambitious Bangladeshi assets. Count a building once, after it meets the existing performance and independent approval gates. Do not count earlier slots, drafts, recolors, exported variants, or repeat review checkpoints. Keep prior drafts and their recovery work separate.
+
+- Prioritize a genuinely multi-storey Uttara apartment and a full-size multi-level urban public building as the first new briefs. Model usable circulation and separate core interiors, not empty shells. Use locally grounded floor counts, footprints, entrances and service spaces. For rural and heritage briefs, ambition can mean a larger compound, connected spaces or a more substantial structure consistent with its setting, not making ordinary village homes implausibly tall.
+- If a reference stalls, simplify façade detail or use a clearer source while preserving the intended building scale and function. Do not replace a substantial urban brief with another tiny building. Document the full intended program before generating views; calibrate smaller details with native-resolution close-ups when needed.
+- Keep the five existing start times, one active worker slice per lane, durable dated drafts, all validation and review gates, and no merges. Continue to link real checkpoints from this README.
+
 ## Keep new builds moving
 
 - Each lane tracks ready work separately from blocked retries. After two attempts fail at the same stage without a measurable improvement, save the exact work, failed check and next distinct input or test, then park that slot. Do not spend another wake repeating the same attempt. Use the next regular scheduled slot for a distinct brief in that lane when there is capacity; prefer a simpler, well-documented building over another difficult reference set.
