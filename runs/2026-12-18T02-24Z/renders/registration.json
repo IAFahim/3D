@@ -1,0 +1,754 @@
+{
+  "status": "Registered draft comparisons only; no approval",
+  "modelCommit": "1378887fba60036be32488177f81c2764e47f825",
+  "originalRefsSha256": [
+    "991ec32930363cdfdeea67ef296020c6c5b5e1a0e78c6f5a4d8fcc9ffc846057",
+    "f8d5b23096ebc5ef324cf7a64340727a93c222759cfdeb1e7c05837b187c3bb7",
+    "cf772a98264abbafe6e2d1d11c9e54e0e9f7da2563c91dba822a5b668ff1914a"
+  ],
+  "sourceBlendSha256": "22c6dc8da010416fefdb074441ac14017084f62e7338a4b30d076c81cd3b8fa2",
+  "cameras": [
+    {
+      "view": "front",
+      "orthoScale": 10.160178184509277,
+      "projectionOrigin": [
+        362,
+        480.9130847454071
+      ],
+      "pxPerM": 71.25859350362661,
+      "oneMeterRight": [
+        433.25860023498535,
+        480.9130847454071
+      ],
+      "oneMeterUp": [
+        362,
+        409.65448451042175
+      ],
+      "worldCamera": [
+        0,
+        -14,
+        0.7860000133514404
+      ],
+      "rotationEuler": [
+        1.5707964897155762,
+        0,
+        0
+      ],
+      "lensShift": [
+        0,
+        0.08688349276781082
+      ],
+      "renderEngine": "Cycles",
+      "samples": 48
+    },
+    {
+      "view": "right",
+      "orthoScale": 10.160178184509277,
+      "projectionOrigin": [
+        363.0000021457672,
+        480.9130847454071
+      ],
+      "pxPerM": 71.25859350362661,
+      "oneMeterRight": [
+        434.25860238075256,
+        480.9130847454071
+      ],
+      "oneMeterUp": [
+        363.0000021457672,
+        409.65450608730316
+      ],
+      "worldCamera": [
+        14,
+        0,
+        0.7860000133514404
+      ],
+      "rotationEuler": [
+        1.5707963705062866,
+        0,
+        1.5707963705062866
+      ],
+      "lensShift": [
+        -0.0013811559183523059,
+        0.08688367158174515
+      ],
+      "renderEngine": "Cycles",
+      "samples": 48
+    },
+    {
+      "view": "top",
+      "orthoScale": 10.160178184509277,
+      "projectionOrigin": [
+        361.4999989271164,
+        308.000013589859
+      ],
+      "pxPerM": 71.25859350362661,
+      "oneMeterRight": [
+        432.75857758522034,
+        308.000013589859
+      ],
+      "oneMeterUp": [
+        361.4999989271164,
+        236.74141335487366
+      ],
+      "worldCamera": [
+        0,
+        0,
+        14
+      ],
+      "rotationEuler": [
+        0,
+        0,
+        0
+      ],
+      "lensShift": [
+        0.0006906077614985406,
+        -0.07458563894033432
+      ],
+      "renderEngine": "Cycles",
+      "samples": 48
+    }
+  ],
+  "sourceMaterialUnchanged": true,
+  "metrics": {
+    "front": {
+      "sourceBBox": [
+        87,
+        372,
+        637,
+        484
+      ],
+      "renderBBox": [
+        86,
+        369,
+        638,
+        487
+      ],
+      "edgeResidualMm": [
+        -14.03,
+        -42.1,
+        14.03,
+        42.1
+      ],
+      "sourceSolid": 61112,
+      "renderSolid": 65136,
+      "iou": 0.9382215671825105,
+      "missingSolid": 0,
+      "excessSolid": 4024,
+      "quantile": [
+        28.07,
+        56.13,
+        56.13,
+        59.54
+      ],
+      "sourceZero": 446615,
+      "renderZero": 457667,
+      "flatOpaqueCorners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "right": {
+      "sourceBBox": [
+        216,
+        372,
+        510,
+        484
+      ],
+      "renderBBox": [
+        217,
+        369,
+        509,
+        487
+      ],
+      "edgeResidualMm": [
+        14.03,
+        -42.1,
+        -14.03,
+        42.1
+      ],
+      "sourceSolid": 27091,
+      "renderSolid": 28800,
+      "iou": 0.9354849880527756,
+      "missingSolid": 77,
+      "excessSolid": 1786,
+      "quantile": [
+        28.07,
+        42.1,
+        42.1,
+        56.13
+      ],
+      "sourceZero": 489579,
+      "renderZero": 494544,
+      "flatOpaqueCorners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "top": {
+      "sourceBBox": [
+        85,
+        162,
+        638,
+        454
+      ],
+      "renderBBox": [
+        85,
+        162,
+        638,
+        454
+      ],
+      "edgeResidualMm": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceSolid": 160740,
+      "renderSolid": 161476,
+      "iou": 0.9954420471153608,
+      "missingSolid": 0,
+      "excessSolid": 736,
+      "quantile": [
+        14.03,
+        14.03,
+        14.03,
+        19.85
+      ],
+      "sourceZero": 355894,
+      "renderZero": 361161,
+      "flatOpaqueCorners": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "openingAndPartitionEdgeChecks": {
+    "front vertical jamb 1": {
+      "axis": "x",
+      "expectedPx": 197.17887322611168,
+      "reference": [
+        [
+          198.5,
+          36,
+          18.54
+        ],
+        [
+          186.5,
+          6.1,
+          -149.86
+        ],
+        [
+          203.5,
+          4.3,
+          88.71
+        ],
+        [
+          194.5,
+          4.1,
+          -37.59
+        ]
+      ],
+      "actual": [
+        [
+          196.5,
+          21.8,
+          -9.53
+        ],
+        [
+          200.5,
+          4.2,
+          46.61
+        ]
+      ]
+    },
+    "top cut jamb 1": {
+      "axis": "x",
+      "expectedPx": 196.67887322611168,
+      "reference": [
+        [
+          196.5,
+          44.3,
+          -2.51
+        ],
+        [
+          184.5,
+          17.7,
+          -170.91
+        ],
+        [
+          200.5,
+          12.3,
+          53.62
+        ],
+        [
+          187.5,
+          4.3,
+          -128.81
+        ]
+      ],
+      "actual": [
+        [
+          196.5,
+          15.4,
+          -2.51
+        ],
+        [
+          209.5,
+          8.9,
+          179.92
+        ]
+      ]
+    },
+    "front vertical jamb 2": {
+      "axis": "x",
+      "expectedPx": 265.23083002207505,
+      "reference": [
+        [
+          264.5,
+          49.7,
+          -10.26
+        ],
+        [
+          267.5,
+          14.4,
+          31.84
+        ],
+        [
+          275.5,
+          7.3,
+          144.11
+        ],
+        [
+          259.5,
+          5.7,
+          -80.42
+        ],
+        [
+          252.5,
+          4.9,
+          -178.66
+        ]
+      ],
+      "actual": [
+        [
+          264.5,
+          38.8,
+          -10.26
+        ]
+      ]
+    },
+    "top cut jamb 2": {
+      "axis": "x",
+      "expectedPx": 264.73083002207505,
+      "reference": [
+        [
+          265.5,
+          34.5,
+          10.79
+        ],
+        [
+          277.5,
+          8,
+          179.19
+        ],
+        [
+          268.5,
+          8,
+          52.89
+        ],
+        [
+          262.5,
+          6.2,
+          -31.31
+        ],
+        [
+          274.5,
+          5.8,
+          137.09
+        ]
+      ],
+      "actual": [
+        [
+          264.5,
+          37.6,
+          -3.24
+        ],
+        [
+          257.5,
+          6.4,
+          -101.47
+        ],
+        [
+          261.5,
+          5.3,
+          -45.34
+        ]
+      ]
+    },
+    "front vertical jamb 3": {
+      "axis": "x",
+      "expectedPx": 456.27511920529804,
+      "reference": [
+        [
+          456.5,
+          39,
+          3.16
+        ],
+        [
+          445.5,
+          10.6,
+          -151.21
+        ],
+        [
+          461.5,
+          5.4,
+          73.32
+        ],
+        [
+          452.5,
+          4.8,
+          -52.98
+        ]
+      ],
+      "actual": [
+        [
+          455.5,
+          29.8,
+          -10.88
+        ]
+      ]
+    },
+    "top cut jamb 3": {
+      "axis": "x",
+      "expectedPx": 455.77511920529804,
+      "reference": [
+        [
+          455.5,
+          39.8,
+          -3.86
+        ],
+        [
+          459.5,
+          9.6,
+          52.27
+        ],
+        [
+          449.5,
+          5.5,
+          -88.06
+        ]
+      ],
+      "actual": [
+        [
+          455.5,
+          24.1,
+          -3.86
+        ],
+        [
+          448.5,
+          19.1,
+          -102.09
+        ],
+        [
+          468.5,
+          13.3,
+          178.57
+        ],
+        [
+          460.5,
+          4.3,
+          66.31
+        ]
+      ]
+    },
+    "front vertical jamb 4": {
+      "axis": "x",
+      "expectedPx": 523.3294556922107,
+      "reference": [
+        [
+          523.5,
+          57.2,
+          2.39
+        ],
+        [
+          526.5,
+          14.9,
+          44.49
+        ],
+        [
+          533.5,
+          10.3,
+          142.73
+        ],
+        [
+          517.5,
+          5.5,
+          -81.81
+        ]
+      ],
+      "actual": [
+        [
+          522.5,
+          24.5,
+          -11.64
+        ]
+      ]
+    },
+    "top cut jamb 4": {
+      "axis": "x",
+      "expectedPx": 522.8294556922107,
+      "reference": [
+        [
+          523.5,
+          44.6,
+          9.41
+        ],
+        [
+          526.5,
+          16.1,
+          51.51
+        ],
+        [
+          531.5,
+          5.5,
+          121.68
+        ],
+        [
+          517.5,
+          5.4,
+          -74.79
+        ],
+        [
+          520.5,
+          5.4,
+          -32.69
+        ]
+      ],
+      "actual": [
+        [
+          522.5,
+          10.3,
+          -4.62
+        ],
+        [
+          535.5,
+          7,
+          177.81
+        ]
+      ]
+    },
+    "top partition west": {
+      "axis": "x",
+      "expectedPx": 345.466816461684,
+      "reference": [
+        [
+          343.5,
+          42.5,
+          -27.6
+        ],
+        [
+          346.5,
+          14.6,
+          14.5
+        ],
+        [
+          340.5,
+          10.5,
+          -69.7
+        ],
+        [
+          355.5,
+          4.9,
+          140.8
+        ],
+        [
+          352.5,
+          4.3,
+          98.7
+        ]
+      ],
+      "actual": [
+        [
+          344.5,
+          37.1,
+          -13.57
+        ]
+      ]
+    },
+    "top partition east": {
+      "axis": "x",
+      "expectedPx": 377.533183538316,
+      "reference": [
+        [
+          377.5,
+          36.5,
+          -0.47
+        ],
+        [
+          365.5,
+          18.8,
+          -168.87
+        ],
+        [
+          381.5,
+          10.3,
+          55.67
+        ],
+        [
+          368.5,
+          4.9,
+          -126.77
+        ],
+        [
+          384.5,
+          4.3,
+          97.77
+        ]
+      ],
+      "actual": [
+        [
+          376.5,
+          11.7,
+          -14.5
+        ]
+      ]
+    },
+    "top rear inner wall": {
+      "axis": "y",
+      "expectedPx": 193.9862503941974,
+      "reference": [
+        [
+          193.5,
+          42.3,
+          -6.82
+        ],
+        [
+          184.5,
+          16.6,
+          -133.12
+        ],
+        [
+          202.5,
+          14.4,
+          119.48
+        ],
+        [
+          181.5,
+          11.1,
+          -175.22
+        ],
+        [
+          199.5,
+          7.8,
+          77.38
+        ]
+      ],
+      "actual": [
+        [
+          193.5,
+          7.3,
+          -6.82
+        ],
+        [
+          198.5,
+          4.8,
+          63.34
+        ]
+      ]
+    },
+    "top front inner lip": {
+      "axis": "y",
+      "expectedPx": 422.01374960580256,
+      "reference": [
+        [
+          420.5,
+          56.2,
+          -21.24
+        ],
+        [
+          433.5,
+          21.4,
+          161.19
+        ],
+        [
+          423.5,
+          12.7,
+          20.86
+        ],
+        [
+          430.5,
+          12.1,
+          119.09
+        ],
+        [
+          417.5,
+          10.6,
+          -63.34
+        ]
+      ],
+      "actual": [
+        [
+          421.5,
+          38,
+          -7.21
+        ],
+        [
+          426.5,
+          4.4,
+          62.96
+        ]
+      ]
+    }
+  },
+  "exactMeshWitness": {
+    "rearVisibleThroughBayRays": 110,
+    "firstHitRangeY": [
+      1.5984997749328613,
+      1.6000003814697266
+    ],
+    "pierPositiveControls": 30,
+    "frontHitRangeY": [
+      -2.0515003204345703,
+      -2.049999713897705
+    ],
+    "rooflessFloorControlRays": 162,
+    "floorHitRangeZ": [
+      -4.76837158203125e-7,
+      0.0011010169982910156
+    ]
+  },
+  "renderPNG": [
+    {
+      "view": "front",
+      "bytes": 262579,
+      "sha256": "86d87c2d30e0f026c8055073aec6ecf70cbd737030034a003f2a8bd324585a34",
+      "alphaClear": 457667,
+      "sameAlpha": true,
+      "rgbMae": 39.0137
+    },
+    {
+      "view": "right",
+      "bytes": 204447,
+      "sha256": "1025bd5cf96e79f6f08c37cf2ce549495c6906993577ed5c42fb2a74638c21ad",
+      "alphaClear": 494544,
+      "sameAlpha": true,
+      "rgbMae": 23.5479
+    },
+    {
+      "view": "top",
+      "bytes": 431880,
+      "sha256": "a46d43c60aaf329f77c2dba16addb161bc4a739132ef5b5076a0a8dff508732d",
+      "alphaClear": 361161,
+      "sameAlpha": true,
+      "rgbMae": 25.8876
+    }
+  ],
+  "conditions": "Lighting corrected the reversed appearance of the two bays, at shared exposure −1.8 EV. Geometry and transparency are byte-identical between lit variants. Front and right material RGB differences did not improve; roofless wall/floor material and relief still disagree with source. This is an exact-model geometry comparison, not artist pixel match, LOD validation, benchmark or review approval.",
+  "exposureEV": -1.8
+}

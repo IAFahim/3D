@@ -12,14 +12,17 @@ An original northern Bangladeshi brick ruin study inspired by the courtyard-faci
 
 ### Original transparent references
 
-The three panels are native generated art, split from one registered sheet without rescaling or repainting. Matched model renders are still pending.
+The top row is the original generated reference art, split from one registered sheet without rescaling or repainting. The bottom row is an actual transparent render from the downloadable Blender model using the same framing and scale.
 
 | Front | Right | Top |
 | --- | --- | --- |
 | <a href="references/front.png"><img src="references/front.png" width="210" alt="Front: the two courtyard bays"></a> | <a href="references/right.png"><img src="references/right.png" width="210" alt="Right: the weathered low wall and raised rear edge"></a> | <a href="references/top.png"><img src="references/top.png" width="210" alt="Top: two open-air brick cells"></a> |
+| <a href="renders/front.png"><img src="renders/front.png" width="210" alt="front: exact-model Cycles render"></a> | <a href="renders/right.png"><img src="renders/right.png" width="210" alt="right: exact-model Cycles render"></a> | <a href="renders/top.png"><img src="renders/top.png" width="210" alt="top: exact-model Cycles render"></a> |
+
+[Comparison checks](renders/registration.json): silhouette overlap is 93.8% front, 93.6% right, and 99.5% top. The open bays and roofless floors were checked on the model. Light and brick/floor detail still differ from the reference art; this is not an appearance pass.
 
 The footprint is 7.75 × 4.10 m. Clear rooms are 3.20 m square and ground-level bays are 0.955 m and 0.941 m wide. A 0.64 × 0.22 × 1.72 m sampled player proxy cleared 2,172 entry/return poses; all 2,592 floor rays were supported. Three positive wall controls caught collisions. These are geometry checks, not target-game collision certification. No movable or detachable parts apply to this fixed ruin.
 
-Source and GLB independently reopened. The common-scale camera directions and retained placement targets are in the source. Final image framing, matched renders, orbit and LOD GIFs, LOD meshes, billboard, dedicated collision, 1,024-instance benchmark, and review rounds are not yet delivered. The asset stays on its dated branch.
+Source and GLB independently reopened. The common-scale camera directions and retained placement targets are in the source. Orbit and LOD GIFs, LOD meshes, billboard, dedicated collision, 1,024-instance benchmark, and independent review rounds are not yet delivered. The asset stays on its dated branch.
 
 Typology: [ICOMOS plan of the Paharpur monastery](https://whc.unesco.org/document/153192#page=3) and [UNESCO site description](https://whc.unesco.org/en/list/322/). No source illustration is included. Textures: [Imphenzia PixPal, CC0](https://imphenzia.com/imphenzia-pixpal).
