@@ -1,0 +1,268 @@
+{
+  "stage": "Draft · not approved",
+  "baseCheckpoint": "93aff11c0155b9f087749716d379ba4dc3bf4b6c",
+  "baseGlbSha256": "188dac180eb5b4041f0bbffdb9e4cd881888b909d7ad5e33de01adc1661da16c",
+  "lod1": {
+    "before": 6166,
+    "after": 2294,
+    "meshes": 29,
+    "bytes": 201900,
+    "sha256": "66128678352c9acc45f7e2cdf1a14797551c8b479c9de450c7e170b2c9d86e67",
+    "gitBlob": "0bcaf08c5825576916a2e9ce0afc5ca33cd6270f",
+    "images": {
+      "ImphenziaPixPal_Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165",
+      "ImphenziaPixPal_BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+    },
+    "modified": [
+      [
+        "Courtyard brick faces",
+        608,
+        216
+      ],
+      [
+        "Inner low front brick faces",
+        608,
+        216
+      ],
+      [
+        "Rear brick exterior",
+        934,
+        314
+      ],
+      [
+        "Recessed rear brick walls",
+        824,
+        280
+      ],
+      [
+        "West brick exterior",
+        370,
+        140
+      ],
+      [
+        "East brick exterior",
+        370,
+        140
+      ],
+      [
+        "Room wall brick faces",
+        1288,
+        448
+      ],
+      [
+        "Courtyard cell paving west",
+        288,
+        102
+      ],
+      [
+        "Courtyard cell paving east",
+        288,
+        102
+      ],
+      [
+        "Wear at open bay 1",
+        18,
+        6
+      ],
+      [
+        "Wear at open bay 2",
+        18,
+        6
+      ],
+      [
+        "Rear high masonry exposed fired caps",
+        120,
+        42
+      ],
+      [
+        "Courtyard masonry 1 exposed fired caps",
+        26,
+        12
+      ],
+      [
+        "Courtyard masonry 2 exposed fired caps",
+        44,
+        18
+      ],
+      [
+        "Courtyard masonry 3 exposed fired caps",
+        26,
+        12
+      ],
+      [
+        "West return exposed fired caps",
+        64,
+        32
+      ],
+      [
+        "Center partition exposed fired caps",
+        64,
+        32
+      ],
+      [
+        "East return exposed fired caps",
+        64,
+        32
+      ]
+    ],
+    "unchanged": [
+      [
+        "Ancient continuous ground pad",
+        12
+      ],
+      [
+        "Rear high masonry",
+        12
+      ],
+      [
+        "Courtyard masonry 1",
+        12
+      ],
+      [
+        "Courtyard masonry 2",
+        12
+      ],
+      [
+        "Courtyard masonry 3",
+        12
+      ],
+      [
+        "West return",
+        12
+      ],
+      [
+        "West return weathered shoulder",
+        16
+      ],
+      [
+        "Center partition",
+        12
+      ],
+      [
+        "Center partition weathered shoulder",
+        16
+      ],
+      [
+        "East return",
+        12
+      ],
+      [
+        "East return weathered shoulder",
+        16
+      ]
+    ]
+  },
+  "comparison": {
+    "counts": [
+      6166,
+      2294
+    ],
+    "onlyDetailChanged": [
+      "Courtyard brick faces",
+      "Inner low front brick faces",
+      "Rear brick exterior",
+      "Recessed rear brick walls",
+      "West brick exterior",
+      "East brick exterior",
+      "Room wall brick faces",
+      "Courtyard cell paving west",
+      "Courtyard cell paving east",
+      "Wear at open bay 1",
+      "Wear at open bay 2",
+      "Rear high masonry exposed fired caps",
+      "Courtyard masonry 1 exposed fired caps",
+      "Courtyard masonry 2 exposed fired caps",
+      "Courtyard masonry 3 exposed fired caps",
+      "West return exposed fired caps",
+      "Center partition exposed fired caps",
+      "East return exposed fired caps"
+    ],
+    "before": {
+      "playerApproximateProbes": 2172,
+      "groundSupportRays": 2592,
+      "rearVisible": 110,
+      "rearRangeY": [
+        1.5984995365142822,
+        1.6000006198883057
+      ],
+      "pierPicks": 30,
+      "pierRangeY": [
+        -2.051500082015991,
+        -2.049999952316284
+      ],
+      "rooflessFloorPicks": 162,
+      "floorRangeZ": [
+        0,
+        0.0011005401611328125
+      ]
+    },
+    "after": {
+      "playerApproximateProbes": 2172,
+      "groundSupportRays": 2592,
+      "rearVisible": 110,
+      "rearRangeY": [
+        1.598499059677124,
+        1.5985004901885986
+      ],
+      "pierPicks": 30,
+      "pierRangeY": [
+        -2.051500082015991,
+        -2.051500082015991
+      ],
+      "rooflessFloorPicks": 162,
+      "floorRangeZ": [
+        0.0010995864868164062,
+        0.0011005401611328125
+      ]
+    },
+    "orthographicBinaryFirstHit": {
+      "front": {
+        "width": 724,
+        "height": 724,
+        "foregroundBefore": 65136,
+        "foregroundAfter": 65136,
+        "added": 0,
+        "dropped": 0,
+        "ioU": 1,
+        "maxCommonFirstHitDepthDeltaMm": 1.5039443969726562,
+        "meanCommonFirstHitDepthDeltaMm": 0.025846190371755826,
+        "changedPaletteSwatchCommonPx": 19042,
+        "commonPx": 65136,
+        "maskBeforeSha256": "441b4a26fdf05e2a2e190819c3a75bc56d14254b9913a81ed28528a76302a517",
+        "maskAfterSha256": "441b4a26fdf05e2a2e190819c3a75bc56d14254b9913a81ed28528a76302a517"
+      },
+      "right": {
+        "width": 724,
+        "height": 724,
+        "foregroundBefore": 28800,
+        "foregroundAfter": 28800,
+        "added": 0,
+        "dropped": 0,
+        "ioU": 1,
+        "maxCommonFirstHitDepthDeltaMm": 1.50299072265625,
+        "meanCommonFirstHitDepthDeltaMm": 0.017932785881890193,
+        "changedPaletteSwatchCommonPx": 7791,
+        "commonPx": 28800,
+        "maskBeforeSha256": "aa9fe766bc048dd5e755d1f8a0ec386c1fad4144b15fcfee03ba36f4726f9ed7",
+        "maskAfterSha256": "aa9fe766bc048dd5e755d1f8a0ec386c1fad4144b15fcfee03ba36f4726f9ed7"
+      },
+      "top": {
+        "width": 724,
+        "height": 724,
+        "foregroundBefore": 161476,
+        "foregroundAfter": 161476,
+        "added": 0,
+        "dropped": 0,
+        "ioU": 1,
+        "maxCommonFirstHitDepthDeltaMm": 1.1043548583984375,
+        "meanCommonFirstHitDepthDeltaMm": 0.01140958905122583,
+        "changedPaletteSwatchCommonPx": 35465,
+        "commonPx": 161476,
+        "maskBeforeSha256": "af45da0ff5657e475eeb2d56dcb7662ebad265cc44c9f4b7bfe9fc3fe85cec40",
+        "maskAfterSha256": "af45da0ff5657e475eeb2d56dcb7662ebad265cc44c9f4b7bfe9fc3fe85cec40"
+      }
+    },
+    "notes": "Exact fixed cameras and pixel centers. Alpha here means first-hit binary coverage, not antialiased render output or photo approval; no timing benchmark."
+  },
+  "limitations": "No appearance equivalence, runtime LOD distance or performance claim."
+}

@@ -7,6 +7,7 @@ An original northern Bangladeshi brick ruin study inspired by the courtyard-faci
 | Download | Contents |
 | --- | --- |
 | [Textured GLB](model/Exterior.glb) | 29 mesh nodes and 6,166 triangles; open bays, recessed floors and brickwork |
+| [Simplified LOD1 GLB](model/LOD1.glb) | 2,294 triangles (62.8% fewer); optional draft, not a replacement for LOD0 |
 | [Editable Blender source](model/Varendra-Roofless-Cell-Court.blend) | Named structures, packed textures, three orthographic cameras |
 | [Draft checks](draft-checks.json) | Exact file hashes, reference measurements, and geometry tests |
 
@@ -23,6 +24,8 @@ The top row is the original generated reference art, split from one registered s
 
 The footprint is 7.75 × 4.10 m. Clear rooms are 3.20 m square and ground-level bays are 0.955 m and 0.941 m wide. A 0.64 × 0.22 × 1.72 m sampled player proxy cleared 2,172 entry/return poses; all 2,592 floor rays were supported. Three positive wall controls caught collisions. These are geometry checks, not target-game collision certification. No movable or detachable parts apply to this fixed ruin.
 
-Source and GLB independently reopened. The common-scale camera directions and retained placement targets are in the source. Orbit and LOD GIFs, LOD meshes, billboard, dedicated collision, 1,024-instance benchmark, and independent review rounds are not yet delivered. The asset stays on its dated branch.
+[LOD1 checks](model/LOD1-checks.json): all three fixed-view binary silhouettes match LOD0 exactly, and all sampled entry and floor controls pass. Brick and paving swatches differ; switching distance and rendered appearance are unverified. No frame-time result.
+
+Source and GLB independently reopened. The common-scale camera directions and retained placement targets are in the source. Orbit and LOD GIFs, additional LODs, billboard, dedicated collision, 1,024-instance benchmark, and independent review rounds are not yet delivered. The asset stays on its dated branch.
 
 Typology: [ICOMOS plan of the Paharpur monastery](https://whc.unesco.org/document/153192#page=3) and [UNESCO site description](https://whc.unesco.org/en/list/322/). No source illustration is included. Textures: [Imphenzia PixPal, CC0](https://imphenzia.com/imphenzia-pixpal).
