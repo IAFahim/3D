@@ -60,6 +60,7 @@ A scheduled run and a published building are different. This table tracks work b
 | Dec 19, 06:12 | Modern homes | Reference hold · Bijoynagar Maisonette Mews | The measured guide covers 12 homes around a sheltered court. The second front reference reopened the stair gaps, but an edge still misses by 421 mm (100 mm limit), and solid surfaces fail the opacity check. No model started. |
 
 Update a row when the stage, blocker, or next action changes. Keep its original slot while resuming. Remove it when the first reviewed checkpoint is linked below. Do not create empty branches to count scheduled runs.
+| Dec 19, 21:36 | Rural infrastructure | Barind Canal Pump & Logbook Station · reference needs work | The three geometry guides and dry walking routes are verified. The first generated front reference failed canvas, opacity and margin checks. Retry with a differently framed guide; no textured model yet. |
 
 ## Scale-up target: 50 additional buildings
 
