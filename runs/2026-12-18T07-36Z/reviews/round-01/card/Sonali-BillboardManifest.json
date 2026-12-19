@@ -1,0 +1,1500 @@
+{
+  "scope": "Prototype; manual use only until a consumer verifies both directions and movement. Never used for collisions or interactables. Fallback to exact LOD2 for untested angles and work.",
+  "sourceModelSHA": "ed23857551a67a0dce68cd51462067da347e509141dbff7c743e2c4f5ab2cc0d",
+  "tiles": {
+    "az000": {
+      "name": "az000",
+      "sha256": "4c3411548234fdefb122facbb88490d53ace5548d9bf9be6ff104309fcb2b5ed",
+      "bytes": 69605,
+      "azimuth": 0,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az000",
+      "role": "tile",
+      "viewToCamera": [
+        0.0,
+        -0.9396926164627075,
+        0.3420201539993286
+      ],
+      "screenX": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "screenY": [
+        0.0,
+        0.3420201539993286,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "tileOriginPX": [
+        0,
+        0
+      ]
+    },
+    "az045": {
+      "name": "az045",
+      "sha256": "1ba15d65608be64ad09fd63f748bed9751b743d26257bc725f3d77f51499305c",
+      "bytes": 77100,
+      "azimuth": 45,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az045",
+      "role": "tile",
+      "viewToCamera": [
+        0.6644630432128906,
+        -0.6644630432128906,
+        0.3420201539993286
+      ],
+      "screenX": [
+        0.7071067690849304,
+        0.7071067690849304,
+        -0.0
+      ],
+      "screenY": [
+        -0.2418447732925415,
+        0.2418447732925415,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "tileOriginPX": [
+        256,
+        0
+      ]
+    },
+    "az090": {
+      "name": "az090",
+      "sha256": "1288353754b051075f74ef8b8c91c640fef9d0e1744aac0743eda63d26893e56",
+      "bytes": 66501,
+      "azimuth": 90,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az090",
+      "role": "tile",
+      "viewToCamera": [
+        0.9396926164627075,
+        -5.753957676425016e-17,
+        0.3420201539993286
+      ],
+      "screenX": [
+        6.123233601181349e-17,
+        1.0,
+        -0.0
+      ],
+      "screenY": [
+        -0.3420201539993286,
+        2.0942692751876788e-17,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.5,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "tileOriginPX": [
+        512,
+        0
+      ]
+    },
+    "az135": {
+      "name": "az135",
+      "sha256": "d5020587f25e17666cd6262104bcdb228a97c3a4db8c09f5359c9c79df2a6d21",
+      "bytes": 69702,
+      "azimuth": 135,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az135",
+      "role": "tile",
+      "viewToCamera": [
+        0.6644630432128906,
+        0.6644630432128906,
+        0.3420201539993286
+      ],
+      "screenX": [
+        -0.7071067690849304,
+        0.7071067690849304,
+        0.0
+      ],
+      "screenY": [
+        -0.2418447732925415,
+        -0.2418447732925415,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.75,
+        0.0,
+        1.0,
+        0.25
+      ],
+      "tileOriginPX": [
+        768,
+        0
+      ]
+    },
+    "az180": {
+      "name": "az180",
+      "sha256": "0b2ac0dd4da4350f226cdcb89c3706d6dee122df347d45ea571467ec694b5022",
+      "bytes": 57911,
+      "azimuth": 180,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az180",
+      "role": "tile",
+      "viewToCamera": [
+        1.1507915352850032e-16,
+        0.9396926164627075,
+        0.3420201539993286
+      ],
+      "screenX": [
+        -1.0,
+        1.2246467202362698e-16,
+        0.0
+      ],
+      "screenY": [
+        -4.1885385503753577e-17,
+        -0.3420201539993286,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "tileOriginPX": [
+        0,
+        256
+      ]
+    },
+    "az225": {
+      "name": "az225",
+      "sha256": "ba51300cf38cc3fb272153f0ffb4dce8f3b9bdfefaeb546788b01af5e542c1fd",
+      "bytes": 68967,
+      "azimuth": 225,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az225",
+      "role": "tile",
+      "viewToCamera": [
+        -0.6644630432128906,
+        0.6644630432128906,
+        0.3420201539993286
+      ],
+      "screenX": [
+        -0.7071067690849304,
+        -0.7071067690849304,
+        0.0
+      ],
+      "screenY": [
+        0.2418447732925415,
+        -0.2418447732925415,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.25,
+        0.25,
+        0.5,
+        0.5
+      ],
+      "tileOriginPX": [
+        256,
+        256
+      ]
+    },
+    "az270": {
+      "name": "az270",
+      "sha256": "d3e7822637a19d32008a53e66587d4140fa8bac1e3b70ed413a6bf9afd7f2f83",
+      "bytes": 65218,
+      "azimuth": 270,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az270",
+      "role": "tile",
+      "viewToCamera": [
+        -0.9396926164627075,
+        1.7261873691019539e-16,
+        0.3420201539993286
+      ],
+      "screenX": [
+        -1.8369701465288538e-16,
+        -1.0,
+        0.0
+      ],
+      "screenY": [
+        0.3420201539993286,
+        -6.282807990999159e-17,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.5,
+        0.25,
+        0.75,
+        0.5
+      ],
+      "tileOriginPX": [
+        512,
+        256
+      ]
+    },
+    "az315": {
+      "name": "az315",
+      "sha256": "c8ac3982025801cb1bbd43c069d64c58567b7aa738b4ee6061dc2b5fa1568c19",
+      "bytes": 76022,
+      "azimuth": 315,
+      "elevation": 20,
+      "overheadFrame": false,
+      "compareTo": "az315",
+      "role": "tile",
+      "viewToCamera": [
+        -0.6644630432128906,
+        -0.6644630432128906,
+        0.3420201539993286
+      ],
+      "screenX": [
+        0.7071067690849304,
+        -0.7071067690849304,
+        0.0
+      ],
+      "screenY": [
+        0.2418447732925415,
+        0.2418447732925415,
+        0.9396926164627075
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.75,
+        0.25,
+        1.0,
+        0.5
+      ],
+      "tileOriginPX": [
+        768,
+        256
+      ]
+    },
+    "top": {
+      "name": "top",
+      "sha256": "7345a8515a5ceec99fd5e90a633ebb2fdcf0d0f3481897db2e62fc14d1bd9347",
+      "bytes": 67165,
+      "azimuth": 0,
+      "elevation": 90,
+      "overheadFrame": true,
+      "compareTo": "top",
+      "role": "tile",
+      "viewToCamera": [
+        0.0,
+        -6.123234262925839e-17,
+        1.0
+      ],
+      "screenX": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "screenY": [
+        0.0,
+        1.0,
+        6.123234262925839e-17
+      ],
+      "uv_rect_u0v0u1v1": [
+        0.0,
+        0.5,
+        0.25,
+        0.75
+      ],
+      "tileOriginPX": [
+        0,
+        512
+      ]
+    }
+  },
+  "cameraDomain": {
+    "ring": {
+      "sourceElevation": 20,
+      "nominalAnglesStep": 45,
+      "up": "projected world Z"
+    },
+    "top": {
+      "sourceElevation": 90,
+      "up": "projected world Y"
+    },
+    "grid": "Azimuth 0=front world -Y; 90=right +X. Vertically up and locally front facing card with anchors specified; keep ortho alignment."
+  },
+  "worldCenterBlenderXyz": [
+    3.299999952316284,
+    1.8600000143051147,
+    1.8424999713897705
+  ],
+  "worldCenterGltfXyz": [
+    3.299999952316284,
+    1.8424999713897705,
+    -1.8600000143051147
+  ],
+  "quadWidthHeightM": [
+    11.7,
+    11.7
+  ],
+  "nonOccludingFallback": false,
+  "disableAutoSwitch": true,
+  "tests": {
+    "az000": {
+      "role": "tile",
+      "tile": "az000",
+      "azimuth": 0,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az000-low": {
+      "role": "offset",
+      "tile": "az000",
+      "azimuth": -2,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9782813975448537,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9566473988439307,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 4.255469755469756,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9727336285248194,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.9618866126727013,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 6.1673854016930205,
+          "pass": true
+        }
+      }
+    },
+    "az000-high": {
+      "role": "offset",
+      "tile": "az000",
+      "azimuth": 2,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9637546468401487,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 0.9932627526467758,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 3.965605914496946,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9648482081716503,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.9722548789090054,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.776437189496097,
+          "pass": true
+        }
+      }
+    },
+    "az045": {
+      "role": "tile",
+      "tile": "az045",
+      "azimuth": 45,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az045-low": {
+      "role": "offset",
+      "tile": "az045",
+      "azimuth": 43,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9801901743264659,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9749582637729549,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.971436270547023,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.976781107362572,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.9746938775510204,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 6.898686170933225,
+          "pass": true
+        }
+      }
+    },
+    "az045-high": {
+      "role": "offset",
+      "tile": "az045",
+      "azimuth": 47,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9743589743589743,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9654605263157895,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.975279106858054,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9782523510971787,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9742610094510356,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 6.887642699779692,
+          "pass": true
+        }
+      }
+    },
+    "az090": {
+      "role": "tile",
+      "tile": "az090",
+      "azimuth": 90,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az090-low": {
+      "role": "offset",
+      "tile": "az090",
+      "azimuth": 88,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9604051565377533,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9699029126213592,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.735698306168104,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9645227740901808,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "224": {
+            "iou": 0.9586776859504132,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 7.14578389495333,
+          "pass": true
+        }
+      }
+    },
+    "az090-high": {
+      "role": "offset",
+      "tile": "az090",
+      "azimuth": 92,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.957350272232305,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9723809523809523,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.554186413902054,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9595505617977528,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9651000465332713,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 7.381967213114754,
+          "pass": true
+        }
+      }
+    },
+    "az135": {
+      "role": "tile",
+      "tile": "az135",
+      "azimuth": 135,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az135-low": {
+      "role": "offset",
+      "tile": "az135",
+      "azimuth": 133,
+      "elevation": 19,
+      "all": false,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9808013355592654,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9698848538529672,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.704113475177305,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.976807354784789,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9786315562270667,
+            "tileToMeshPX": 2.23606797749979,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 6.009839572192513,
+          "pass": false
+        }
+      }
+    },
+    "az135-high": {
+      "role": "offset",
+      "tile": "az135",
+      "azimuth": 137,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.977796052631579,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9790940766550522,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.489767311466218,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9838442419221209,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9775090176108636,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.936491228070175,
+          "pass": true
+        }
+      }
+    },
+    "az180": {
+      "role": "tile",
+      "tile": "az180",
+      "azimuth": 180,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az180-low": {
+      "role": "offset",
+      "tile": "az180",
+      "azimuth": 178,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9604863221884499,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9934924078091106,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 4.890295358649789,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9551904406273338,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.973142112125163,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 5.9499609069585615,
+          "pass": true
+        }
+      }
+    },
+    "az180-high": {
+      "role": "offset",
+      "tile": "az180",
+      "azimuth": 182,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9364613880742912,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 0.960167714884696,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 4.601948503827418,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9753330044400592,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.9534059255507723,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 5.830382734783342,
+          "pass": true
+        }
+      }
+    },
+    "az225": {
+      "role": "tile",
+      "tile": "az225",
+      "azimuth": 225,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az225-low": {
+      "role": "offset",
+      "tile": "az225",
+      "azimuth": 223,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9807531380753138,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9761061946902655,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.133390216154721,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9718339244731901,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "224": {
+            "iou": 0.9715701055352143,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 5.474309431801918,
+          "pass": true
+        }
+      }
+    },
+    "az225-high": {
+      "role": "offset",
+      "tile": "az225",
+      "azimuth": 227,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.967400162999185,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9608355091383812,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.054198258916035,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9741432382515904,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9736674453174772,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.339863773611404,
+          "pass": true
+        }
+      }
+    },
+    "az270": {
+      "role": "tile",
+      "tile": "az270",
+      "azimuth": 270,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az270-low": {
+      "role": "offset",
+      "tile": "az270",
+      "azimuth": 268,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9619666048237476,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9602327837051406,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 4.607843137254902,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.963142133149044,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.9587482219061166,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 2.0
+          },
+          "sharedRGBMAE": 6.405405405405405,
+          "pass": true
+        }
+      }
+    },
+    "az270-high": {
+      "role": "offset",
+      "tile": "az270",
+      "azimuth": 272,
+      "elevation": 21,
+      "all": false,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9461883408071748,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 0.9696106362773029,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 4.501421800947868,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9526996876394467,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.954398894518655,
+            "tileToMeshPX": 2.23606797749979,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.634816549570648,
+          "pass": false
+        }
+      }
+    },
+    "az315": {
+      "role": "tile",
+      "tile": "az315",
+      "azimuth": 315,
+      "elevation": 20,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "az315-low": {
+      "role": "offset",
+      "tile": "az315",
+      "azimuth": 313,
+      "elevation": 19,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9833465503568596,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9706375838926175,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.201075268817204,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9818977521384523,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.979136837799141,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 5.951985413290114,
+          "pass": true
+        }
+      }
+    },
+    "az315-high": {
+      "role": "offset",
+      "tile": "az315",
+      "azimuth": 317,
+      "elevation": 21,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9835294117647059,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9801488833746899,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 5.311536416799575,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9773127322511246,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9804474904253174,
+            "tileToMeshPX": 1.4142135623730951,
+            "meshToTilePX": 1.4142135623730951
+          },
+          "sharedRGBMAE": 5.965579347608565,
+          "pass": true
+        }
+      }
+    },
+    "top": {
+      "role": "tile",
+      "tile": "top",
+      "azimuth": 0,
+      "elevation": 90,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.0,
+          "pass": true
+        }
+      }
+    },
+    "top-000": {
+      "role": "offset",
+      "tile": "top",
+      "azimuth": 0,
+      "elevation": 88,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9715909090909091,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.4668615984405458,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.999474513925381,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9799426934097422,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.9400046734431593,
+          "pass": true
+        }
+      }
+    },
+    "top-090": {
+      "role": "offset",
+      "tile": "top",
+      "azimuth": 90,
+      "elevation": 88,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9841726618705036,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 0.9970760233918129,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 0.6269493177387915,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9869337979094077,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9842676311030741,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 0.9695204471903501,
+          "pass": true
+        }
+      }
+    },
+    "top-180": {
+      "role": "offset",
+      "tile": "top",
+      "azimuth": 180,
+      "elevation": 88,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9750534568781183,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 1.0,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.672514619883041,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9865101611772951,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9863013698630136,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "sharedRGBMAE": 0.7048481619605754,
+          "pass": true
+        }
+      }
+    },
+    "top-270": {
+      "role": "offset",
+      "tile": "top",
+      "azimuth": 270,
+      "elevation": 88,
+      "all": true,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9827586206896551,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 0.0
+          },
+          "224": {
+            "iou": 0.9970760233918129,
+            "tileToMeshPX": 0.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 0.7521929824561403,
+          "pass": true
+        },
+        "128": {
+          "128": {
+            "iou": 0.9872800139397108,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9851664254703328,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 1.0566537239675255,
+          "pass": true
+        }
+      }
+    },
+    "reject-az045-med": {
+      "role": "negative",
+      "tile": "az045",
+      "azimuth": 67.5,
+      "elevation": 20,
+      "all": false,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.8301043219076006,
+            "tileToMeshPX": 2.8284271247461903,
+            "meshToTilePX": 4.242640687119285
+          },
+          "224": {
+            "iou": 0.8343898573692552,
+            "tileToMeshPX": 2.8284271247461903,
+            "meshToTilePX": 4.0
+          },
+          "sharedRGBMAE": 20.631358467983244,
+          "pass": false
+        },
+        "128": {
+          "128": {
+            "iou": 0.8352676900037439,
+            "tileToMeshPX": 5.385164807134504,
+            "meshToTilePX": 7.810249675906654
+          },
+          "224": {
+            "iou": 0.8343605546995377,
+            "tileToMeshPX": 5.385164807134504,
+            "meshToTilePX": 7.810249675906654
+          },
+          "sharedRGBMAE": 21.276184072912,
+          "pass": false
+        }
+      }
+    },
+    "reject-top-shallow": {
+      "role": "negative",
+      "tile": "top",
+      "azimuth": 90,
+      "elevation": 80,
+      "all": false,
+      "at": {
+        "64": {
+          "128": {
+            "iou": 0.9421088904203997,
+            "tileToMeshPX": 2.0,
+            "meshToTilePX": 1.0
+          },
+          "224": {
+            "iou": 0.9519498607242339,
+            "tileToMeshPX": 1.0,
+            "meshToTilePX": 1.0
+          },
+          "sharedRGBMAE": 2.2804194099000243,
+          "pass": false
+        },
+        "128": {
+          "128": {
+            "iou": 0.956062384705685,
+            "tileToMeshPX": 3.1622776601683795,
+            "meshToTilePX": 2.0
+          },
+          "224": {
+            "iou": 0.9497915218902016,
+            "tileToMeshPX": 3.0,
+            "meshToTilePX": 2.0
+          },
+          "sharedRGBMAE": 2.696719873706367,
+          "pass": false
+        }
+      }
+    }
+  },
+  "atlasSha256": "db6ffb02e0b66bf1b10b0e386e4404fbcf910ee45ac55fd5d4621f4990777a8b",
+  "staticGlbSha256": "5968134255e8dcd9bff56566e16de62f997bfa6660e934bf30b24ed529101698"
+}

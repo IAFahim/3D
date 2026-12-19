@@ -1,0 +1,1165 @@
+{
+  "sourceNative": "b31b91bc9d32d03c5c647e9278c72b5f8927b40dbaa9ac34c46b0d62e183a2f0",
+  "sourceGLB": "9586ac86aaa1cdd024033561f9fab120cbf1af8e730ba8a19b7277642744cbd4",
+  "sourceReviewZip": "0698a6459e6a1f31598d7ab4a85e831a1b5b744d4d25f9c14c8781861f583e1f",
+  "units": "m",
+  "authorAxes": "Blender X width, Y inward and Z up; glTF conversion (X,Z,-Y)",
+  "runtimeBinding": "Consumer opt-in: collider by collision_id, matches visual_node; apply same signed angle about the serialized local origin in each coordinate convention. Native proxy is wire-display only, GLB has no gameplay/collider extension. Consume as physics layer, not visible mesh. Detached disables matching component only; reset restores exact closed transform and same component. No permission to remove structural parts.",
+  "simplification": "Exclude only fine protruding roof ribs; merge vertically adjoining wall co-prisms with identical horizontal footprint with zero union change; preserve solid continuous top roof, ridge, gable, plinth and posts; preserve all door/window parts and opening voids.",
+  "omittedDecorativeMesh": [
+    [
+      "Parallel metal ribs 0",
+      576
+    ],
+    [
+      "Parallel metal ribs 1",
+      576
+    ]
+  ],
+  "mapping": {
+    "S00": {
+      "id": "S00",
+      "sourceVisualNode": "Canopy bearing post",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.23,
+          0.33,
+          -1.33,
+          -1.23,
+          0.0,
+          2.724
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.23,
+        0.33,
+        -1.33,
+        -1.23,
+        0.0,
+        2.724
+      ]
+    },
+    "S01": {
+      "id": "S01",
+      "sourceVisualNode": "Canopy bearing post.001",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          6.27,
+          6.37,
+          -1.33,
+          -1.23,
+          0.0,
+          2.724
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        6.27,
+        6.37,
+        -1.33,
+        -1.23,
+        0.0,
+        2.724
+      ]
+    },
+    "S02": {
+      "id": "S02",
+      "sourceVisualNode": "Continuous roof plane 0",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.22,
+          6.82,
+          -1.5,
+          2.5,
+          2.585,
+          3.75
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.22,
+        6.82,
+        -1.5,
+        2.5,
+        2.585,
+        3.75
+      ]
+    },
+    "S03": {
+      "id": "S03",
+      "sourceVisualNode": "Continuous roof plane 1",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.22,
+          6.82,
+          2.5,
+          5.22,
+          2.935,
+          3.75
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.22,
+        6.82,
+        2.5,
+        5.22,
+        2.935,
+        3.75
+      ]
+    },
+    "S04": {
+      "id": "S04",
+      "sourceVisualNode": "D1 jamb and header, no threshold",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          2.72,
+          2.742,
+          0.0,
+          0.18,
+          0.0,
+          2.2
+        ],
+        [
+          3.845,
+          3.88,
+          0.0,
+          0.18,
+          0.0,
+          2.2
+        ],
+        [
+          2.742,
+          3.845,
+          0.0,
+          0.18,
+          2.174,
+          2.2
+        ]
+      ],
+      "pieces": 3,
+      "localBounds": [
+        2.72,
+        3.88,
+        0.0,
+        0.18,
+        0.0,
+        2.2
+      ]
+    },
+    "D1": {
+      "id": "D1",
+      "sourceVisualNode": "D1 leaf | Z hinge inward",
+      "originMeters": [
+        3.8389999866485596,
+        0.20100000500679016,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -1.097,
+          0.0,
+          -0.016,
+          0.021,
+          0.008,
+          2.171
+        ],
+        [
+          -1.037,
+          -0.979,
+          -0.023,
+          0.025,
+          0.96,
+          1.02
+        ]
+      ],
+      "pieces": 2,
+      "localBounds": [
+        -1.097,
+        0.0,
+        -0.023,
+        0.025,
+        0.008,
+        2.171
+      ],
+      "axisBlender": "Z",
+      "axisGLTF": [
+        0,
+        1,
+        0
+      ],
+      "closedDegrees": 0.0,
+      "fullDegrees": -95.0,
+      "detachable": true
+    },
+    "S06": {
+      "id": "S06",
+      "sourceVisualNode": "Flush continuous entry slab",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.07,
+          6.67,
+          -1.45,
+          5.04,
+          -0.078,
+          0.0
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.07,
+        6.67,
+        -1.45,
+        5.04,
+        -0.078,
+        0.0
+      ]
+    },
+    "S07": {
+      "id": "S07",
+      "sourceVisualNode": "Front wall, three real rough openings",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          0.78,
+          0.0,
+          0.18,
+          0.0,
+          0.23
+        ],
+        [
+          0.0,
+          0.78,
+          0.0,
+          0.18,
+          0.23,
+          3.045
+        ],
+        [
+          0.78,
+          2.33,
+          0.0,
+          0.18,
+          0.0,
+          0.23
+        ],
+        [
+          0.78,
+          2.33,
+          0.0,
+          0.18,
+          0.23,
+          1.04
+        ],
+        [
+          0.78,
+          2.33,
+          0.0,
+          0.18,
+          2.16,
+          3.045
+        ],
+        [
+          2.33,
+          2.72,
+          0.0,
+          0.18,
+          0.0,
+          0.23
+        ],
+        [
+          2.33,
+          2.72,
+          0.0,
+          0.18,
+          0.23,
+          3.045
+        ],
+        [
+          2.72,
+          3.88,
+          0.0,
+          0.18,
+          2.2,
+          3.045
+        ],
+        [
+          3.88,
+          4.27,
+          0.0,
+          0.18,
+          0.0,
+          0.23
+        ],
+        [
+          3.88,
+          4.27,
+          0.0,
+          0.18,
+          0.23,
+          3.045
+        ],
+        [
+          4.27,
+          5.82,
+          0.0,
+          0.18,
+          0.0,
+          0.23
+        ],
+        [
+          4.27,
+          5.82,
+          0.0,
+          0.18,
+          0.23,
+          1.04
+        ],
+        [
+          4.27,
+          5.82,
+          0.0,
+          0.18,
+          2.16,
+          3.045
+        ],
+        [
+          5.82,
+          6.6,
+          0.0,
+          0.18,
+          0.0,
+          0.23
+        ],
+        [
+          5.82,
+          6.6,
+          0.0,
+          0.18,
+          0.23,
+          3.045
+        ]
+      ],
+      "pieces": 9,
+      "localBounds": [
+        0.0,
+        6.6,
+        0.0,
+        0.18,
+        0.0,
+        3.045
+      ]
+    },
+    "S08": {
+      "id": "S08",
+      "sourceVisualNode": "Gable end front rake infill",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          0.18,
+          0.0,
+          2.5,
+          2.985,
+          3.697
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.0,
+        0.18,
+        0.0,
+        2.5,
+        2.985,
+        3.697
+      ]
+    },
+    "S09": {
+      "id": "S09",
+      "sourceVisualNode": "Gable end front rake infill.001",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          6.42,
+          6.6,
+          0.0,
+          2.5,
+          2.985,
+          3.697
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        6.42,
+        6.6,
+        0.0,
+        2.5,
+        2.985,
+        3.697
+      ]
+    },
+    "S10": {
+      "id": "S10",
+      "sourceVisualNode": "Gable end rear rake infill",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          0.18,
+          2.5,
+          5.0,
+          2.985,
+          3.697
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.0,
+        0.18,
+        2.5,
+        5.0,
+        2.985,
+        3.697
+      ]
+    },
+    "S11": {
+      "id": "S11",
+      "sourceVisualNode": "Gable end rear rake infill.001",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          6.42,
+          6.6,
+          2.5,
+          5.0,
+          2.985,
+          3.697
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        6.42,
+        6.6,
+        2.5,
+        5.0,
+        2.985,
+        3.697
+      ]
+    },
+    "S12": {
+      "id": "S12",
+      "sourceVisualNode": "Left blank side wall",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          0.18,
+          0.0,
+          5.0,
+          0.0,
+          0.23
+        ],
+        [
+          0.0,
+          0.18,
+          0.0,
+          5.0,
+          0.23,
+          2.99
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.0,
+        0.18,
+        0.0,
+        5.0,
+        0.0,
+        2.99
+      ]
+    },
+    "S13": {
+      "id": "S13",
+      "sourceVisualNode": "Rear solid wall",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          6.6,
+          4.82,
+          5.0,
+          0.0,
+          0.23
+        ],
+        [
+          0.0,
+          6.6,
+          4.82,
+          5.0,
+          0.23,
+          3.014
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.0,
+        6.6,
+        4.82,
+        5.0,
+        0.0,
+        3.014
+      ]
+    },
+    "S14": {
+      "id": "S14",
+      "sourceVisualNode": "Ridge closure",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.222,
+          6.822,
+          2.47,
+          2.53,
+          3.728,
+          3.756
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.222,
+        6.822,
+        2.47,
+        2.53,
+        3.728,
+        3.756
+      ]
+    },
+    "S15": {
+      "id": "S15",
+      "sourceVisualNode": "Right wall, independent daylight sash cut",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          6.42,
+          6.6,
+          0.0,
+          2.47,
+          0.0,
+          0.23
+        ],
+        [
+          6.42,
+          6.6,
+          0.0,
+          2.47,
+          0.23,
+          2.99
+        ],
+        [
+          6.42,
+          6.6,
+          2.47,
+          4.02,
+          0.0,
+          0.23
+        ],
+        [
+          6.42,
+          6.6,
+          2.47,
+          4.02,
+          0.23,
+          1.06
+        ],
+        [
+          6.42,
+          6.6,
+          2.47,
+          4.02,
+          2.18,
+          2.99
+        ],
+        [
+          6.42,
+          6.6,
+          4.02,
+          5.0,
+          0.0,
+          0.23
+        ],
+        [
+          6.42,
+          6.6,
+          4.02,
+          5.0,
+          0.23,
+          2.99
+        ]
+      ],
+      "pieces": 4,
+      "localBounds": [
+        6.42,
+        6.6,
+        0.0,
+        5.0,
+        0.0,
+        2.99
+      ]
+    },
+    "S16": {
+      "id": "S16",
+      "sourceVisualNode": "W1 jamb and sill",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.78,
+          2.33,
+          0.0,
+          0.18,
+          1.04,
+          1.085
+        ],
+        [
+          0.78,
+          2.33,
+          0.0,
+          0.18,
+          2.12,
+          2.16
+        ],
+        [
+          0.78,
+          0.812,
+          0.0,
+          0.18,
+          1.085,
+          2.12
+        ],
+        [
+          2.298,
+          2.33,
+          0.0,
+          0.18,
+          1.085,
+          2.12
+        ]
+      ],
+      "pieces": 4,
+      "localBounds": [
+        0.78,
+        2.33,
+        0.0,
+        0.18,
+        1.04,
+        2.16
+      ]
+    },
+    "W1A": {
+      "id": "W1A",
+      "sourceVisualNode": "W1A detachable side-hung shutter",
+      "originMeters": [
+        0.8149999976158142,
+        0.20000000298023224,
+        1.0880000591278076
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          0.737,
+          -0.015,
+          0.013,
+          0.0,
+          1.028
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.0,
+        0.737,
+        -0.015,
+        0.013,
+        0.0,
+        1.028
+      ],
+      "axisBlender": "Z",
+      "axisGLTF": [
+        0,
+        1,
+        0
+      ],
+      "closedDegrees": 0.0,
+      "fullDegrees": 85.0,
+      "detachable": true
+    },
+    "W1B": {
+      "id": "W1B",
+      "sourceVisualNode": "W1B detachable side-hung shutter",
+      "originMeters": [
+        2.2960000038146973,
+        0.20000000298023224,
+        1.0880000591278076
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.738,
+          0.0,
+          -0.015,
+          0.013,
+          0.0,
+          1.028
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.738,
+        0.0,
+        -0.015,
+        0.013,
+        0.0,
+        1.028
+      ],
+      "axisBlender": "Z",
+      "axisGLTF": [
+        0,
+        1,
+        0
+      ],
+      "closedDegrees": 0.0,
+      "fullDegrees": -85.0,
+      "detachable": true
+    },
+    "S19": {
+      "id": "S19",
+      "sourceVisualNode": "W2 jamb and sill",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          4.27,
+          5.82,
+          0.0,
+          0.18,
+          1.04,
+          1.085
+        ],
+        [
+          4.27,
+          5.82,
+          0.0,
+          0.18,
+          2.12,
+          2.16
+        ],
+        [
+          4.27,
+          4.302,
+          0.0,
+          0.18,
+          1.085,
+          2.12
+        ],
+        [
+          5.788,
+          5.82,
+          0.0,
+          0.18,
+          1.085,
+          2.12
+        ]
+      ],
+      "pieces": 4,
+      "localBounds": [
+        4.27,
+        5.82,
+        0.0,
+        0.18,
+        1.04,
+        2.16
+      ]
+    },
+    "W2A": {
+      "id": "W2A",
+      "sourceVisualNode": "W2A detachable side-hung shutter",
+      "originMeters": [
+        4.304999828338623,
+        0.20000000298023224,
+        1.0880000591278076
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          0.0,
+          0.737,
+          -0.015,
+          0.013,
+          0.0,
+          1.028
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        0.0,
+        0.737,
+        -0.015,
+        0.013,
+        0.0,
+        1.028
+      ],
+      "axisBlender": "Z",
+      "axisGLTF": [
+        0,
+        1,
+        0
+      ],
+      "closedDegrees": 0.0,
+      "fullDegrees": 85.0,
+      "detachable": true
+    },
+    "W2B": {
+      "id": "W2B",
+      "sourceVisualNode": "W2B detachable side-hung shutter",
+      "originMeters": [
+        5.785999774932861,
+        0.20000000298023224,
+        1.0880000591278076
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.738,
+          0.0,
+          -0.015,
+          0.013,
+          0.0,
+          1.028
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.738,
+        0.0,
+        -0.015,
+        0.013,
+        0.0,
+        1.028
+      ],
+      "axisBlender": "Z",
+      "axisGLTF": [
+        0,
+        1,
+        0
+      ],
+      "closedDegrees": 0.0,
+      "fullDegrees": -85.0,
+      "detachable": true
+    },
+    "W3": {
+      "id": "W3",
+      "sourceVisualNode": "W3 detachable top-hung daylight sash",
+      "originMeters": [
+        6.61899995803833,
+        0.0,
+        2.125
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          -0.017,
+          0.013,
+          2.507,
+          3.983,
+          -1.02,
+          0.0
+        ]
+      ],
+      "pieces": 1,
+      "localBounds": [
+        -0.017,
+        0.013,
+        2.507,
+        3.983,
+        -1.02,
+        0.0
+      ],
+      "axisBlender": "Y",
+      "axisGLTF": [
+        0,
+        0,
+        -1
+      ],
+      "closedDegrees": 0.0,
+      "fullDegrees": -32.0,
+      "detachable": true
+    },
+    "S23": {
+      "id": "S23",
+      "sourceVisualNode": "W3 side window frame",
+      "originMeters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closedQuaternionWXYZ": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "originalLocalCompBounds": [
+        [
+          6.42,
+          6.6,
+          2.47,
+          4.02,
+          1.06,
+          1.1
+        ],
+        [
+          6.42,
+          6.6,
+          2.47,
+          4.02,
+          2.13,
+          2.18
+        ],
+        [
+          6.42,
+          6.6,
+          2.47,
+          2.505,
+          1.1,
+          2.13
+        ],
+        [
+          6.42,
+          6.6,
+          3.985,
+          4.02,
+          1.1,
+          2.13
+        ]
+      ],
+      "pieces": 4,
+      "localBounds": [
+        6.42,
+        6.6,
+        2.47,
+        4.02,
+        1.06,
+        2.18
+      ]
+    }
+  },
+  "proxyNative": "9c04193b5da43abf8882bf74b85179a8527cc72ebb1819c64eb77ef381600dae",
+  "proxyGLB": "7b6747c3e4ac9fa9b1ac9126219ee9ec2324ad25e19e52fa7db5ad9482d86335"
+}

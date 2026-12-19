@@ -1,0 +1,92 @@
+{
+  "billboard": {
+    "asset": "card/Sonali-Billboard.glb",
+    "automatic": false
+  },
+  "collision": {
+    "activeMapping": "stable component names against visualLods; alone as physics layer",
+    "asset": "collision/Collision.glb",
+    "editable": "collision/Collision.blend",
+    "legacyBindingProvenance": "collision/collision-bindings.json",
+    "legacyVisualPinSuperseded": true
+  },
+  "files": {
+    "card/Sonali-Billboard.glb": {
+      "bytes": 429656,
+      "sha256": "5968134255e8dcd9bff56566e16de62f997bfa6660e934bf30b24ed529101698"
+    },
+    "card/Sonali-BillboardAtlas.png": {
+      "bytes": 428188,
+      "sha256": "db6ffb02e0b66bf1b10b0e386e4404fbcf910ee45ac55fd5d4621f4990777a8b"
+    },
+    "card/Sonali-BillboardManifest.json": {
+      "bytes": 34987,
+      "sha256": "2031f9cbb2e0f8bd940b457f136ff6e950b513ca9e111bcc5edcf91e664c3e76"
+    },
+    "collision/Collision.blend": {
+      "bytes": 93006,
+      "sha256": "9c04193b5da43abf8882bf74b85179a8527cc72ebb1819c64eb77ef381600dae"
+    },
+    "collision/Collision.glb": {
+      "bytes": 44080,
+      "sha256": "7b6747c3e4ac9fa9b1ac9126219ee9ec2324ad25e19e52fa7db5ad9482d86335"
+    },
+    "collision/collision-bindings.json": {
+      "bytes": 19793,
+      "sha256": "f9a94a76b140e4eba29d12ba8f429ff14213234ad926d64c17fe997fead3f588"
+    },
+    "model/LOD0/Exterior.blend": {
+      "bytes": 127276,
+      "sha256": "ddb7e3888579875e40e9b10824eff602a1bd16ff674e2edc6f341d8866f89b73"
+    },
+    "model/LOD0/Exterior.glb": {
+      "bytes": 159476,
+      "sha256": "98bea5675e5d9b8d28ac37b4329db371c3ace2b986d72c73cece17ae7abb1b45"
+    },
+    "model/LOD1/Exterior.blend": {
+      "bytes": 124026,
+      "sha256": "d215848e0489a2a4828c054012b5c20197ee37f60ea14c278e1f37380bcbe289"
+    },
+    "model/LOD1/Exterior.glb": {
+      "bytes": 87556,
+      "sha256": "218ff9aa7911812b6b88d17799ef83d974b40248e1e9c8c61286e0f35a832088"
+    },
+    "model/LOD2/Exterior.blend": {
+      "bytes": 124445,
+      "sha256": "ed23857551a67a0dce68cd51462067da347e509141dbff7c743e2c4f5ab2cc0d"
+    },
+    "model/LOD2/Exterior.glb": {
+      "bytes": 72452,
+      "sha256": "3d3c0b90e31dd6aad325cab7f868bb9ab248eef10cedd85f5fb616fedeb8dd22"
+    },
+    "previews/Sonali-Near-Far-Near-LOD-Verified.gif": {
+      "bytes": 616001,
+      "sha256": "83c1655678718a390855e87f25daf8f0727cc50897f4aae14ff8f4569217893c"
+    },
+    "previews/Sonali-School-360-Orbit.gif": {
+      "bytes": 1202506,
+      "sha256": "347f1fc5510ca025758b3631d154d370507710b0dbf114ffaf2289ec52f356c0"
+    },
+    "reports/cold-exact-evidence.zip": {
+      "bytes": 1584745,
+      "sha256": "640649d13bfeb69be18384b4a66dae071faae97d7be0c02a5453f86c8b57ee3b"
+    },
+    "reports/overhead-exact-evidence.zip": {
+      "bytes": 538866,
+      "sha256": "14154f597fc02d4d9b7f29045d252acb1459bc7737f63c16e437cf4a2cb4eda8"
+    }
+  },
+  "schema": 1,
+  "slotUtc": "2026-12-18T07:36:00Z",
+  "status": "private review candidate; not approved",
+  "verification": {
+    "blenderNativeGlTF": "4.3.2: eight LOD and pose states; all six bindings per state; 18 individual detach/reset sequences; three negative controls rejected",
+    "timing": "Prior after-load test applies only to exact LOD0 and LOD2 bytes; other previews and evidence are supplemental and are not timing inputs",
+    "unityDeviceOrCraftApproval": false
+  },
+  "visualLods": [
+    "model/LOD0/Exterior.glb",
+    "model/LOD1/Exterior.glb",
+    "model/LOD2/Exterior.glb"
+  ]
+}
