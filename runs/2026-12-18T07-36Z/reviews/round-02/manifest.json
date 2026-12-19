@@ -1,0 +1,103 @@
+{
+  "slot": "2026-12-18T07:36Z",
+  "round": 2,
+  "status": "Needs work; not approved or released",
+  "reviewedPacketSHA256": "191e525aeb2794bfb7acf01c02a090a0c73d656f16be417ac146ed243f1f8cad",
+  "publishedFiles": {
+    "model/LOD0/Exterior.glb": {
+      "bytes": 160268,
+      "sha256": "cc17278b877a1b9b23b71daccf1310583f31e4e021546a85cfb0aee5f0e8721a",
+      "gitBlob": "1d7f424f8ea742b636f3d6ac8ea7bdbd05cc835c"
+    },
+    "model/LOD1/Exterior.glb": {
+      "bytes": 88348,
+      "sha256": "ba1fa4e30572c7a50c6b7a016d47bfd98ad77bf017e083a5fea821ec9d2efe77",
+      "gitBlob": "1bd0a16626c15dafbe012d61f0201c1bf3eb7ab3"
+    },
+    "model/LOD2/Exterior.glb": {
+      "bytes": 73244,
+      "sha256": "8cee9ccadcaa5830dda57c259422a6c0a9ece171f557c8213637f8620eac283d",
+      "gitBlob": "905d2be22165d7dfc4d9de947fc3ca1e49d6d05c"
+    },
+    "editable/LOD0/Exterior-Blender-Privacy-SDNA.blend": {
+      "bytes": 113728,
+      "sha256": "9b5d27a499916488554975cd2c5b257ff2b47bc9cce6d8210754ff6c04fbf4f1",
+      "gitBlob": "0f9e6f1df37f1a497b67e28fd03dc849d2aa31ce"
+    },
+    "editable/LOD1/Exterior-Blender-Privacy-SDNA.blend": {
+      "bytes": 110937,
+      "sha256": "5a6c9d1e7f47071f0a89675eb61d430f874f4f30a980c650e8771630a4a0ae8d",
+      "gitBlob": "1646b20effaef934657ff6f8f9f9ae63529bed78"
+    },
+    "collision/Collision.glb": {
+      "bytes": 44140,
+      "sha256": "c3aa9225667b06925e5b3c6bbc4c0e9aa3597d184704bb4bf6b91ab650d78257",
+      "gitBlob": "7da081d1ccac05f59c8d82683c73390cbc3e3fec"
+    },
+    "optional/apron/apron/SiteApron.glb": {
+      "bytes": 25812,
+      "sha256": "7563788f537b6c61673bd418089a6ddc0cfec2594057f20211601afe839e84f0",
+      "gitBlob": "18d2398ebe896fd84c291e93dabd3f5399590afb"
+    },
+    "optional/apron/apron/SiteApronCollision.glb": {
+      "bytes": 3720,
+      "sha256": "3f1f701dd6eaf5c231f2af2f6eadd8e6acc64aa72515bf7aa9bb1f63ef38a15c",
+      "gitBlob": "82fee93fbe93df22877f09f780e7feee06b9f238"
+    },
+    "optional/classroom/interior/Interior.glb": {
+      "bytes": 370644,
+      "sha256": "48e1d0f2d1ca16f3115352c6435c7f1146b701552d137d296bad746391cc8648",
+      "gitBlob": "40fff8c783dc310d6ac718095b50af8cdfb4fc80"
+    },
+    "optional/classroom/interior/InteriorCollision.glb": {
+      "bytes": 3092,
+      "sha256": "14cf7863bc59fc3f05f84fb6b5789c12e93fc6654a184fe063471afe6d6d29de",
+      "gitBlob": "b84faf96b8ab6c6566e2a3fb2900be915491cbec"
+    },
+    "media/Sonali-Repaired-Exterior-360-Orbit.gif": {
+      "bytes": 530596,
+      "sha256": "a070dade050da786b507de2b95adebf7022e9079ce28cdb18318a7a5bbe3554e",
+      "gitBlob": "50a1dd5bfc370d1f4c37dc3cc7b35beae2dda4ca"
+    },
+    "media/Sonali-Repaired-Exterior-Near-Far-Near.gif": {
+      "bytes": 472091,
+      "sha256": "e0accd727d6dd9808851645b41b93212788a159c8514d9a195da1c841528f209",
+      "gitBlob": "729bed51f8d4e4c8e5331bdcdfc436f62f92e082"
+    },
+    "runtime/atlas/Sonali-Exact-Atlas.png": {
+      "bytes": 353500,
+      "sha256": "bddb75658017c43cecfc304393d92dd1daec370ce5f2e08db49f5f1d9c5b67b1",
+      "gitBlob": "c8a66ea058683b8b18193152be57cfeca12a6e6c"
+    },
+    "references/reference-front.png": {
+      "bytes": 196073,
+      "sha256": "2259358f84cd8c38fe0fd88376c7684587debaea04e1679bdd6091bd84c6c31c",
+      "gitBlob": "0d05980f7be22d2032bddff60867862dff04c111"
+    },
+    "references/reference-right.png": {
+      "bytes": 183856,
+      "sha256": "bee9c8e2aee76e0837106422723da0eaa20afda83fcc2ac4a62d0e0dd98b3203",
+      "gitBlob": "2204db57af35622314c63acced36f8a61a953bb6"
+    },
+    "references/reference-top.png": {
+      "bytes": 245141,
+      "sha256": "4ab3debdb3b2ab170fdb8b52fc615da72fe405b0f23d49073056c0905b70c4d1",
+      "gitBlob": "cc93baca540042e0dce5b201e57168fbe38be6a7"
+    },
+    "renders/render-front.png": {
+      "bytes": 309669,
+      "sha256": "6d12115eda6164a4cabc05b6669bf5e40d245401d18363c457ea4c62356f8ae6",
+      "gitBlob": "f7dc5e24be3bf3bce77529fef7194d9450bb0229"
+    },
+    "renders/render-right.png": {
+      "bytes": 231650,
+      "sha256": "5c9eb06b15f3555c2946f5fb26726b345964882d3e8459d2c8118c2f981182bd",
+      "gitBlob": "9d2033e962051f9d25da1f500764dfc7f36c4424"
+    },
+    "renders/render-top.png": {
+      "bytes": 368957,
+      "sha256": "c382e8f3d19f07f9e2283ae26da486944c6d3bd46fe4292bc3295001bfaa9d85",
+      "gitBlob": "7fc3f003785e6a43d7c292bfe727bfdeabecc756"
+    }
+  }
+}
