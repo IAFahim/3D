@@ -1,0 +1,329 @@
+{
+  "title": "Char Shaluk Gallery Shelter & School",
+  "status": "Draft · not approved",
+  "slot_utc": "2026-12-20T17:36:00Z",
+  "lane": "rural-infrastructure",
+  "base_main": "258260e0b6aee9a0cf93516b67c2206b33f10cf1",
+  "units": "m",
+  "game_asset_only": true,
+  "public_files": {
+    "README.md": {
+      "bytes": 3654,
+      "sha256": "f64bb282bd12c2ced024784bca1817f3dc0f37cc93117e4e87a8101a30cf9e1d",
+      "git_blob": "7cc41df37efccb062a4b0f87520f308669287945"
+    },
+    "Chars-Preview.jpg": {
+      "bytes": 166924,
+      "sha256": "8c91ef8bafb61979988c61d73c84db29970177ccca9ba7dca61e084e2ee5eadd",
+      "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
+    },
+    "model/Chars-Exterior.glb": {
+      "bytes": 1077496,
+      "sha256": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
+      "git_blob": "21e29b2ec4f162ea9395779b0d08ff5b86e0ff9a"
+    },
+    "model/Chars-Gallery-Shelter.blend": {
+      "bytes": 316384,
+      "sha256": "4208c7465c189f48ae560aeda006cdcec05f6d1c67ccfcbaf1b09fb7c6c2e2fa",
+      "git_blob": "8a3ca552b02fcc6b87cdf2723a13128a56cb4b9f"
+    },
+    "interior/Chars-Optional-Classroom.glb": {
+      "bytes": 137764,
+      "sha256": "e65348bde1bcd4f7e2eac5ef7f2b8d1ad022ff1dca3254d12a08638b1960fa58",
+      "git_blob": "1d3b1d41f41983a81c49f29d99d137d1d726cee8"
+    }
+  },
+  "typology": [
+    "https://www.worldbank.org/en/results/2022/08/29/shelter-from-the-storm-protecting-bangladesh-s-coastal-communities-from-natural-disasters",
+    "https://oldweb.lged.gov.bd/UploadedDocument/ProjectLibraryGallery/1970/RIVER_SEP.pdf#page=52"
+  ],
+  "palette": {
+    "owner_public_cc0_assets": {
+      "BaseColor": "76c480075f7319f9c1323f8969dbfa73014fabc3",
+      "Attributes": "6fc3ed7b3559b3988af15aa9ed0e01c52f07fe23",
+      "Emission": "2ac3e1c6d07bda1d0888ea05c210e8e5c03b32be"
+    },
+    "license_source": "https://imphenzia.com/imphenzia-pixpal"
+  },
+  "cold_open": [
+    {
+      "file": "Chars-Exterior.glb",
+      "sha": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
+      "count": 708,
+      "triangles": 8056,
+      "bounds": [
+        [
+          -4.699999809265137,
+          18.200000762939453
+        ],
+        [
+          -12.5,
+          9.399999618530273
+        ],
+        [
+          -0.25,
+          6.559999942779541
+        ]
+      ],
+      "materials": [
+        "beam",
+        "brick",
+        "clay",
+        "concrete",
+        "cream",
+        "grass",
+        "green",
+        "plaster",
+        "roof",
+        "rooflight",
+        "rust",
+        "sand",
+        "shade",
+        "splash",
+        "steel",
+        "teal",
+        "tread",
+        "trim",
+        "verge"
+      ],
+      "images": [
+        {
+          "name": "ImphenziaPixPal_Emission",
+          "size": 6820,
+          "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+        },
+        {
+          "name": "ImphenziaPixPal_BaseColor",
+          "size": 14612,
+          "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+        },
+        {
+          "name": "PixPal-glTF-metallicRoughness",
+          "size": 307,
+          "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+        }
+      ],
+      "animations": [],
+      "degenerate": 0
+    },
+    {
+      "file": "Chars-Optional-Classroom.glb",
+      "sha": "e65348bde1bcd4f7e2eac5ef7f2b8d1ad022ff1dca3254d12a08638b1960fa58",
+      "count": 78,
+      "triangles": 936,
+      "bounds": [
+        [
+          2.0399999618530273,
+          14.460000038146973
+        ],
+        [
+          2.880000114440918,
+          7.670000076293945
+        ],
+        [
+          2.759999990463257,
+          4.71999979019165
+        ]
+      ],
+      "materials": [
+        "board",
+        "steel",
+        "wood"
+      ],
+      "images": [
+        {
+          "name": "ImphenziaPixPal_Emission",
+          "size": 6820,
+          "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+        },
+        {
+          "name": "ImphenziaPixPal_BaseColor",
+          "size": 14612,
+          "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+        },
+        {
+          "name": "PixPal-glTF-metallicRoughness",
+          "size": 307,
+          "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+        }
+      ],
+      "animations": [],
+      "degenerate": 0
+    },
+    {
+      "file": "Chars-Gallery-Shelter.blend",
+      "sha": "4208c7465c189f48ae560aeda006cdcec05f6d1c67ccfcbaf1b09fb7c6c2e2fa",
+      "count": 787,
+      "triangles": 9004,
+      "bounds": [
+        [
+          -100.0,
+          100.0
+        ],
+        [
+          -100.0,
+          100.0
+        ],
+        [
+          -0.28999999165534973,
+          6.559999942779541
+        ]
+      ],
+      "materials": [
+        "beam",
+        "board",
+        "brick",
+        "clay",
+        "concrete",
+        "cream",
+        "grass",
+        "green",
+        "mud",
+        "plaster",
+        "roof",
+        "rooflight",
+        "rust",
+        "sand",
+        "shade",
+        "splash",
+        "steel",
+        "teal",
+        "tread",
+        "trim",
+        "verge",
+        "wood"
+      ],
+      "images": [
+        {
+          "name": "ImphenziaPixPal_Attributes.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "ImphenziaPixPal_BaseColor.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "ImphenziaPixPal_Emission.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "PixPal-glTF-metallicRoughness.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        }
+      ],
+      "animations": [],
+      "degenerate": 0
+    }
+  ],
+  "native_checks": [
+    {
+      "count": 232,
+      "engine": "4.8-stable (official)",
+      "expected": 240,
+      "failures": [
+        [
+          "Classroom 3 access",
+          "lateral",
+          "Room 3 main opening operable leaf · 100deg rest",
+          "(11.12, 2.824875, 0.130277)"
+        ]
+      ],
+      "mode": "closed-door",
+      "pass": true
+    },
+    {
+      "count": 614,
+      "engine": "4.8-stable (official)",
+      "expected": 614,
+      "failures": [],
+      "mode": "combined",
+      "pass": true
+    },
+    {
+      "count": 614,
+      "engine": "4.8-stable (official)",
+      "expected": 614,
+      "failures": [],
+      "mode": "exterior",
+      "pass": true
+    },
+    {
+      "count": 3,
+      "engine": "4.8-stable (official)",
+      "expected": 6,
+      "failures": [
+        [
+          "Blocked gallery drop",
+          "lateral",
+          "Front gallery guard continuous handrail",
+          "(8.4, 2.824924, 1.844714)"
+        ]
+      ],
+      "mode": "guard",
+      "pass": true
+    },
+    {
+      "count": 78,
+      "engine": "4.8-stable (official)",
+      "expected": 240,
+      "failures": [
+        [
+          "Flight 2",
+          "down",
+          "East switchback landing continuous turning slab",
+          "(11.73, 0.62494, 6.82)",
+          0.939166665077209
+        ]
+      ],
+      "mode": "omit-ramp",
+      "pass": true
+    },
+    {
+      "count": 49,
+      "engine": "4.8-stable (official)",
+      "expected": 49,
+      "failures": [],
+      "mode": "stairs",
+      "pass": true
+    },
+    {
+      "count": 70,
+      "engine": "4.8-stable (official)",
+      "expected": 70,
+      "failures": [],
+      "mode": "undercroft",
+      "pass": true
+    }
+  ],
+  "roof_top_matched_hits": {
+    "before": 108,
+    "after": 192,
+    "fixed_samples": 192
+  },
+  "preview": "actual editable source render, no independent orthos",
+  "open": [
+    "independent references",
+    "matched renders",
+    "orbit and LOD zoom GIF",
+    "portable LODs and billboard",
+    "full interaction range and detachable review",
+    "1024-instance timed benchmark",
+    "independent review"
+  ]
+}
