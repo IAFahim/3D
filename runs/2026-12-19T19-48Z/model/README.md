@@ -1,0 +1,15 @@
+# Dhaka Ward Reading Library
+
+**Draft · not approved**  
+Original workshop slot: 2026-12-19 19:48 UTC · Urban infrastructure
+
+This is a fictional G+2 Dhaka ward reading library, not a reconstruction or a construction drawing. It has a shaded street approach, a reading courtyard, and upper-level room and circulation geometry. The current package is a **static** model only.
+
+| File | What it contains |
+| --- | --- |
+| [Ward-Library-LOD0.glb](Ward-Library-LOD0.glb) | Portable static geometry in metres, 474 meshes, 5,688 triangles, eight materials, one embedded PixPal BaseColor atlas |
+| [Ward-Library-Source.blend](Ward-Library-Source.blend) | Editable Blender source with the same scene and packed texture |
+
+Both files were tested by reopening them in Blender 4.3.2. The GLB has no animations or runtime collision setup. Private tests of circulation, lift and roof hatch are not part of this package. Generated orthographic reference alignment, optional interactions, lower-detail models, orbit and zoom GIFs, the 1,024-building benchmark, and independent review are still open. This draft has not been approved or merged.
+
+The [workshop palette](https://github.com/IAFahim/3D/blob/2868f76c9036bbd7b17c42b4b3181c7862e15760/ImphenziaPixPal_BaseColor.png) is the only embedded image. The [Cubeinside public-library competition concept](https://cubeinsidebd.com/coordinated-complex-of-department-of-public-libraries-dpl-and-national-museum/) and the [British Council's Bangladesh library landscape assessment](https://www.britishcouncil.org.bd/sites/default/files/llab_uk_june2016.pdf#page=38) informed the program and civic approach; no source drawing, photograph, rendering, plan, geometry or texture was copied from them.
