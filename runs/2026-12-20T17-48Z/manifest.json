@@ -1,0 +1,273 @@
+{
+  "title": "Dhaka Turncourt Bus Concourse",
+  "status": "Draft · not approved",
+  "slot_utc": "2026-12-20T17:48:00Z",
+  "lane": "urban-infrastructure",
+  "base_main": "3d14fd43fc3b893f37b477c7a1ce310e83ffde8d",
+  "game_asset_only": true,
+  "source_typology": "https://www.eprocure.gov.bd/resources/common/ViewTender.jsp?h=t&id=1370916",
+  "palette": {
+    "license": "https://imphenzia.com/imphenzia-pixpal",
+    "atlas_source_git_blobs": {
+      "BaseColor": "76c480075f7319f9c1323f8969dbfa73014fabc3",
+      "Emission": "2ac3e1c6d07bda1d0888ea05c210e8e5c03b32be",
+      "Attributes": "6fc3ed7b3559b3988af15aa9ed0e01c52f07fe23"
+    }
+  },
+  "public_files": {
+    "README.md": {
+      "bytes": 3216,
+      "git_blob": "db603df4c657eedbdd53eb0659c4e111e901a425",
+      "sha256": "12e974a3aa8938f34cd8deef6cc75f73b1f478253906c8331a6606ab481e10f5"
+    },
+    "Turncourt-Preview.jpg": {
+      "bytes": 141362,
+      "git_blob": "a438f64456e313e60ab4264d58409f9adcfe9d0b",
+      "sha256": "00fa4944799adfad1ef4529f800342ed8fde166310320f4fc43b4f88a32a61d4"
+    },
+    "model/Turncourt-Exterior.glb": {
+      "bytes": 1256036,
+      "git_blob": "bda97932fa3a675f24be8c11053b85b0da9eb311",
+      "sha256": "8316cc37c1b8f8ea3ca2b355bb39f873eeb6136705bee5b25fbd531f74f3fbfe"
+    },
+    "model/Dhaka-Turncourt-Concourse.blend": {
+      "bytes": 312232,
+      "git_blob": "f8e5b188e1cde5f18a64696c5dceaf048071baa3",
+      "sha256": "5f6e15f93681124e0a5c577ff4ac5d408d3ee7f8c814ad6a9888c256b8d37fe9"
+    },
+    "interior/Turncourt-Optional-Fittings.glb": {
+      "bytes": 217172,
+      "git_blob": "d1d6e3d2dad95a4d6722df3deae742ce1368d1fb",
+      "sha256": "df40590f25a582d10b574b6174ea268d9371cc20df7090245c8e87f86703c110"
+    }
+  },
+  "cold_open": [
+    {
+      "file": "Dhaka-Turncourt-Concourse.blend",
+      "sha": "5f6e15f93681124e0a5c577ff4ac5d408d3ee7f8c814ad6a9888c256b8d37fe9",
+      "count": 897,
+      "triangles": 12267,
+      "bounds": [
+        [
+          -100.0,
+          100.0
+        ],
+        [
+          -100.0,
+          100.0
+        ],
+        [
+          -0.25099998712539673,
+          7.062472343444824
+        ]
+      ],
+      "materials": [
+        "aqua",
+        "bitumen",
+        "brick",
+        "concrete",
+        "cream2",
+        "mid",
+        "navy",
+        "quartz",
+        "rooflight",
+        "slate",
+        "stain",
+        "sun"
+      ],
+      "images": [
+        {
+          "name": "ImphenziaPixPal_Attributes.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "ImphenziaPixPal_BaseColor.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "ImphenziaPixPal_Emission.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "PixPal-glTF-metallicRoughness.png",
+          "packed": true,
+          "size": [
+            128,
+            128
+          ]
+        }
+      ],
+      "animations": [],
+      "degenerate": 0
+    },
+    {
+      "file": "Turncourt-Exterior.glb",
+      "sha": "8316cc37c1b8f8ea3ca2b355bb39f873eeb6136705bee5b25fbd531f74f3fbfe",
+      "count": 766,
+      "triangles": 10695,
+      "bounds": [
+        [
+          -21.799999237060547,
+          21.799999237060547
+        ],
+        [
+          -15.600000381469727,
+          17.600000381469727
+        ],
+        [
+          -0.2199999988079071,
+          7.062472343444824
+        ]
+      ],
+      "materials": [
+        "aqua",
+        "bitumen",
+        "brick",
+        "concrete",
+        "cream2",
+        "mid",
+        "navy",
+        "quartz",
+        "rooflight",
+        "slate",
+        "stain",
+        "sun"
+      ],
+      "images": [
+        {
+          "name": "ImphenziaPixPal_Emission",
+          "size": 6820,
+          "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+        },
+        {
+          "name": "ImphenziaPixPal_BaseColor",
+          "size": 14612,
+          "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+        },
+        {
+          "name": "PixPal-glTF-metallicRoughness",
+          "size": 307,
+          "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+        }
+      ],
+      "animations": [],
+      "degenerate": 0
+    },
+    {
+      "file": "Turncourt-Optional-Fittings.glb",
+      "sha": "df40590f25a582d10b574b6174ea268d9371cc20df7090245c8e87f86703c110",
+      "count": 130,
+      "triangles": 1560,
+      "bounds": [
+        [
+          -17.149999618530273,
+          18.889999389648438
+        ],
+        [
+          -2.2899999618530273,
+          7.442999839782715
+        ],
+        [
+          0.18000000715255737,
+          1.4700000286102295
+        ]
+      ],
+      "materials": [
+        "aqua",
+        "cream2",
+        "navy",
+        "slate"
+      ],
+      "images": [
+        {
+          "name": "ImphenziaPixPal_Emission",
+          "size": 6820,
+          "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+        },
+        {
+          "name": "ImphenziaPixPal_BaseColor",
+          "size": 14612,
+          "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+        },
+        {
+          "name": "PixPal-glTF-metallicRoughness",
+          "size": 307,
+          "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+        }
+      ],
+      "animations": [],
+      "degenerate": 0
+    }
+  ],
+  "native_gameplay": [
+    {
+      "count": 4,
+      "engine": "4.8-stable (official)",
+      "expected": 10,
+      "failures": [
+        [
+          "Passenger-to-bus apron screened crossing",
+          "lateral",
+          "Bus apron pedestrian separator · post_021",
+          "(4.2, 0.186583, -9.909503)"
+        ]
+      ],
+      "mode": "barrier",
+      "pass": true
+    },
+    {
+      "count": 628,
+      "engine": "4.8-stable (official)",
+      "expected": 628,
+      "failures": [],
+      "mode": "combined",
+      "pass": true
+    },
+    {
+      "count": 628,
+      "engine": "4.8-stable (official)",
+      "expected": 628,
+      "failures": [],
+      "mode": "exterior",
+      "pass": true
+    },
+    {
+      "count": 5,
+      "engine": "4.8-stable (official)",
+      "expected": 628,
+      "failures": [
+        [
+          "Continuous access ramp",
+          "down",
+          "grade",
+          "(1.1, 0.000843, 11.10909)",
+          0.0490909107029438
+        ]
+      ],
+      "mode": "omit-approach",
+      "pass": true
+    }
+  ],
+  "preview": "Exact native Blender preview; not an independent reference",
+  "open": [
+    "Independent references",
+    "Matched orthographic renders",
+    "Orbit and LOD GIFs",
+    "LODs and billboard",
+    "Full interaction",
+    "1024-instance benchmark",
+    "Independent review"
+  ]
+}

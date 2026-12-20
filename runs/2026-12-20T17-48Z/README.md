@@ -1,0 +1,25 @@
+# Dhaka Turncourt Bus Concourse
+
+**Draft · not approved** · Urban infrastructure · 2026-12-20 17:48 UTC.
+
+An original, fictional Dhaka inter-district terminal for a game environment. Three staggered standing-seam roofs admit light over a steel boarding hall. The street drop-off and shallow public ramp feed a raised concourse with a staffed ticket-bank layout, separate service pod, and three numbered boarding pockets. Platform rails and a tactile band separate waiting passengers from the coach apron except at the three marked gates. This is not a reconstruction, building specification, traffic plan, or accessibility certification.
+
+![Actual Blender model preview from the coach apron](Turncourt-Preview.jpg)
+
+| File | Contents |
+| --- | --- |
+| [Textured exterior GLB](model/Turncourt-Exterior.glb) | Roofs and exposed frames, curb and boarding gates, ticket windows, restroom shells, markings and approach. |
+| [Editable Blender source](model/Dhaka-Turncourt-Concourse.blend) | Packed palette maps, named structures and door leaves, separate kit and preview collections. |
+| [Optional fittings GLB](interior/Turncourt-Optional-Fittings.glb) | Waiting benches, ticket console trays and service basins. Load at the same origin as the exterior. |
+
+The plot is 43.6 × 33.2 m. Blender is Z-up and the street is along negative Y; the GLB uses standard glTF Y-up. The passenger platform is 0.18 m above the vehicle area. The central ramp climbs that rise over 2.35 m. The restroom leaves are separate and placed open in the draft; embedded door animation, travel/locking checks, onboard movements and detachable elements are not part of this run.
+
+## Verified
+
+The packed Blender project and both textured GLBs reopen cold. A 0.46 m × 1.79 m Godot 4.8 CharacterBody3D passed 628 of 628 continuous movement checkpoints with and without the optional kit: street to ramp, ticket windows, all three boarding pockets, west service room, and back to the street. An attempted sideways crossing met the intended bus-side guard, and an omitted ramp failed the elevation check. Collision uses the exact imported mesh shapes and true box dimensions for the two rectangular grade surfaces. This is a controlled game-space traversal test, not a tested vehicle simulation, Unity result, or building-safety claim.
+
+The [Dhaka North City Corporation tender’s public description](https://www.eprocure.gov.bd/resources/common/ViewTender.jsp?h=t&id=1370916) lists ticket counters, waiting areas, toilets, drainage and pedestrian passage as functions of a local inter-district terminal. That informed the program here; no site plan, photograph, logo or third-party mesh was copied. The source packs the committed [Imphenzia PixPal CC0](https://imphenzia.com/imphenzia-pixpal) maps. The GLBs embed the exact Base Color and Emission atlases plus a glTF-compatible metallic/roughness derivative of the source Attributes map.
+
+## Open
+
+Independent transparent references and paired orthographic renders, LODs, billboard, orbit/LOD GIFs, complete interaction checks, the 1,024-instance timing benchmark and all independent review rounds remain open. The product render is a preview of this exact model, not an independent reference.
