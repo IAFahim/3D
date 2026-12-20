@@ -1,0 +1,14 @@
+# Kakra Creek Drying House · Draft, not approved
+
+Original fictional coastal Bangladeshi home study. Village-homes slot: 2026-12-20 00:00 UTC. This checkpoint is the static textured model, not a release.
+
+| File | Purpose |
+|---|---|
+| [Kakra-Creek-Drying-House.glb](Kakra-Creek-Drying-House.glb) | Portable meter-scale exterior and room shells |
+| [Kakra-Creek-Drying-House.blend](Kakra-Creek-Drying-House.blend) | Editable parts, separate door leaf, hidden authoring guides and packed textures |
+
+The 10.8 × 7.2 m raised deck has two rooms, a covered drying veranda, two connected ramps and nine stair treads. The portable mesh has 284 parts and 3,408 triangles. Both files reopened in Blender 4.3.2; indexed geometry, original normal detail and the separate door pivot matched the previous geometry.
+
+Thirteen material roles use real texels from the repository’s [Imphenzia PixPal palette](https://imphenzia.com/imphenzia-pixpal) (CC0). BaseColor and selected non-glowing Emission are embedded in the GLB, alongside original tangent-normal detail. The editable file also packs Attributes for authoring; the portable materials retain static roughness and metallic values. No external files are needed to see the GLB materials.
+
+**Still open:** independently generated matched references, corresponding renders and GIFs, shipping collision and interaction, LODs and billboard, 1,024-instance benchmark and independent review. The GLB has no runtime controller or collision; prior private tests are not part of this delivery.
