@@ -1,0 +1,27 @@
+{
+  "exterior": {
+    "images": {
+      "ImphenziaPixPal_Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165",
+      "ImphenziaPixPal_BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5",
+      "PixPal-glTF-metallicRoughness": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+    },
+    "paletteUVCells": 19,
+    "meshCount": 252,
+    "materials": 19
+  },
+  "optional": {
+    "images": {
+      "ImphenziaPixPal_Emission": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165",
+      "ImphenziaPixPal_BaseColor": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5",
+      "PixPal-glTF-metallicRoughness": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+    },
+    "paletteUVCells": 6,
+    "meshCount": 13,
+    "materials": 6
+  },
+  "originalAttributeTexelMatches": 16384,
+  "channels": 8,
+  "failedClosedBody": 144,
+  "stations": 625,
+  "exteriorNodeNamesNoOptionalOverlap": true
+}
