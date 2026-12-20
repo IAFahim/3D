@@ -22,6 +22,7 @@ A scheduled run and a published building are different. This table tracks work b
 
 | Original UTC slot | Lane | Current stage | Next step |
 | --- | --- | --- | --- |
+| Dec 20, 01:12 | Modern homes | Guide verified · Mirpur Rail-Side Split-Deck House | Original G+4 study with staggered street and rear homes and separate roof access. Three aligned design views and 934 sampled stair and landing clearance checks passed. Independent visual references, textured model, benchmark and review are still pending. |
 | Dec 20, 00:00 | Village homes | Guide verified · Kakra Creek Drying House | The coastal home’s separate stair, ramp, verandah and connected rooms passed 4,722 route samples. Front-reference capture checks preserve the original bytes, but the current generator cannot lock the registered canvas and outline. A compatible capture method is needed before generation. No model or review yet. |
 | Dec 17, 08:00 | Village homes | [Draft · Shon Plinth House](https://github.com/IAFahim/3D/tree/2e32cd3dc1d3657b01f402772866365879498375/runs/2026-12-17T08-00Z) | Blender source and LOD0–2 reopen independently. Forced full-detail benchmark failed; billboard transitions and independent review remain open. |
 | Dec 17, 20:00 | Village homes | Parked · Foothill Bamboo House | Two reference attempts left the visible stair rises at about 226 mm rather than 171 mm; the guided repair also changed protected areas. No model started. Reopen only with a distinct, verifiable stair correction; the next village slot can start a different building. |
