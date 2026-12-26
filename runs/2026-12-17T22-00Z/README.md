@@ -15,15 +15,38 @@ Architectural context: [Banglapedia: Housing](https://en.banglapedia.org/index.p
 
 ## Dec 26 upper roof corrugation correction
 
-**Updated draft · not approved.** Four upper hip-roof surfaces now have parallel downslope corrugations rather than a fanned grid. Ribs are clipped at the existing hip outlines, with their original nominal 12 mm internal amplitude, eave and ridge positions, fascia and palette swatches preserved. The remaining lower four roof surfaces, fitted timber seats, ridge flashing, and seven hinge owners are unchanged; 22 other mesh owners remain exact. This is a localized model correction, not a structural or weatherproofing assessment.
+**Updated draft · not approved.** Four upper hip-roof surfaces now have parallel downslope corrugations rather than a fanned grid. Ribs are clipped at the existing hip outlines, with their original nominal 12 mm internal amplitude, eave and ridge positions, fascia and palette swatches preserved. At this intermediate checkpoint, the remaining lower four roof surfaces, fitted timber seats, ridge flashing, and seven hinge owners were unchanged; 22 other mesh owners remained exact. The complete roof correction below supersedes this intermediate model. This is a localized model correction, not a structural or weatherproofing assessment.
 
 | Before · fanned upper ribs | After · parallel upper ribs |
 | --- | --- |
 | [![Stock top view](render/upper-roof-before-top.png)](render/upper-roof-before-top.png) | [![Corrected top view](render/upper-roof-after-top.png)](render/upper-roof-after-top.png) |
 | [![Stock oblique view](render/upper-roof-before-oblique.png)](render/upper-roof-before-oblique.png) | [![Corrected oblique view](render/upper-roof-after-oblique.png)](render/upper-roof-after-oblique.png) |
 
-The current cold-reopened editable source contains 26 mesh owners and 3,708 triangles (prior draft: 3,812). Crest drift measured between the original matched mid-slope rows was up to 1.593 m; surviving matched upper crests have zero transverse drift after correction. Godot 4.8 imported the actual GLB and passed 32,076 roof-area ray samples per version, including 792 near-hip samples. The original public binary prefix, material/texture data and all protected original GLB owner bytes remain exact; raw stock-to-candidate native re-export also matches all 22 protected owners, including the pre-existing stock-vs-source entrance hinge adjustment. Three independent scoped geometry/native/render reviews passed. See [verification receipt](model/upper-roof-proof.json) and [native coverage fixture](model/upper-roof-probe.gd).
+The upper-only checkpoint cold-reopened with 26 mesh owners and 3,708 triangles (prior draft: 3,812). Crest drift measured between the original matched mid-slope rows was up to 1.593 m; surviving matched upper crests have zero transverse drift after correction. Godot 4.8 imported the actual GLB and passed 32,076 roof-area ray samples per version, including 792 near-hip samples. The original public binary prefix, material/texture data and all protected original GLB owner bytes remain exact; raw stock-to-candidate native re-export also matches all 22 protected owners, including the pre-existing stock-vs-source entrance hinge adjustment. Three independent scoped geometry/native/render reviews passed. See [verification receipt](model/upper-roof-proof.json) and [native coverage fixture](model/upper-roof-probe.gd).
 
-The lower rib geometry and its separately fitted 16 timber seats remain a distinct unfinished step. This does not approve all eight slopes, interior, LODs, reference art, performance, interaction or whole-building review. Previous source and proof remain in [the original draft checkpoint](https://github.com/IAFahim/3D/tree/60b4c82cb51fc9df42219b20f51942f213379073/runs/2026-12-17T22-00Z).
+The lower rib geometry and its separately fitted 16 timber seats were the next step, now verified below. This does not approve all eight slopes, interior, LODs, reference art, performance, interaction or whole-building review. Previous source and proof remain in [the original draft checkpoint](https://github.com/IAFahim/3D/tree/60b4c82cb51fc9df42219b20f51942f213379073/runs/2026-12-17T22-00Z).
 
 To replay, place [the project file](model/upper-roof-project.godot) as `project.godot` and [the probe](model/upper-roof-probe.gd) as `roof.gd` into a temporary folder. Run Godot 4.8 with `--headless --path <folder> --script roof.gd -- <absolute GLB> <absolute result JSON>` on the prior and current draft GLBs. The test samples only the four upper mesh surfaces.
+
+## Dec 26 complete localized roof and existing timber-seat refit
+
+**Updated draft · not approved.** All eight upper and lower roof surfaces now use fixed parallel corrugation strips clipped at the existing hip outlines, preserving the ridge, eave, 75 mm fascia, original palette and nominal ±12 mm internal profile. The source and GLB reopen with 26 mesh owners and 3,816 triangles (original 3,812). The 16 existing 40 × 40 mm timber seat footprints and all 64 bottom corners are unchanged; only their conformal top and corresponding upper side edges were fitted to the corrected lower roof, with the original nominal 0.6 mm modeled separation. Seventeen unrelated geometry owners, including all seven hinges, roof flashing, ramp and timber, remain exact; the previous upper four verified meshes remain byte-exact.
+
+| Original fanned roof | Final parallel roof |
+| --- | --- |
+| [![Stock top view](render/upper-roof-before-top.png)](render/upper-roof-before-top.png) | [![Final top view](render/full-roof-after-top.png)](render/full-roof-after-top.png) |
+| [![Stock oblique view](render/upper-roof-before-oblique.png)](render/upper-roof-before-oblique.png) | [![Final oblique view](render/full-roof-after-oblique.png)](render/full-roof-after-oblique.png) |
+
+### Actual native verification
+
+- Matched upper crest transverse drift of up to 1.593 m and lower drift of up to 1.209 m reduced to zero for surviving matched mid-slope crest rows; ribs terminate at the hip rather than fan toward the ridge.
+- All 64,152 sampled roof rays per variant passed in actual Godot 4.8 imports, including 1,584 near-hip rays.
+- The corrected lower roof with the old unchanged seat tops failed the intended native control: only 2/1,936 sampled gaps were positive and under 1 mm, with both penetration and separation. The final existing seat refit passes all 1,936/1,936 native seat-to-roof gap samples, 0.534–0.673 mm. The original model passed 1,920/1,936 under that same native band.
+- The first refit introduced two native bottom-hit failures despite matching Blender geometry. Removing redundant centroid subdivisions of small clipped triangular patches resolved both in the same unchanged native ray configuration. All 1,936 final Blender geometry samples also lie at 0.5994–0.6004 mm gap. Godot's looser positive <1 mm numerical gate is not the tighter Blender tolerance.
+- Seventeen protected public/native owner records, all original node metadata and the original GLB binary prefix/material/texture data remain exact. Three independent scoped geometry/native/render reviewers found no P1/P2 issue.
+
+[Full correction receipt](model/full-roof-proof.json) · [Native coverage and seat-gap fixture](model/full-roof-probe.gd) · [Intermediate upper-roof checkpoint](https://github.com/IAFahim/3D/tree/562f9924a75ac0deaf716a8d3756a4de5d7bfffe/runs/2026-12-17T22-00Z)
+
+To replay the final native fixture, place [the project file](model/full-roof-project.godot) as `project.godot` and the probe as `roof.gd` in a temporary project folder. Run Godot 4.8 headless with `--path <folder> --script roof.gd -- <absolute GLB> <absolute result JSON> <stock|red|final>`. The original and current public GLBs correspond to stock and final; the red condition was the private corrected roof with old seats. The final mode enforces the native seat gap gate.
+
+These are modeled geometry, collision-ray and matched preview render results, not real-world safety, load, weatherproofing, full circulation, dynamic interactions, art-reference, LOD, performance or whole-building approval. No new structural support was added. The dated run remains separate from main.

@@ -1,0 +1,598 @@
+{
+  "status": "Draft, not approved; eight localized roof slopes and sixteen existing fitted seats",
+  "original": "60b4c82cb51fc9df42219b20f51942f213379073",
+  "upper_checkpoint": "562f9924a75ac0deaf716a8d3756a4de5d7bfffe",
+  "upper_repair": {
+    "targets": [
+      {
+        "name": "Upper corrugated Front",
+        "area": 9.374001208305339,
+        "frontAxis": 1,
+        "oldTri": 314,
+        "newTri": 296,
+        "oldCrestCount": 13,
+        "oldMaxDriftMM": 1593.0769443511963,
+        "candidateOuterCrests": 12,
+        "candidateInnerCrests": 5,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.4984626770019531,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Upper corrugated Left",
+        "area": 4.7524008108139215,
+        "frontAxis": 0,
+        "oldTri": 182,
+        "newTri": 148,
+        "oldCrestCount": 9,
+        "oldMaxDriftMM": 1564.7554099559784,
+        "candidateOuterCrests": 8,
+        "candidateInnerCrests": 1,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.48444557189941406,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Upper corrugated Rear",
+        "area": 9.374001208305337,
+        "frontAxis": 1,
+        "oldTri": 314,
+        "newTri": 296,
+        "oldCrestCount": 13,
+        "oldMaxDriftMM": 1593.0769443511963,
+        "candidateOuterCrests": 12,
+        "candidateInnerCrests": 5,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.4984626770019531,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Upper corrugated Right",
+        "area": 4.75240081081392,
+        "frontAxis": 0,
+        "oldTri": 182,
+        "newTri": 148,
+        "oldCrestCount": 9,
+        "oldMaxDriftMM": 1564.7554099559784,
+        "candidateOuterCrests": 8,
+        "candidateInnerCrests": 1,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.48444557189941406,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      }
+    ],
+    "protectedOwners": 22,
+    "totalTrianglesBefore": 3812,
+    "totalTrianglesAfter": 3708
+  },
+  "lower_repair": {
+    "targets": [
+      {
+        "name": "Lower corrugated Front",
+        "area": 12.682400434112537,
+        "frontAxis": 1,
+        "oldTri": 362,
+        "newTri": 380,
+        "oldCrestCount": 15,
+        "oldMaxDriftMM": 1175.466537475586,
+        "candidateOuterCrests": 14,
+        "candidateInnerCrests": 10,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.6160011291503906,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Lower corrugated Left",
+        "area": 8.799999284744276,
+        "frontAxis": 0,
+        "oldTri": 290,
+        "newTri": 296,
+        "oldCrestCount": 12,
+        "oldMaxDriftMM": 1209.0332508087158,
+        "candidateOuterCrests": 11,
+        "candidateInnerCrests": 7,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.5966663360595703,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Lower corrugated Rear",
+        "area": 12.682400434112543,
+        "frontAxis": 1,
+        "oldTri": 362,
+        "newTri": 380,
+        "oldCrestCount": 15,
+        "oldMaxDriftMM": 1175.466537475586,
+        "candidateOuterCrests": 14,
+        "candidateInnerCrests": 10,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.6160011291503906,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Lower corrugated Right",
+        "area": 8.799999284744278,
+        "frontAxis": 0,
+        "oldTri": 290,
+        "newTri": 296,
+        "oldCrestCount": 12,
+        "oldMaxDriftMM": 1209.0332508087158,
+        "candidateOuterCrests": 11,
+        "candidateInnerCrests": 7,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.5966663360595703,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      }
+    ],
+    "protectedOwners": 22,
+    "totalTrianglesBefore": 3708,
+    "totalTrianglesAfter": 3756
+  },
+  "graft": {
+    "protectedOwners": 17,
+    "protectedReexportRawEquality": {
+      "Plinth brick and walking deck": true,
+      "One-piece 1:12 approach": true,
+      "Front walls | door and shutters": true,
+      "Rear earthen wall": true,
+      "Right wall | shutters": true,
+      "Left earthen wall": true,
+      "Timber columns and footings": true,
+      "Veranda tied beams": true,
+      "Ridge flashing": true,
+      "Door and shutter timber surrounds": true,
+      "Entrance_Hinge_Right": false,
+      "Front_Shutter_1_Left": true,
+      "Front_Shutter_1_Right": true,
+      "Front_Shutter_2_Left": true,
+      "Front_Shutter_2_Right": true,
+      "Right_Shutter_Left": true,
+      "Right_Shutter_Right": true
+    },
+    "protectedOriginalBinaryBytes": 344048,
+    "stockSHA256": "a92e16b5c6e67e507b45c853922016ebbd9e3b00854d8fafd03cd805c4306bbe",
+    "candidateSHA256": "6fb29d8c55fe9ad4f299caa8facc95303d44355510198793a3880b9148dda71c",
+    "changedMeshes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      25
+    ],
+    "nativeTargetAttributeEquality": true,
+    "stockVsFinalNativeProtectedRawEquality": 17,
+    "upperPhaseRawUnchanged": 4,
+    "preexistingStockVsNativeDifference": "Entrance_Hinge_Right, original public node and mesh intact"
+  },
+  "cold_reopen": {
+    "owners": 26,
+    "tris": 3816,
+    "packed": [
+      [
+        "PixPal Attributes",
+        869,
+        "30474f4b497a7bcc5f2315b432ae172ed4a714c264b6196a81b78fdb9bcefad9"
+      ],
+      [
+        "PixPal BaseColor",
+        14612,
+        "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+      ],
+      [
+        "PixPal Emission",
+        6820,
+        "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+      ]
+    ],
+    "snapshotExact": true
+  },
+  "seat_blender": {
+    "red": {
+      "count": 1936,
+      "minMM": -14.329910278320312,
+      "maxMM": 14.726877212524414,
+      "centersMM": [
+        -5.662441253662109,
+        -13.59105110168457,
+        13.804435729980469,
+        6.259918212890625,
+        -4.466056823730469,
+        6.167888641357422,
+        7.461071014404297,
+        -6.863832473754883,
+        -6.863832473754883,
+        7.460832595825195,
+        6.167888641357422,
+        -4.466056823730469,
+        6.3266754150390625,
+        13.804435729980469,
+        -13.590812683105469,
+        -5.729436874389648
+      ],
+      "within0600mm005": 0
+    },
+    "green": {
+      "count": 1936,
+      "minMM": 0.5993843078613281,
+      "maxMM": 0.6003379821777344,
+      "centersMM": [
+        0.6000995635986328,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.6000995635986328,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.6000995635986328,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.5998611450195312,
+        0.6000995635986328,
+        0.6000995635986328
+      ],
+      "within0600mm005": 1936
+    }
+  },
+  "seats": [
+    {
+      "footprint": [
+        -4.179999828338623,
+        -3.1700000762939453,
+        -4.139999866485596,
+        -3.130000114440918
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 3,
+      "area": 0.0015999969482436427,
+      "newVertices": 14
+    },
+    {
+      "footprint": [
+        -4.179999828338623,
+        -1.1399999856948853,
+        -4.139999866485596,
+        -1.100000023841858
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.0015999969482436427,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        -4.179999828338623,
+        1.100000023841858,
+        -4.139999866485596,
+        1.1399999856948853
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.0015999969482436427,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        -4.179999828338623,
+        3.130000114440918,
+        -4.139999866485596,
+        3.1700000762939453
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 3,
+      "area": 0.0015999969482436427,
+      "newVertices": 14
+    },
+    {
+      "footprint": [
+        -2.8399999141693115,
+        -3.1700000762939453,
+        -2.799999952316284,
+        -3.130000114440918
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.0015999969482436427,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        -2.8399999141693115,
+        3.130000114440918,
+        -2.799999952316284,
+        3.1700000762939453
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.0015999969482436427,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        -0.9800000190734863,
+        -3.1700000762939453,
+        -0.9399999976158142,
+        -3.130000114440918
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.00159999933242716,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        -0.9800000190734863,
+        3.130000114440918,
+        -0.9399999976158142,
+        3.1700000762939453
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.00159999933242716,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        0.9399999976158142,
+        -3.1700000762939453,
+        0.9800000190734863,
+        -3.130000114440918
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 2,
+      "area": 0.00159999933242716,
+      "newVertices": 12
+    },
+    {
+      "footprint": [
+        0.9399999976158142,
+        3.130000114440918,
+        0.9800000190734863,
+        3.1700000762939453
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 2,
+      "area": 0.00159999933242716,
+      "newVertices": 12
+    },
+    {
+      "footprint": [
+        2.799999952316284,
+        -3.1700000762939453,
+        2.8399999141693115,
+        -3.130000114440918
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 2,
+      "area": 0.0015999969482427545,
+      "newVertices": 11
+    },
+    {
+      "footprint": [
+        2.799999952316284,
+        3.130000114440918,
+        2.8399999141693115,
+        3.1700000762939453
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 2,
+      "area": 0.0015999969482445309,
+      "newVertices": 11
+    },
+    {
+      "footprint": [
+        4.139999866485596,
+        -3.1700000762939453,
+        4.179999828338623,
+        -3.130000114440918
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 3,
+      "area": 0.0015999969482436427,
+      "newVertices": 14
+    },
+    {
+      "footprint": [
+        4.139999866485596,
+        -1.1399999856948853,
+        4.179999828338623,
+        -1.100000023841858
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.0015999969482436427,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        4.139999866485596,
+        1.100000023841858,
+        4.179999828338623,
+        1.1399999856948853
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 1,
+      "area": 0.0015999969482436427,
+      "newVertices": 9
+    },
+    {
+      "footprint": [
+        4.139999866485596,
+        3.130000114440918,
+        4.179999828338623,
+        3.1700000762939453
+      ],
+      "bottomZ": 2.5299999713897705,
+      "topClipPolygons": 3,
+      "area": 0.0015999969482436427,
+      "newVertices": 14
+    }
+  ],
+  "seat_mesh": {
+    "stockTri": 224,
+    "newTri": 284,
+    "manifold": true,
+    "nominalGapMM": 0.6
+  },
+  "native": {
+    "engine": "Godot 4.8 headless actual GLB import",
+    "roof_rays_per_variant": 64152,
+    "roof_targets": {
+      "Lower corrugated Front": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.755550384519708
+      },
+      "Lower corrugated Left": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.73743057251021
+      },
+      "Lower corrugated Rear": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.734807968140093
+      },
+      "Lower corrugated Right": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.72145652770996
+      },
+      "Upper corrugated Front": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.711204528800156
+      },
+      "Upper corrugated Left": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.76270294189986
+      },
+      "Upper corrugated Rear": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.710012435909977
+      },
+      "Upper corrugated Right": {
+        "rays_per_variant": 8019,
+        "hits_stock_and_final": true,
+        "near_hip_hits_per_variant": 198,
+        "max_paired_height_change_mm": 23.751735687259412
+      }
+    },
+    "seat_gap_mm": {
+      "stock": {
+        "centers_mm": [
+          0.545978546142578,
+          0.587224960327148,
+          0.570535659790039,
+          0.597238540649414,
+          0.532627105712891,
+          0.61798095703125,
+          0.522851943969727,
+          0.625371932983398,
+          0.58293342590332,
+          0.56767463684082,
+          0.576019287109375,
+          0.565290451049805,
+          0.567436218261719,
+          0.612974166870117,
+          0.623941421508789,
+          0.593662261962891
+        ],
+        "max_gap_mm": 1.20019912719727,
+        "min_gap_mm": 0.142097473144531,
+        "sample_count": 1936,
+        "within_native_0_to_1mm": 1920,
+        "within_tolerance": 158
+      },
+      "red": {
+        "centers_mm": [
+          6.21676445007324,
+          13.7889385223389,
+          -13.6222839355469,
+          -5.68199157714844,
+          6.09850883483887,
+          -4.44507598876953,
+          -6.94108009338379,
+          7.48729705810547,
+          7.45153427124023,
+          -6.90221786499023,
+          -4.49848175048828,
+          6.14213943481445,
+          -5.76114654541016,
+          -13.5786533355713,
+          13.8261318206787,
+          6.31356239318848
+        ],
+        "max_gap_mm": 14.7929191589355,
+        "min_gap_mm": -14.4095420837402,
+        "sample_count": 1936,
+        "within_native_0_to_1mm": 2,
+        "within_tolerance": 0
+      },
+      "final": {
+        "centers_mm": [
+          0.598669052124023,
+          0.584840774536133,
+          0.581741333007812,
+          0.642299652099609,
+          0.592708587646484,
+          0.554561614990234,
+          0.560760498046875,
+          0.587701797485352,
+          0.591278076171875,
+          0.580787658691406,
+          0.577211380004883,
+          0.554084777832031,
+          0.604867935180664,
+          0.621557235717773,
+          0.624895095825195,
+          0.622749328613281
+        ],
+        "max_gap_mm": 0.673294067382812,
+        "min_gap_mm": 0.5340576171875,
+        "sample_count": 1936,
+        "within_native_0_to_1mm": 1936,
+        "within_tolerance": 284
+      }
+    },
+    "fixture_warning": "Actual sampled geometry and modeled gap; 0\u20131 mm native tolerance vs \u00b10.005 mm Blender analytic gap tolerance. Not structural or weatherproof certification."
+  },
+  "first_native_refit_control": {
+    "n": 1936,
+    "min_gap_mm": 0.5340576171875,
+    "max_gap_mm": 50.5905151367188,
+    "positive_under_1mm": 1934,
+    "cause": "unnecessary centroid fan; two bottom hits; final simple clipped triangles retained without subdivision"
+  },
+  "reviewers": 3,
+  "p1p2": 0,
+  "blend_sha256": "39823309a45b7d8dbe54f2ccc0f93d457b5270f818e05e0c82b368dae4a94ce9",
+  "glb_sha256": "6fb29d8c55fe9ad4f299caa8facc95303d44355510198793a3880b9148dda71c",
+  "render_sha256": {
+    "full-oblique.png": "928d89dfb3fbbdee23600ee5d863f3f43e1dcf244f985b6dd32dbe7101819325",
+    "full-top.png": "9a1f73b6439b9cedb567c839598871662eedd12b3e3dc2702c3f3a263aa0159a"
+  }
+}

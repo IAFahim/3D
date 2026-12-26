@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Atchala upper roof probe"
+[rendering]
+renderer/rendering_method="gl_compatibility"
