@@ -1,0 +1,124 @@
+{
+  "scope": "Localized fixed balcony-screen attachment repair. Draft, not approved. Not structural certification or a native gameplay controller.",
+  "originalCheckpoint": "fb0491ae0bdc22cc81ef5f3913fc8ab4665cf635",
+  "inputSHA256": {
+    "blend": "3eed4d498c9d28c3d64ac4b85d5b7d2e72d933982b512f6c417ce5c72f272744",
+    "glb": "9d2a497bfb7aa8a521c0760e53a11758926c5bc6bcf2d5b9023f7d9ba8f797e0"
+  },
+  "artifactSHA256": {
+    "model/Mirpur-Rail-Side-Split-Deck.blend": "621b6f7a12575486c64d3241bdb019d345b086756a997dad3790d03959fb2fb2",
+    "model/Mirpur-Rail-Side-Split-Deck.glb": "700d06d588072887f8108e620ed82ce949884ecbdde90ce7805198b2ac63516a",
+    "render/attachment-before.png": "f6684f4c9aa54c24ced0ea32ff30e10b02d19daacfe1b380d70fb5e06e66f172",
+    "render/attachment-after.png": "355ced0d26900c7de69329f8f94158742e3aae574096d0c602cd093ba1904b6b",
+    "render/current-draft.png": "b9b0283832d66465fe771d7298c1448499af81332b5ee25ad6d5b6b577500444"
+  },
+  "models": {
+    "owners": 608,
+    "triangles": 7296,
+    "targetMullions": 40,
+    "assemblies": 20,
+    "unmodifiedOwners": 568,
+    "removableInteriors": 30,
+    "packedBlenderAtlasMaps": 3
+  },
+  "blenderColdReopen": {
+    "stock": {
+      "owners": 608,
+      "triangles": 7296,
+      "lowerCount": 200,
+      "upperCount": 200,
+      "lowerMinMaxMM": [
+        -100.00038146972656,
+        -99.99942779541016
+      ],
+      "upperMinMaxMM": [
+        -220.0002670288086,
+        -219.9993133544922
+      ],
+      "sideHits": 0,
+      "clearSeams": 40
+    },
+    "candidate": {
+      "owners": 608,
+      "triangles": 7296,
+      "lowerCount": 200,
+      "upperCount": 200,
+      "lowerMinMaxMM": [
+        0.9999275207519531,
+        1.0004043579101562
+      ],
+      "upperMinMaxMM": [
+        0.99945068359375,
+        1.0004043579101562
+      ],
+      "sideHits": 80,
+      "clearSeams": 40
+    },
+    "protectedOwnersExact": 568
+  },
+  "godotStaticFixture": {
+    "version": "4.8.stable",
+    "stock": {
+      "clearSeams": 40,
+      "lowerCount": 200,
+      "lowerMinMaxMM": [
+        -100.000381469727,
+        -99.9994277954102
+      ],
+      "optional": 30,
+      "owners": 608,
+      "sideHits": 0,
+      "upperCount": 200,
+      "upperMinMaxMM": [
+        -220.000267028809,
+        -219.999313354492
+      ]
+    },
+    "candidate": {
+      "clearSeams": 40,
+      "lowerCount": 200,
+      "lowerMinMaxMM": [
+        0.99945068359375,
+        1.00040435791016
+      ],
+      "optional": 30,
+      "owners": 608,
+      "sideHits": 80,
+      "upperCount": 200,
+      "upperMinMaxMM": [
+        0.99945068359375,
+        1.00040435791016
+      ]
+    },
+    "identicalLocalCapsuleResults": 620,
+    "clearInBoth": 610,
+    "existingBlockedInBoth": 10
+  },
+  "render": {
+    "version": "Blender 4.3.2 Cycles CPU",
+    "detailSize": [
+      640,
+      640
+    ],
+    "fullSize": [
+      768,
+      768
+    ],
+    "fullAlphaBounds": [
+      118,
+      49,
+      629,
+      704
+    ],
+    "samples": 64,
+    "matchedDetailCamera": true
+  },
+  "remaining": [
+    "Independent aligned references",
+    "Native gameplay collider and interactions",
+    "LODs",
+    "Full orbit",
+    "1024-instance benchmark",
+    "Formal independent full-building approval"
+  ]
+}
