@@ -1,6 +1,6 @@
 {
   "title": "Char Shaluk Gallery Shelter & School",
-  "status": "Draft · not approved",
+  "status": "Draft \u00b7 not approved",
   "slot_utc": "2026-12-20T17:36:00Z",
   "lane": "rural-infrastructure",
   "base_main": "258260e0b6aee9a0cf93516b67c2206b33f10cf1",
@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 7181,
-      "sha256": "e543cb878c69bc4491d340f79104d4c383b0a248a75f58e9a522e6fdc4c18d37",
-      "git_blob": "139bb95b3c52d3fec62dbab9dc92b0defe278047"
+      "bytes": 8387,
+      "sha256": "f23be90ad63353938703e959cc021b8f8ddcab6e7db479a0c6dcd31768d63f9b",
+      "git_blob": "7e9964247b6983ef876705aedaec0e4de082438a"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -61,6 +61,46 @@
       "bytes": 11992,
       "sha256": "bb0ceaafc2711aec62ab610f9aebe827aa719a153df8672d39d930c1c8b5870f",
       "git_blob": "0d908c2e371002b2571a20ed6bb79d0530b5f6d7"
+    },
+    "model/stair-calibration/REPLAY.md": {
+      "bytes": 1408,
+      "sha256": "39c3aa2d3a07543c71369305589b3d7b88dbc9258e40a7764cb0ec859d0d0601",
+      "git_blob": "181206e277a847781fa1840c424ca2c370cb62a4"
+    },
+    "model/stair-calibration/candidate.json": {
+      "bytes": 382267,
+      "sha256": "b419f69fcef6f826673c66204b57b6e18cb47c28db5aa59f6a6b190e5257557c",
+      "git_blob": "971485f00e8c1e1987f89ff614127ac27f51ded2"
+    },
+    "model/stair-calibration/corrected-route.json": {
+      "bytes": 947,
+      "sha256": "9e8c5a695bcf752913982b35f958467baf7bed6abf12a57a978ad2445ab435cb",
+      "git_blob": "a2fb67414b6834fa1e45fd85357f8f227e911cde"
+    },
+    "model/stair-calibration/corrected.gd": {
+      "bytes": 20079,
+      "sha256": "4b2b782a67cec9abce461dbd248e70991069889497ea43b31364ec4dc60b2ef4",
+      "git_blob": "4b431d9d841de158e0b8160c8a8de0f687487b6c"
+    },
+    "model/stair-calibration/project.godot": {
+      "bytes": 196,
+      "sha256": "1d22ea343896d7ffddde8b9ba055aa1562e5ebb6964ab87b292f55bdae349043",
+      "git_blob": "1f3fab449e3e423cb762f1cf46e6f8de4d212861"
+    },
+    "model/stair-calibration/stock-route.json": {
+      "bytes": 947,
+      "sha256": "b91819b23a7430ee1cd3f97826db3b9e544c909a9aee1f08af397fe043e439fa",
+      "git_blob": "c709bac9384cdab31ea222d8a75c85561b49579d"
+    },
+    "model/stair-calibration/stock.gd": {
+      "bytes": 20079,
+      "sha256": "b1b8e499ae739b0f01fb5f8379a84d2b4e046b383b9c158f9d478d0106da7cc7",
+      "git_blob": "09857887a09707c54a3f377cb9556f7a32ae4b10"
+    },
+    "model/stair-calibration/stock.json": {
+      "bytes": 382242,
+      "sha256": "d998c763c24f080fdab30fdb1b6936f8e7670d584c1048edd4a76a7dab63b2cd",
+      "git_blob": "55b23455a117b7f93b02f114266e06caa20f6d06"
     }
   },
   "typology": [
@@ -282,7 +322,7 @@
           [
             "Classroom 3 access",
             "lateral",
-            "Room 3 main opening operable leaf · 100deg rest",
+            "Room 3 main opening operable leaf \u00b7 100deg rest",
             "(11.12, 2.824875, 0.130277)"
           ]
         ],
@@ -404,5 +444,25 @@
     "removed_tread_control": "noninformative",
     "historical_full_route_replay": false,
     "geometry_changed": false
+  },
+  "recovered_stair_calibration": {
+    "stock_commit": "c2a594e93692e35ade1083842eb02d71db2d39c2",
+    "corrected_commit": "ea5c3e213ef05a2c189a9b0fba3575e1108214b5",
+    "stock_exterior_sha256": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
+    "corrected_exterior_sha256": "7cf7a7ff80f3b08e96ca0b103abdec1b8ad5a438d142ad044099bedd128a772c",
+    "stock_identical_to_historical_sha256": "d998c763c24f080fdab30fdb1b6936f8e7670d584c1048edd4a76a7dab63b2cd",
+    "treads_each": 16,
+    "movement_sweeps_each": 457,
+    "grounded_each": 313,
+    "bounded_airborne_each": 144,
+    "max_matched_numeric_delta_m": 0.0007345676422119141,
+    "remove_tread_08_stop_after": 7,
+    "guard_negative_pass_both": true,
+    "room1_short_m": 1.3600006,
+    "return_complete": false,
+    "exterior_only": true,
+    "geometry_changed": false,
+    "full_prior_route_replay": false,
+    "fixture_dir": "model/stair-calibration"
   }
 }
