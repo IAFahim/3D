@@ -2,6 +2,15 @@
 
 [Open the buildings and downloads](#run-branches-and-index) · [See what is still in progress](#work-in-progress)
 
+## Approved buildings
+
+Actual front renders from the three approved checkpoints. Select an image to open its model files and review.
+
+| Delta · Four-post do-chala | Conch Court · Old Dhaka shophouse | Barind Courtyard House · Rajshahi |
+| --- | --- | --- |
+| <a href="https://github.com/IAFahim/3D/tree/77ed413fa01788c7dfb0f67127354f13f5a4e2b7/runs/2026-12-16T22-00Z"><img src="https://raw.githubusercontent.com/IAFahim/3D/77ed413fa01788c7dfb0f67127354f13f5a4e2b7/runs/2026-12-16T22-00Z/render/front.png" width="220" alt="Delta · Four-post do-chala approved model render"></a> | <a href="https://github.com/IAFahim/3D/tree/868cfac0636e534ff9d4521d77008e8b3e60a714/runs/2026-12-17T00-00Z"><img src="https://raw.githubusercontent.com/IAFahim/3D/868cfac0636e534ff9d4521d77008e8b3e60a714/runs/2026-12-17T00-00Z/render/front.png" width="220" alt="Conch Court · Old Dhaka shophouse approved model render"></a> | <a href="https://github.com/IAFahim/3D/tree/bd99ecfe2246e17078e43ffd00c599d6b8ced707/runs/2026-12-17T06-00Z"><img src="https://raw.githubusercontent.com/IAFahim/3D/bd99ecfe2246e17078e43ffd00c599d6b8ced707/runs/2026-12-17T06-00Z/render/front.png" width="220" alt="Barind Courtyard House · Rajshahi approved model render"></a> |
+| [Approved · round 5](https://github.com/IAFahim/3D/blob/77ed413fa01788c7dfb0f67127354f13f5a4e2b7/runs/2026-12-16T22-00Z/reviews/round-05.md) | [Approved · round 1](https://github.com/IAFahim/3D/blob/868cfac0636e534ff9d4521d77008e8b3e60a714/runs/2026-12-17T00-00Z/reviews/round-01.md) | [Approved · round 4](https://github.com/IAFahim/3D/blob/bd99ecfe2246e17078e43ffd00c599d6b8ced707/runs/2026-12-17T06-00Z/reviews/round-04.md) |
+
 The hourly runners read `main` at the start of a run. Each runner selects only its assigned lane from the table and pins the README, texture files, and actual scheduled UTC minute. Changes apply to future runs only; candidates already in review retain their pinned brief.
 
 ## Active building lanes
