@@ -1,0 +1,187 @@
+{
+  "status": "Draft, not approved, four upper slopes only",
+  "source_commit": "60b4c82cb51fc9df42219b20f51942f213379073",
+  "repair": {
+    "targets": [
+      {
+        "name": "Upper corrugated Front",
+        "area": 9.374001208305339,
+        "frontAxis": 1,
+        "oldTri": 314,
+        "newTri": 296,
+        "oldCrestCount": 13,
+        "oldMaxDriftMM": 1593.0769443511963,
+        "candidateOuterCrests": 12,
+        "candidateInnerCrests": 5,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.4984626770019531,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Upper corrugated Left",
+        "area": 4.7524008108139215,
+        "frontAxis": 0,
+        "oldTri": 182,
+        "newTri": 148,
+        "oldCrestCount": 9,
+        "oldMaxDriftMM": 1564.7554099559784,
+        "candidateOuterCrests": 8,
+        "candidateInnerCrests": 1,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.48444557189941406,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Upper corrugated Rear",
+        "area": 9.374001208305337,
+        "frontAxis": 1,
+        "oldTri": 314,
+        "newTri": 296,
+        "oldCrestCount": 13,
+        "oldMaxDriftMM": 1593.0769443511963,
+        "candidateOuterCrests": 12,
+        "candidateInnerCrests": 5,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.4984626770019531,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      },
+      {
+        "name": "Upper corrugated Right",
+        "area": 4.75240081081392,
+        "frontAxis": 0,
+        "oldTri": 182,
+        "newTri": 148,
+        "oldCrestCount": 9,
+        "oldMaxDriftMM": 1564.7554099559784,
+        "candidateOuterCrests": 8,
+        "candidateInnerCrests": 1,
+        "candidateMatchedDriftMM": 0.0,
+        "eavePitch": 0.48444557189941406,
+        "profileMM": 12,
+        "fasciaPreserved": true
+      }
+    ],
+    "protectedOwners": 22,
+    "totalTrianglesBefore": 3812,
+    "totalTrianglesAfter": 3708
+  },
+  "graft": {
+    "protectedOwners": 22,
+    "protectedReexportRawEquality": {
+      "Plinth brick and walking deck": true,
+      "One-piece 1:12 approach": true,
+      "Front walls | door and shutters": true,
+      "Rear earthen wall": true,
+      "Right wall | shutters": true,
+      "Left earthen wall": true,
+      "Timber columns and footings": true,
+      "Veranda tied beams": true,
+      "Lower corrugated Front": true,
+      "Lower corrugated Right": true,
+      "Lower corrugated Rear": true,
+      "Lower corrugated Left": true,
+      "Ridge flashing": true,
+      "Door and shutter timber surrounds": true,
+      "Entrance_Hinge_Right": false,
+      "Front_Shutter_1_Left": true,
+      "Front_Shutter_1_Right": true,
+      "Front_Shutter_2_Left": true,
+      "Front_Shutter_2_Right": true,
+      "Right_Shutter_Left": true,
+      "Right_Shutter_Right": true,
+      "Timber bearing seats under veranda roof": true
+    },
+    "protectedOriginalBinaryBytes": 344048,
+    "stockSHA256": "a92e16b5c6e67e507b45c853922016ebbd9e3b00854d8fafd03cd805c4306bbe",
+    "candidateSHA256": "58e85d7751ff3010c6f1e78d8e1407a67dda69a5ca60a65f7458e3dcddfad1d8",
+    "changedMeshes": [
+      9,
+      11,
+      13,
+      15
+    ],
+    "nativeTargetAttributeEquality": true,
+    "stockVsCandidateNativeProtectedRawEquality": 22,
+    "preexistingStockVsNativeDifference": "Entrance_Hinge_Right (prior published adjustment; original public node, geometry and props preserved exactly)"
+  },
+  "cold_reopen": {
+    "owners": 26,
+    "tris": 3708,
+    "packed": [
+      [
+        "PixPal Attributes",
+        869,
+        "30474f4b497a7bcc5f2315b432ae172ed4a714c264b6196a81b78fdb9bcefad9"
+      ],
+      [
+        "PixPal BaseColor",
+        14612,
+        "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+      ],
+      [
+        "PixPal Emission",
+        6820,
+        "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+      ]
+    ],
+    "snapshotExact": true
+  },
+  "native_coverage": {
+    "engine": "Godot 4.8 headless actual GLB import",
+    "rays_per_variant": 32076,
+    "both_pass": true,
+    "targets": {
+      "Upper corrugated Front": {
+        "rays_per_variant": 8019,
+        "both_hits": true,
+        "near_hip_hits_per_variant": 198,
+        "old_max_profile_deviation_mm": 11.869883728027599,
+        "new_max_profile_deviation_mm": 11.9985229492183,
+        "max_matched_height_change_mm": 23.710966110229936
+      },
+      "Upper corrugated Left": {
+        "rays_per_variant": 8019,
+        "both_hits": true,
+        "near_hip_hits_per_variant": 198,
+        "old_max_profile_deviation_mm": 11.9642974853518,
+        "new_max_profile_deviation_mm": 11.9878936767579,
+        "max_matched_height_change_mm": 23.76270294189986
+      },
+      "Upper corrugated Rear": {
+        "rays_per_variant": 8019,
+        "both_hits": true,
+        "near_hip_hits_per_variant": 198,
+        "old_max_profile_deviation_mm": 11.8593933105471,
+        "new_max_profile_deviation_mm": 11.998783874512101,
+        "max_matched_height_change_mm": 23.710250854489967
+      },
+      "Upper corrugated Right": {
+        "rays_per_variant": 8019,
+        "both_hits": true,
+        "near_hip_hits_per_variant": 198,
+        "old_max_profile_deviation_mm": 11.9533302307131,
+        "new_max_profile_deviation_mm": 11.9879104614258,
+        "max_matched_height_change_mm": 23.751735687259412
+      }
+    }
+  },
+  "reviewers": 3,
+  "p1p2": 0,
+  "render_sha256": {
+    "candidate-oblique.png": "4f543a4c8c93a1ad3ce0959036e33b347008c3617af7ab0ccb9bd498577f500f",
+    "candidate-top.png": "c8e04b5c65832e50da74afeb6d699a98c87cd70f0ada00f2364a939a6283117c",
+    "stock-oblique.png": "682efc301bd28c42d1cb962cd9a5c5335d8d2f16c02366bff1a44f0a9334d01d",
+    "stock-top.png": "215a6c6b3204a7e6ad832e2d11bc1c525136694d23437b9efe1c2295d76a6227"
+  },
+  "blend_sha256": "607dbd9e84b5e94ec9b3b16cc6a837c0b8a35b9f5414334210d704c3c5aefede",
+  "glb_sha256": "58e85d7751ff3010c6f1e78d8e1407a67dda69a5ca60a65f7458e3dcddfad1d8",
+  "limitations": [
+    "Four upper slopes only; lower roof and its sixteen individually fitted seats unchanged.",
+    "Static sampled Godot roof coverage; not continuous collision, whole-building or structural certification.",
+    "Separate hip panels have collinear boundary subdivisions, not a welded closed roof shell.",
+    "Matched controlled Blender renders only; full independent aligned art references and benchmark remain pending."
+  ]
+}
