@@ -1,6 +1,6 @@
 {
   "title": "Char Shaluk Gallery Shelter & School",
-  "status": "Draft \u00b7 not approved",
+  "status": "Draft · not approved",
   "slot_utc": "2026-12-20T17:36:00Z",
   "lane": "rural-infrastructure",
   "base_main": "258260e0b6aee9a0cf93516b67c2206b33f10cf1",
@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 11494,
-      "sha256": "af1a3ea2baa76727f344d58bf439e2b6c645054d75606a0563a3d5ae74d5cb28",
-      "git_blob": "0e4b540ecaefad0c383438065b1b90953ede170a"
+      "bytes": 13711,
+      "sha256": "7b994671217700e164584bae951289c59f0b5a25a9048083b98e48a73f6da5c3",
+      "git_blob": "d1e788385f0d98c529f2f4d935f66870e629529b"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -18,14 +18,14 @@
       "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
     },
     "model/Chars-Exterior.glb": {
-      "bytes": 1082728,
-      "sha256": "7cf7a7ff80f3b08e96ca0b103abdec1b8ad5a438d142ad044099bedd128a772c",
-      "git_blob": "e8673f29e2109beb169e3903f2723166f6ad6e90"
+      "bytes": 1082856,
+      "sha256": "db41ff33f38a97a6d2840e170cabf8bf00ab7319266b91031d52b73f67775aea",
+      "git_blob": "8de7b45c558e5d44991c97b7fb1fca669d7b4a16"
     },
     "model/Chars-Gallery-Shelter.blend": {
-      "bytes": 314467,
-      "sha256": "cc4f42a39698827ffa8afa7f233c0c5d4e877b5673e503f1ff4b95e65477f0e0",
-      "git_blob": "e70b2cfd9965c60592d82c7012d1ae2e1a5a38ac"
+      "bytes": 317254,
+      "sha256": "17b7dbacd8b57457a57464d0cceaad69fb5c701fa0130e5446a1829e66fd4afd",
+      "git_blob": "07757f1bfc7118538a6ce0ea292be29940626b45"
     },
     "interior/Chars-Optional-Classroom.glb": {
       "bytes": 137764,
@@ -221,6 +221,36 @@
       "bytes": 41060,
       "sha256": "91692998633ae9f98da6c78095705c3201d9f3d61e772a40019841001815bb07",
       "git_blob": "ff8e147ba1e3cbdbcc82c5f5a98b0920af0db407"
+    },
+    "model/door-travel-proof.json": {
+      "bytes": 15677,
+      "sha256": "c78bbe809f97514c493affd5c8753ee347d07b3c458097e2e9e0fde3ab6ab4c0",
+      "git_blob": "3108b53d7dbb1bd401ee60fe8879b6a8e2b9a307"
+    },
+    "model/door-travel-project.godot": {
+      "bytes": 187,
+      "sha256": "65111c7a5d17b16bb11db5f238592735867f9fff7757989a5d45471fa5a00860",
+      "git_blob": "261fc449281c5bf4a1a305e4a3b1efca983c5597"
+    },
+    "model/door-travel-sweep.gd": {
+      "bytes": 2531,
+      "sha256": "cde6dc5ab7aad59d600165eebf3b674dafcec6f031c2d1047ed61606b223337d",
+      "git_blob": "03014306a0ccf6281663aeb6b6ea945b3e80d465"
+    },
+    "model/door-travel-routes.gd": {
+      "bytes": 3096,
+      "sha256": "1581cd913c69260abb096b16c89afdb453562a1520e94be3881e5819932cbacc",
+      "git_blob": "3460e3e85732fb9d7547d2cad9935e723a1f8725"
+    },
+    "render/door-travel-before.jpg": {
+      "bytes": 251794,
+      "sha256": "b750aa864a3a0d50547376f651186b6c4a2512a783da6ab7f28a5f9ba315e51d",
+      "git_blob": "83e8081598b5c5874c0967f38e7fd57c865a886b"
+    },
+    "render/door-travel-after.jpg": {
+      "bytes": 249814,
+      "sha256": "2164552e00d4d2eb177bf747d2706ca5b78ec1661ef6e79b913e1b721e58dd23",
+      "git_blob": "25c3d94ce42c9b944ad5009e0985f1d1d0d01d05"
     }
   },
   "typology": [
@@ -359,12 +389,12 @@
         "triangles": 9004,
         "bounds": [
           [
-            -100.0,
-            100.0
+            -100,
+            100
           ],
           [
-            -100.0,
-            100.0
+            -100,
+            100
           ],
           [
             -0.28999999165534973,
@@ -442,7 +472,7 @@
           [
             "Classroom 3 access",
             "lateral",
-            "Room 3 main opening operable leaf \u00b7 100deg rest",
+            "Room 3 main opening operable leaf · 100deg rest",
             "(11.12, 2.824875, 0.130277)"
           ]
         ],
@@ -601,7 +631,7 @@
     "local_slide_reverse_steps_each": 46,
     "local_total_steps": 184,
     "max_stride_m": 0.0300000905990601,
-    "return_position_error_m": 7.128715515e-05,
+    "return_position_error_m": 0.00007128715515,
     "matching_contact_support_and_movement_records": true,
     "no_nonfloor_collisions": true,
     "local_start_near_doorway": true,
@@ -625,7 +655,7 @@
     "total_positive_movement_samples": 4028,
     "bounded_airborne_stair_samples_each": 291,
     "max_stride_m": 0.0300002098083496,
-    "return_error_m_max": 1.54366716742516e-05,
+    "return_error_m_max": 0.0000154366716742516,
     "optional_owners": 78,
     "negative_closed_static_leaf_blocked_flat_attempt": 30,
     "negative_closed_return": false,
@@ -660,5 +690,34 @@
         "sha256": "7c019aa2adb1314673eabf31819d772ffab26a957438bb3e666c2f026482eca2"
       }
     }
+  },
+  "localized_door_pivot_nonframe": {
+    "base": "e3d962f679fa79a1c4fc60f6ee37dde5a3948f4f",
+    "status": "localized scope; draft not approved",
+    "protected_editable_meshes": 787,
+    "changed_glb_nodes": [
+      71,
+      111,
+      152
+    ],
+    "changed_position_accessors": [
+      214,
+      334,
+      457
+    ],
+    "nonframe_hits_before": 732,
+    "nonframe_hits_after": 0,
+    "angle_poses_per_variant": 12606,
+    "fixed_open_roundtrips": 12,
+    "fixed_closed_blocks": 12,
+    "floor_support_checks": 5488,
+    "own_frame_contacts_remain": true,
+    "dynamic_hinge_verified": false,
+    "full_building_approval": false,
+    "proof": "model/door-travel-proof.json",
+    "matched_local_renders": [
+      "render/door-travel-before.jpg",
+      "render/door-travel-after.jpg"
+    ]
   }
 }
