@@ -1,0 +1,70 @@
+=== edge-core--2.05-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-2.05 kit=false tick=12 pos=(6.282269, 1.095414, -2.05) owner=Native_East connecting arched bay west jamb support=13
+
+=== edge-core--3.99-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-3.99 kit=false tick=12 pos=(6.282169, 1.09542, -3.99) owner=Native_East connecting arched bay east jamb support=13
+
+=== edge-kit--2.05-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-2.05 kit=true tick=12 pos=(6.282269, 1.095414, -2.05) owner=Native_East connecting arched bay west jamb support=13
+
+=== edge-kit--3.99-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-3.99 kit=true tick=12 pos=(6.282169, 1.09542, -3.99) owner=Native_East connecting arched bay east jamb support=13
+
+=== full-core--2.70-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90996, 1.095419, -2.700006) tick=810
+ROUNDTRIP order=[0, 1, 2, 1, 0] dome=210 lane=-2.7 kit=false ticks=1621 checks=1621 cool=910 paving=501 max_foot=0.00046864032745 max_z=0.00001530647278 end=(5.80993, 1.095419, -2.700015)
+
+=== full-core--3.02-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.91, 1.09542, -3.02001) tick=810
+ROUNDTRIP order=[0, 1, 2, 1, 0] dome=210 lane=-3.02 kit=false ticks=1621 checks=1621 cool=910 paving=501 max_foot=0.00453123569489 max_z=0.00001690864563 end=(5.809934, 1.095418, -3.020017)
+
+=== full-core--3.34-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90996, 1.095416, -3.340012) tick=810
+ROUNDTRIP order=[0, 1, 2, 1, 0] dome=210 lane=-3.34 kit=false ticks=1621 checks=1621 cool=910 paving=501 max_foot=0.0041911315918 max_z=0.00001684188843 end=(5.809959, 1.09542, -3.340002)
+
+=== full-kit--2.70-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90996, 1.095419, -2.700006) tick=810
+ROUNDTRIP order=[0, 1, 2, 1, 0] dome=210 lane=-2.7 kit=true ticks=1621 checks=1621 cool=910 paving=501 max_foot=0.00046864032745 max_z=0.00001530647278 end=(5.80993, 1.095419, -2.700015)
+
+=== full-kit--3.02-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.91, 1.09542, -3.02001) tick=810
+ROUNDTRIP order=[0, 1, 2, 1, 0] dome=210 lane=-3.02 kit=true ticks=1621 checks=1621 cool=910 paving=501 max_foot=0.00453123569489 max_z=0.00001690864563 end=(5.809934, 1.095418, -3.020017)
+
+=== full-kit--3.34-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90996, 1.095416, -3.340012) tick=810
+ROUNDTRIP order=[0, 1, 2, 1, 0] dome=210 lane=-3.34 kit=true ticks=1621 checks=1621 cool=910 paving=501 max_foot=0.0041911315918 max_z=0.00001684188843 end=(5.809959, 1.09542, -3.340002)
+
+=== missing-core-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK missing cool-floor lane=-3.02 kit=false tick=105 pos=(6.860024, 1.095397, -3.02) prior_support=105 ray=
+
+=== missing-kit-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK missing cool-floor lane=-3.02 kit=true tick=105 pos=(6.860024, 1.095397, -3.02) prior_support=105 ray=
+
+=== initial edge-kit setup failure (before edge-start correction) ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ERROR floor Native_Loose stone resting bench_001 (5.820054, 1.455291, -1.819535) tick=0
