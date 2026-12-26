@@ -1,0 +1,7 @@
+config_version=5
+[application]
+config/name="Atchala fixed hinge native route"
+[physics]
+common/physics_ticks_per_second=120
+[rendering]
+renderer/rendering_method="gl_compatibility"

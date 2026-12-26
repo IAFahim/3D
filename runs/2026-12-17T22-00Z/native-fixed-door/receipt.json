@@ -1,0 +1,102 @@
+{
+  "status": "Fixed-angle native route proof; draft not approved",
+  "source_commit": "2a60a32a91a38c92a170ddd923e776ac3e13d270",
+  "source_glb_git_blob": "a67fd9fe6ce52e79f6e3746f9ae98be2139615ef",
+  "source_glb_sha256": "6fb29d8c55fe9ad4f299caa8facc95303d44355510198793a3880b9148dda71c",
+  "source_glb_bytes": 568992,
+  "controller_sha256": "60d599b95876ae417b1e201fa133a57960a6fe19728fd9aaa43f9b9ab726bdb9",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "physics_hz": 120,
+  "capsule_radius_m": 0.23,
+  "capsule_height_m": 1.79,
+  "open_roundtrips_passed": 3,
+  "closed_partial_first_contact_controls_passed": 6,
+  "support_checks_total": 2114,
+  "worst_open_foot_height_error_mm": 2.214,
+  "max_open_lateral_m": 2.98e-09,
+  "independent_scoped_reviews_pass": 3,
+  "model_changed": false,
+  "limitations": [
+    "Fixed poses, no animated hinge or moving collider",
+    "Negative controls stop on first contact, no sustained bypass-block claim",
+    "Only actual modeled floor/door lanes, not structural or accessibility certification",
+    "Full building approval and timed tests remain open"
+  ],
+  "runs": {
+    "angle--103-lane--0.20.log": {
+      "sha256": "ded71b5f1905ace509501ad88b4fa3751b33929dc71982fe89853a02a43a520d",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "ENTRY (-0.2, 1.015427, 0.809997) tick=228",
+        "ROUNDTRIP angle=-103.0 lane=-0.2 end=(-0.2, 1.015419, 3.099998) ticks=458 floor_checks=458 max_x=0.00000000298023 max_foot=0.00217975616455"
+      ]
+    },
+    "angle--103-lane-0.20.log": {
+      "sha256": "1d60306c959e0053d0c6307ad0d39de82eaaeb6bea2b7946e5a3f46960507152",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "ENTRY (0.2, 1.015427, 0.8) tick=229",
+        "ROUNDTRIP angle=-103.0 lane=0.2 end=(0.2, 1.015418, 3.090005) ticks=459 floor_checks=459 max_x=0.00000000298023 max_foot=0.00221385002136"
+      ]
+    },
+    "angle--103-lane-0.log": {
+      "sha256": "6a4a90b4a5c49738ed4af320de4b463a768ae852a69f3777f8d02bdc19d9af57",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "ENTRY (0.0, 1.015427, 0.809997) tick=228",
+        "ROUNDTRIP angle=-103.0 lane=0.0 end=(0.0, 1.015419, 3.1) ticks=458 floor_checks=458 max_x=0.0 max_foot=0.00219680309296"
+      ]
+    },
+    "angle--45-lane--0.20.log": {
+      "sha256": "0acaaeddd81d07c471b05015d1908c7600196f574d6b91b2ffeddeeb36d67b66",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "BLOCK angle=-45.0 lane=-0.2 tick=161 pos=(-0.204637, 1.015427, 1.484634) owner=Native_Entrance_Hinge_Right supports=162"
+      ]
+    },
+    "angle--45-lane-0.20.log": {
+      "sha256": "2be3450b3f4520e76faa9184b306d20988966f706540d7e62ab3552ab78b19d4",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "BLOCK angle=-45.0 lane=0.2 tick=123 pos=(0.185353, 1.015429, 1.874649) owner=Native_Entrance_Hinge_Right supports=124"
+      ]
+    },
+    "angle--45-lane-0.log": {
+      "sha256": "9612dcf8fabe8238a161dcbabc9741e2d34da22e9ca909ce0fc05c0646452518",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "BLOCK angle=-45.0 lane=0.0 tick=143 pos=(-0.014645, 1.015267, 1.674643) owner=Native_Entrance_Hinge_Right supports=144"
+      ]
+    },
+    "angle-0-lane--0.20.log": {
+      "sha256": "eacc3affa04e1e5433d0add52a7dfce9079481e9245f3561449810fd78965fcb",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "BLOCK angle=0.0 lane=-0.2 tick=102 pos=(-0.2, 1.015422, 2.076918) owner=Native_Entrance_Hinge_Right supports=103"
+      ]
+    },
+    "angle-0-lane-0.20.log": {
+      "sha256": "0cb5613c8e897d8c4ca0f19b79f14c49d5d2c2b41951c8d060a4865e6a9a1138",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "BLOCK angle=0.0 lane=0.2 tick=102 pos=(0.2, 1.015423, 2.078534) owner=Native_Entrance_Hinge_Right supports=103"
+      ]
+    },
+    "angle-0-lane-0.log": {
+      "sha256": "14c4a2321870043e680eb87b1ac05840feaf4d50f2a26e56e2dfadf96d27a392",
+      "lines": [
+        "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+        "",
+        "BLOCK angle=0.0 lane=0.0 tick=102 pos=(0.0, 1.015423, 2.078534) owner=Native_Entrance_Hinge_Right supports=103"
+      ]
+    }
+  }
+}
