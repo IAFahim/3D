@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 5641,
-      "sha256": "f3c87a62a22044d4ea70455a7979ac071be60c0e450ab591fa60eac2e0c704fc",
-      "git_blob": "e18cf46c35493a7f2788b97d42a7c7fa204c0846"
+      "bytes": 7181,
+      "sha256": "e543cb878c69bc4491d340f79104d4c383b0a248a75f58e9a522e6fdc4c18d37",
+      "git_blob": "139bb95b3c52d3fec62dbab9dc92b0defe278047"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -51,6 +51,16 @@
       "bytes": 190622,
       "sha256": "5181588f61f4f590ab8d467c4b2167de9ce2bd0c8141af44e58f59760a2a0d94",
       "git_blob": "66d74ed522cccc5fe4f6ced1f760290fc1e4de0f"
+    },
+    "model/controller-proof.json": {
+      "bytes": 29833,
+      "sha256": "65289a6a2796ea79da2bae6a4113d6f8c2f91c56fc11debb1f42b76b0d3acf0d",
+      "git_blob": "aeaba17039024bf78489defd81c6128b7823a6cd"
+    },
+    "model/controller-proof.gd": {
+      "bytes": 11992,
+      "sha256": "bb0ceaafc2711aec62ab610f9aebe827aa719a153df8672d39d930c1c8b5870f",
+      "git_blob": "0d908c2e371002b2571a20ed6bb79d0530b5f6d7"
     }
   },
   "typology": [
@@ -380,5 +390,19 @@
     "protected_exterior": 679,
     "protected_native": 758,
     "full_prior_route_replay": false
+  },
+  "new_matched_controller_fixture": {
+    "source": "model/controller-proof.gd",
+    "receipt": "model/controller-proof.json",
+    "ramp_round_trips": 4,
+    "movement_increments": 20200,
+    "waypoints": 112,
+    "closed_door_control": "blocks both",
+    "guard_bay_stock": "passes to old tread (no falling claim)",
+    "guard_bay_candidate": "blocks",
+    "continuous_stair": "HOLD both arms first-tread settle obstruction, two motor attempts",
+    "removed_tread_control": "noninformative",
+    "historical_full_route_replay": false,
+    "geometry_changed": false
   }
 }
