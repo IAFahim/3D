@@ -1,0 +1,343 @@
+{
+  "scope": "localized fictional model stand-off attachment redesign, not restored original design or drainage function/structural approval",
+  "source_commit": "15b6034a0c0860369147bd4a4a5a438e6fe7e4d4",
+  "original_exterior_sha256": "466d038a658ddd19f1f77113c9a80f6d6b509488163ae0245025c439093513d4",
+  "corrected_exterior_sha256": "6c6af5b8cf31d991f9d08e5175b9bd9b715f50389e1d0ea93796de1ff3ca899f",
+  "editable_sha256": "a5af71537e49940a84f4b866ce423dd1f75f60d71d1e3f341788891b57c3b850",
+  "optional_core_sha256": "ae81a7243c810650bc02459ba69e90c91c3af4e4e296db4d63f2ae911e71531d",
+  "corrected_existing_parts": 9,
+  "protected_exterior_owners_exact": 1326,
+  "protected_editable_mesh_owners_exact": 1402,
+  "nonmesh_objects_exact": 10,
+  "packed_maps_exact": 4,
+  "cold_open_editable_mesh_owners": 1411,
+  "cold_open_editable_triangles": 17114,
+  "cold_open_degenerate": 0,
+  "outer_mesh_owners": 1335,
+  "outer_triangles": 16202,
+  "original_node_records_exact": 1341,
+  "original_binary_prefix_bytes": 1047944,
+  "native_contact": {
+    "engine": "Godot 4.8 official",
+    "samples": 225,
+    "stock_target_bracket_hits": 0,
+    "fitted_target_bracket_hits": 225,
+    "column_overlap_m": [
+      0.005000114440919745,
+      0.005000114440919745
+    ],
+    "pipe_overlap_m": [
+      0.005000114440919745,
+      0.005000114440919745
+    ],
+    "protected_overlap_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "prior_native_bed_regression": {
+    "byte_identical": true,
+    "checks": 5637,
+    "faults": 0,
+    "result_sha256": "4bd46d0998be411063c142a01a5757a5333b1c3f16e9683b69a9216aa3da4b75"
+  },
+  "independent_localized_reviews": [
+    {
+      "scope": "9\u00d79 interior ray samples 729, verified both contacts567 and unchanged optional kit, all9 manifold",
+      "verdict": "PASS"
+    },
+    {
+      "scope": "225 horizontal actual triangle rays and all protected mesh/payload/metadata/optional clearance",
+      "verdict": "PASS"
+    },
+    {
+      "scope": "all9 exact accepted fits\u22640.0002671mm error, 18 intended overlaps only, 1326 protected owners exact",
+      "verdict": "PASS"
+    }
+  ],
+  "unchanged_pipe_segments": 3,
+  "unchanged_interstorey_gaps_mm": [
+    200,
+    200
+  ],
+  "historical_89_checkpoint_route_replay": false,
+  "fit_report": [
+    {
+      "name": "Drainpipe stand-off",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          -6.672500133514404,
+          0.36000001430511475
+        ],
+        [
+          3.424999952316284,
+          -6.627500057220459,
+          0.4000000059604645
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.532500267028809,
+          0.36000001430511475
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          0.4000000059604645
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.001",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          -2.9124999046325684,
+          0.36000001430511475
+        ],
+        [
+          3.424999952316284,
+          -2.867500066757202,
+          0.4000000059604645
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.53249979019165,
+          1.659999966621399
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          1.7000000476837158
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.002",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          1.3274999856948853,
+          0.36000001430511475
+        ],
+        [
+          3.424999952316284,
+          1.372499942779541,
+          0.4000000059604645
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.53249979019165,
+          2.9600000381469727
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          3.0
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.003",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          -6.672500133514404,
+          3.4800000190734863
+        ],
+        [
+          3.424999952316284,
+          -6.627500057220459,
+          3.5199999809265137
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.532500267028809,
+          3.4800000190734863
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          3.5199999809265137
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.004",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          -2.9124999046325684,
+          3.4800000190734863
+        ],
+        [
+          3.424999952316284,
+          -2.867500066757202,
+          3.5199999809265137
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.53249979019165,
+          4.78000020980835
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          4.820000171661377
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.005",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          1.3274999856948853,
+          3.4800000190734863
+        ],
+        [
+          3.424999952316284,
+          1.372499942779541,
+          3.5199999809265137
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.53249979019165,
+          6.079999923706055
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          6.119999885559082
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.006",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          -6.672500133514404,
+          6.599999904632568
+        ],
+        [
+          3.424999952316284,
+          -6.627500057220459,
+          6.639999866485596
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.532500267028809,
+          6.599999904632568
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          6.639999866485596
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.007",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          -2.9124999046325684,
+          6.599999904632568
+        ],
+        [
+          3.424999952316284,
+          -2.867500066757202,
+          6.639999866485596
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.53249979019165,
+          7.900000095367432
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          7.940000057220459
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    },
+    {
+      "name": "Drainpipe stand-off.008",
+      "bounds_before": [
+        [
+          3.255000114440918,
+          1.3274999856948853,
+          6.599999904632568
+        ],
+        [
+          3.424999952316284,
+          1.372499942779541,
+          6.639999866485596
+        ]
+      ],
+      "bounds_after": [
+        [
+          3.255000114440918,
+          -6.53249979019165,
+          9.199999809265137
+        ],
+        [
+          3.309000015258789,
+          -6.487500190734863,
+          9.239999771118164
+        ]
+      ],
+      "column_x_embed_nominal_m": 0.005,
+      "pipe_x_embed_nominal_m": 0.005,
+      "cross_section_preserved": true
+    }
+  ]
+}

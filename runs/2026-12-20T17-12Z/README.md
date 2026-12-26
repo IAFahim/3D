@@ -4,7 +4,9 @@
 
 An original contemporary Dhaka apartment study, not a recreation of a real address. Three stacked compact flats face a screened rain lane and an open planted court. The east stair tower and roof headhouse give the roof a visible, continuous route; a parapet and rails define accessible edges. The street-facing balconies have their own operable leaves. The separately loadable core supplies representative living, sleeping and service fittings on each occupied level; it is not a complete residential fit-out.
 
-![Current corrected editable-model preview, not an independent reference](render/current-draft.png)
+![Current corrected editable-model preview, not an independent reference](render/current-drain-draft.jpg)
+
+[Previous bedroom-corrected preview](render/current-draft.png)
 
 [Original draft render](Aftabnagar-Preview.jpg)
 
@@ -41,4 +43,17 @@ Three bed plinths in the optional apartment core floated 99 mm above the bedroom
 
 Native Godot 4.8 local static fixture: **5,637 checks, zero faults**. All 27 originally missing low bed side-ray hits are restored, and 27 removed-bed negative checks still miss. The 12 local route segments and 261 support samples per configuration, all bed-approach stops and closed-door ray results are unchanged. Original exterior 1,335 mesh owners and 72 of the optional core's 75 owners are byte-equivalent in the protected scope. The source reopened independently with all 1,418 other objects, 22 materials, six actions and four packed maps unchanged. [Localized native verification](interior/bed-contact-proof.json).
 
-**Draft only.** The previous full 89-checkpoint controller route was not replayed. These native static checks and matched actual renders do not establish full runtime door/interaction, references, artistic review, LOD or performance approval. Exterior remains unchanged.
+**Draft only.** The previous full 89-checkpoint controller route was not replayed. These native static checks and matched actual renders do not establish full runtime door/interaction, references, artistic review, LOD or performance approval. The exterior remained unchanged at the time of the bedroom correction. The later attachment correction is documented below.
+
+## December 26 localized rain-lane stand-off attachment correction
+
+The original study placed six of nine steel stand-offs away from any exterior support; the three remaining pieces met the column but not the modeled pipe. The corrected editable model **reuses the nine existing pieces** as stand-offs to the actual three rain-lane drops on the existing column, fitting their span to approximately 5 mm modeled overlap at either end and retaining the original 40 × 45 mm cross sections. No pipes, columns, optional furniture, doors or roof geometry are added, removed or moved. The existing 200 mm gaps between the three drop segments remain; this is a localized modeled attachment redesign, not a claim of drainage functionality, original design intent or structural safety.
+
+| Before | After |
+| --- | --- |
+| ![Actual rain-lane model before](render/drain-lane-before.jpg) | ![Actual rain-lane model after](render/drain-lane-after.jpg) |
+| ![Actual level-two detail before](render/drain-detail-before.jpg) | ![Actual level-two detail after](render/drain-detail-after.jpg) |
+
+Godot 4.8 imported both exact exteriors. All **225/225 intended contact ray samples** now hit a stand-off and both existing supports, compared with 0/225 at the corrected positions in the stock model; measured overlaps are approximately 5 mm on both sides. All nine protected collision probes are clear. Three independent localized geometry reviews passed; 1,326 other exterior owners, the original 1,341 GLB node records and original animations, packed textures, 1,402 other editable mesh owners and the optional core remain exact. The previous native bed fixture replayed byte-identically (5,637 checks, zero faults). [Proof summary](drainage/contact-proof.json), [native before](drainage/native-before.json), [native after](drainage/native-after.json), [Godot fixture](drainage/contact.gd).
+
+**Draft only.** The original 89-checkpoint route, full interactions, independently matched references, artistic approval, LOD and benchmark are still open.
