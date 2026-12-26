@@ -1,0 +1,65 @@
+=== edge-core--2.05.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-2.05 kit=false tick=49 pos=(10.99185, 1.095409, -2.05) owner=Native_East courtyard opening west jamb support=50
+
+=== edge-core--3.99.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-3.99 kit=false tick=49 pos=(10.99152, 1.09542, -3.99) owner=Native_East courtyard opening east jamb support=50
+
+=== edge-kit--2.05.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-2.05 kit=true tick=49 pos=(10.99185, 1.095409, -2.05) owner=Native_East courtyard opening west jamb support=50
+
+=== edge-kit--3.99.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK jamb lane=-3.99 kit=true tick=49 pos=(10.99152, 1.09542, -3.99) owner=Native_East courtyard opening east jamb support=50
+
+=== full-core--2.70.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90001, 1.095419, -2.700003) tick=339
+ROUNDTRIP lane=-2.7 kit=false ticks=679 checks=679 cool=180 paving=499 max_foot=0.00046887874603 max_z=0.00000982284546 end=(10.50995, 1.095419, -2.70001)
+
+=== full-core--3.02.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90002, 1.09542, -3.020008) tick=339
+ROUNDTRIP lane=-3.02 kit=false ticks=679 checks=679 cool=180 paving=499 max_foot=0.00046744823456 max_z=0.0000138092041 end=(10.50995, 1.09542, -3.020014)
+
+=== full-core--3.34.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90996, 1.095416, -3.340008) tick=340
+ROUNDTRIP lane=-3.34 kit=false ticks=681 checks=681 cool=180 paving=501 max_foot=0.0004669713974 max_z=0.00001398086548 end=(10.50996, 1.095169, -3.340014)
+
+=== full-kit--2.70.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90002, 1.095419, -2.700003) tick=339
+ROUNDTRIP lane=-2.7 kit=true ticks=679 checks=679 cool=178 paving=501 max_foot=0.00046887874603 max_z=0.00001029968262 end=(10.50996, 1.095419, -2.70001)
+
+=== full-kit--3.02.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90003, 1.09542, -3.020005) tick=339
+ROUNDTRIP lane=-3.02 kit=true ticks=679 checks=679 cool=178 paving=501 max_foot=0.00046685218811 max_z=0.00001070976257 end=(10.50997, 1.09542, -3.020011)
+
+=== full-kit--3.34.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TURN (13.90998, 1.095416, -3.340008) tick=340
+ROUNDTRIP lane=-3.34 kit=true ticks=681 checks=681 cool=179 paving=502 max_foot=0.0004669713974 max_z=0.00001421928406 end=(10.50997, 1.095423, -3.340014)
+
+=== missing-core.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK missing paving lane=-3.02 kit=false tick=89 pos=(11.40001, 1.095434, -3.02) prior_support=89 ray=
+
+=== missing-kit.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK missing paving lane=-3.02 kit=true tick=89 pos=(11.40001, 1.095434, -3.02) prior_support=89 ray=

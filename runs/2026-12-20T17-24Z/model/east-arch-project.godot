@@ -1,0 +1,7 @@
+config_version=5
+[application]
+config/name="Buriganga east court arch native route"
+[physics]
+common/physics_ticks_per_second=120
+[rendering]
+renderer/rendering_method="gl_compatibility"
