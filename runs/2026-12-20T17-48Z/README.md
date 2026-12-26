@@ -44,3 +44,13 @@ The original folded steel carriers in the middle and rear roof tiers protruded t
 Godot 4.8 imported the exact original and corrected exterior meshes. On 6,405 matched roof-footprint rays, visible carrier hits dropped from 272 middle + 2,013 rear to zero (front control stayed zero). All 6,405 underside hits retained their previous height to within 0.001 mm. Three independent localized geometry reviews passed, including carrier closure, material/UV, modeled joins and protected owners. The prior native seating fixture was replayed on both exteriors, with byte-identical results: all 2,376 support rays, 96 seated boxes, 57,408 approach/return samples and occupancy controls retained their results. The original 628-route fixture, independent references, timing benchmark, complete interactions and whole-model approval remain open. This is a modeled visual correction only; not structural, building-code or weatherproofing certification.
 
 [Matched roof overview before](roof-repair/roof-full-before.jpg) · [After](roof-repair/roof-full-after.jpg) · [Native and independent proof summary](roof-repair/roof-repair-proof.json) · [Native ray fixture](roof-repair/ray-fixture.json) · [Godot script](roof-repair/roof-rays.gd).
+
+## Ticket-counter wayfinding ledge support correction
+
+Three dark sign bands were visibly detached from the ticket-counter frames: 243 paired triangle rays measured a 160 mm gap. The corrected draft adds six narrow navy end supports matching the existing frame material and palette, two per sign. Their modeled height is 162 mm, including approximately 1 mm embed at each end; the central gap, cream slot markings and the service-window opening remain intentionally clear.
+
+| Before (actual Blender render) | After (actual Blender render) |
+| --- | --- |
+| ![Detached sign bands](ledge-support/detail-before.jpg) | ![Six fitted end supports](ledge-support/detail-after.jpg) |
+
+Godot 4.8 imported the exact models and measured 0/54 original support contacts and 54/54 corrected contacts. Minimum modeled embed was 0.999928 mm; all prior 766 exterior owners and 897 editable mesh owners remain exact, as do the optional fittings and images. Three independent localized reviews passed. The [native contact script](ledge-support/ledge-rays.gd) and [proof](ledge-support/ledge-support-proof.json) describe this localized correction. The matched CPU render is intentionally a detail check, not a new independent reference; prior full route, seat and roof fixtures are retained, not claimed rerun. Full review, native gameplay and timing remain open. **Draft · not approved.**

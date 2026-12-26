@@ -1,0 +1,76 @@
+{
+  "status": "localized draft correction, not approved",
+  "baseline_commit": "c17ee7861192eb9e616c91b6860264183836a0d4",
+  "defect": "three ticket-counter sign ledges detached above top frames; 243 paired actual triangle rays found 159.999847 mm gap",
+  "correction": {
+    "supports": 6,
+    "dimensions_mm": [
+      74,
+      120,
+      162
+    ],
+    "material": "existing navy PixPal",
+    "nominal_embed_mm": 1,
+    "centres_x_m": [
+      -14.922000038146972,
+      -13.617999923706055,
+      -13.352000343322754,
+      -12.048000228881836,
+      -11.781999694824218,
+      -10.477999580383301
+    ],
+    "glTF_y_bounds_m": [
+      2.439,
+      2.601
+    ],
+    "glTF_z_bounds_m": [
+      2.36,
+      2.48
+    ],
+    "intentional_center_gap_m": 1.23
+  },
+  "protected": {
+    "original_exterior_owners_exact": 766,
+    "original_editable_mesh_owners_exact": 897,
+    "new_exterior_owners": 772,
+    "new_editable_mesh_owners": 903,
+    "original_bin_prefix_bytes": 695356,
+    "appended_bin_bytes": 4680,
+    "existing_materials_images_textures_accessors_unchanged": true,
+    "optional_fittings_unchanged": true,
+    "old_sign_and_opening_unchanged": true
+  },
+  "native_godot": {
+    "engine": "4.8.stable.official.6b1d9928d",
+    "before_contacts": 0,
+    "after_contacts": 54,
+    "expected_contacts": 54,
+    "minimum_embed_m": 0.00099992752075,
+    "maximum_error_from_nominal_m": 1.6593933e-07,
+    "original_surface_y_bounds_unchanged": true,
+    "fixture": "ledge-rays.gd"
+  },
+  "independent_localized_reviews_passed": 3,
+  "matched_visual": {
+    "before": {
+      "bytes": 254264,
+      "sha256": "44c6f6acdbee9becb8fedd21525c01b50481f15e750195f9d79584e4cc6e99fd",
+      "git_blob": "9765282bab225bb7246cd52c89f0737d69ec3028"
+    },
+    "after": {
+      "bytes": 253890,
+      "sha256": "d4745888a3fd13a006916daf134b4832fab6ab22e48bc47026bc652f19e05077",
+      "git_blob": "4ae26a73f6bdc9482dcd29599fc3760bd3141451"
+    },
+    "renderer": "Blender 4.3.2 Cycles CPU 24 samples, 1000x650 matched camera; noise/darkness limits wider critique",
+    "sign_markers_and_service_opening_preserved": true,
+    "no_whole_building_approval": true
+  },
+  "limitations": {
+    "historical_628_route_and_other_prior_fixtures_rerun": false,
+    "native_gameplay_full_validation": false,
+    "structural_or_safety_certification": false,
+    "timed_performance": false,
+    "full_model_approved": false
+  }
+}

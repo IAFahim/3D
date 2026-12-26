@@ -16,9 +16,9 @@
   },
   "public_files": {
     "README.md": {
-      "bytes": 6962,
-      "sha256": "39fe4a86d2fed3fecc7bf1c5b8e4f210e3986abdddbb45e490a8e805826b390c",
-      "git_blob": "626f10172d3f515696523004013cb9e5f863dc8e"
+      "bytes": 8334,
+      "sha256": "6f8c2be5476f6123647677f8a8239d2c74bbd6c34cb07c57b514753d631200a5",
+      "git_blob": "6f948dac3553433b03b5ca1dee8ee22b3cf12319"
     },
     "Turncourt-Preview.jpg": {
       "bytes": 141362,
@@ -26,14 +26,14 @@
       "sha256": "00fa4944799adfad1ef4529f800342ed8fde166310320f4fc43b4f88a32a61d4"
     },
     "model/Turncourt-Exterior.glb": {
-      "bytes": 1278228,
-      "sha256": "fe77c770d316c8bb32b94eed8c76148962c93476499ee06a267aec2cc866796d",
-      "git_blob": "f8b4dd7ae5983989e4665a9c767632164cef6c95"
+      "bytes": 1287388,
+      "sha256": "0736a8add9c752d4d18ba854dd5b56e707d23b1496c59f3fb2264b501652022b",
+      "git_blob": "b479f42c3bb776f5068ce5ac7a948f2a987def0a"
     },
     "model/Dhaka-Turncourt-Concourse.blend": {
-      "bytes": 319305,
-      "sha256": "791b73aa404bf800d88748fd7430dba7ec63ad147ff81b76c602e51b55d7980a",
-      "git_blob": "ce97052910c26b80a70cf786a343292b20ec0080"
+      "bytes": 320159,
+      "sha256": "d037b2fa17d4cdcdcbd057ac755a90d09b174bf31e6ab5a42a8b43b4635b0268",
+      "git_blob": "f93ea81e55942f07cde78099a2d0036b31043c92"
     },
     "interior/Turncourt-Optional-Fittings.glb": {
       "bytes": 217172,
@@ -94,14 +94,34 @@
       "bytes": 1985,
       "sha256": "6b0393147c6654aa89fd5623733d578356a592ddc85e8146ece445d3979d451a",
       "git_blob": "f63686e1db66189dc2eac96208ca7538dc0dd161"
+    },
+    "ledge-support/detail-before.jpg": {
+      "bytes": 254264,
+      "sha256": "44c6f6acdbee9becb8fedd21525c01b50481f15e750195f9d79584e4cc6e99fd",
+      "git_blob": "9765282bab225bb7246cd52c89f0737d69ec3028"
+    },
+    "ledge-support/detail-after.jpg": {
+      "bytes": 253890,
+      "sha256": "d4745888a3fd13a006916daf134b4832fab6ab22e48bc47026bc652f19e05077",
+      "git_blob": "4ae26a73f6bdc9482dcd29599fc3760bd3141451"
+    },
+    "ledge-support/ledge-support-proof.json": {
+      "bytes": 2411,
+      "sha256": "85a2c44271f491c4d0376934dd005a385602a8314f1d251e0d5b23d9929a6651",
+      "git_blob": "cfa737bd15a79f4ac39a4b460f253ac029cbd33c"
+    },
+    "ledge-support/ledge-rays.gd": {
+      "bytes": 3141,
+      "sha256": "ffa457582b42b7a707663e90e75c858afc9eebde92f0288fb3aeb729b1ce8962",
+      "git_blob": "d7e1a2110e16c905d4aea1738535aeca31d76fc8"
     }
   },
   "cold_open": [
     {
       "file": "Dhaka-Turncourt-Concourse.blend",
-      "sha": "791b73aa404bf800d88748fd7430dba7ec63ad147ff81b76c602e51b55d7980a",
-      "count": 897,
-      "triangles": 12295,
+      "sha": "d037b2fa17d4cdcdcbd057ac755a90d09b174bf31e6ab5a42a8b43b4635b0268",
+      "count": 903,
+      "triangles": 12367,
       "bounds": [
         [
           -100.0,
@@ -169,9 +189,9 @@
     },
     {
       "file": "Turncourt-Exterior.glb",
-      "sha": "fe77c770d316c8bb32b94eed8c76148962c93476499ee06a267aec2cc866796d",
-      "count": 766,
-      "triangles": 10723,
+      "sha": "0736a8add9c752d4d18ba854dd5b56e707d23b1496c59f3fb2264b501652022b",
+      "count": 772,
+      "triangles": 10795,
       "bounds": [
         [
           -21.799999237060547,
@@ -354,6 +374,18 @@
     "prior_seating_occupancy_byte_identical": true,
     "historical628Replay": false,
     "independent_localized_reviews_passed": 3,
+    "full_model_approved": false
+  },
+  "ledge_support_repair": {
+    "status": "localized ticket-counter sign support correction, Draft \u00b7 not approved",
+    "proof": "ledge-support/ledge-support-proof.json",
+    "six_supports": 6,
+    "original_exterior_owners_exact": 766,
+    "original_editable_mesh_owners_exact": 897,
+    "native_contacts_before": 0,
+    "native_contacts_after": 54,
+    "independent_localized_reviews_passed": 3,
+    "historical628Replay": false,
     "full_model_approved": false
   }
 }
