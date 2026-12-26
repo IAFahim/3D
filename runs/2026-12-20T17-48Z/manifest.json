@@ -16,9 +16,9 @@
   },
   "public_files": {
     "README.md": {
-      "bytes": 3216,
-      "git_blob": "db603df4c657eedbdd53eb0659c4e111e901a425",
-      "sha256": "12e974a3aa8938f34cd8deef6cc75f73b1f478253906c8331a6606ab481e10f5"
+      "bytes": 4841,
+      "sha256": "0692e22cb60ca35da429cff92dcf8fb9b973b077d6b86d0f9f7c9a4f5cd61fe0",
+      "git_blob": "3cc87cd94c160b52f0f1da53dad97cf4da07510b"
     },
     "Turncourt-Preview.jpg": {
       "bytes": 141362,
@@ -39,6 +39,21 @@
       "bytes": 217172,
       "git_blob": "d1d6e3d2dad95a4d6722df3deae742ce1368d1fb",
       "sha256": "df40590f25a582d10b574b6174ea268d9371cc20df7090245c8e87f86703c110"
+    },
+    "interior/seat-native-proof.json": {
+      "bytes": 18083,
+      "sha256": "5ef24f5f774f0f23258853941077d7903f659807b79712689640c8e81ebd2658",
+      "git_blob": "6589278313577b41a437b190c6fcf3ab1a5911b7"
+    },
+    "interior/seat-native-proof.gd": {
+      "bytes": 9814,
+      "sha256": "25941131000904fec1876a3c218522657ca342e1503f918c274bfce89635b79e",
+      "git_blob": "46c640233b13a05841ad442064185bec7829e033"
+    },
+    "interior/seat-native-targets.json": {
+      "bytes": 268368,
+      "sha256": "d38181e0bfcfa00a8f330ab80a5da5cf1f82afce5544d4f7692c7ffa00e24d8d",
+      "git_blob": "0bf0d07baf97b2e9302b06ea6c288d403075aac1"
     }
   },
   "cold_open": [
@@ -269,5 +284,19 @@
     "Full interaction",
     "1024-instance benchmark",
     "Independent review"
-  ]
+  ],
+  "native_static_seating_occupancy": {
+    "receipt": "interior/seat-native-proof.json",
+    "script": "interior/seat-native-proof.gd",
+    "targets": "interior/seat-native-targets.json",
+    "slots": 24,
+    "supports": 2376,
+    "static_boxes_clear": 96,
+    "forward_samples": 28704,
+    "reverse_samples": 28704,
+    "blocked_then_released": 24,
+    "animation": false,
+    "shipped_controller": false,
+    "historical628Replay": false
+  }
 }

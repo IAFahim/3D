@@ -23,3 +23,12 @@ The [Dhaka North City Corporation tender’s public description](https://www.epr
 ## Open
 
 Independent transparent references and paired orthographic renders, LODs, billboard, orbit/LOD GIFs, complete interaction checks, the 1,024-instance timing benchmark and all independent review rounds remain open. The product render is a preview of this exact model, not an independent reference.
+
+
+## December 26 native seating occupancy recheck
+
+The unchanged exact exterior and optional fittings were imported into Godot 4.8 (766 exterior mesh owners and 130 optional owners). A separate experimental static four-box seated body proxy used the existing 24 seat targets on all 12 actual benches. All **2,376/2,376** native seat-strip support rays hit their expected strips. All 96 seated body box probes cleared the asset geometry. With the other 23 seated proxies physically enabled, all 24 standing approach routes cleared **28,704** sampled positions, and all 24 reverse routes cleared the same number after a clear standing stance and releasing that occupant. Each of the 24 occupied targets blocked duplicate occupancy without blocking the neighboring seats; a test-only standing obstruction retained the current occupancy, then all 24 cleared after removing the blocker and released without retaining an occupant collider.
+
+[Native occupancy receipt](interior/seat-native-proof.json) · [Fixture script](interior/seat-native-proof.gd) · [Exact derived seat targets and paths](interior/seat-native-targets.json).
+
+These are actual **static collision queries and test-only collider state transitions** on the existing draft, not a moving character's animation, a shipped reservation controller, an in-process JavaScript bridge, or a replay of the original 628 route checkpoints. No character rig or animation is supplied in the original assets; native seating animation and production integration are still unverified. Exterior, editable source, optional kit and original preview are unchanged. Draft not approved.
