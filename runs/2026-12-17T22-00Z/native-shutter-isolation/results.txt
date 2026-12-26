@@ -1,0 +1,14 @@
+=== full.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ISOLATION states=29 checks=1044 hits=972 clears=72 max_hit_error=0.0
+
+=== stale.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK stale selected still hits Native_Front_Shutter_1_Left other_clear=false baseline=36
+
+=== wrong.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK wrong selected still hits Native_Front_Shutter_1_Left other_clear=true baseline=36
