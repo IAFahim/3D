@@ -1,0 +1,13 @@
+{
+  "name": "Char Shaluk west rail turn and open Room 1",
+  "game_route_only":true,
+  "draft":"ea5c3e213ef05a2c189a9b0fba3575e1108214b5",
+  "source_sha256":"7cf7a7ff80f3b08e96ca0b103abdec1b8ad5a438d142ad044099bedd128a772c",
+  "space":"glTF metres, Y up, X/Z waypoints",
+  "radius_m":0.30,
+  "height_m":1.80,
+  "forward":[[-4.05,7.10],[-4.05,7.72],[-2.100,7.72],[-2.100,1.10],[1.12,1.10],[1.12,-1.52]],
+  "unsupported_direct":[[-4.05,7.10],[-1.745,7.10]],
+  "path_note":"Turn outward around the end of the existing rail, cross the foot while on grade, align inside both railings, climb actual treads, turn on upper gallery, then cross the existing open Room 1 threshold. Reverse the same points to leave. Do not teleport, infer walkability from waypoint interpolation, or remove guards.",
+  "mover_policy":"maximum 30 mm horizontal sweep per physics sample; use real walkable support and a limited physical step-up, never a jump through a guard"
+}

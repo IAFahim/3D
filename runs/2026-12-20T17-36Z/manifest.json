@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 9925,
-      "sha256": "198a2d2ea738fa508519180fa444ff1baf9e5ef0814795628f729ea88d2555e0",
-      "git_blob": "3a9d55a1542843634ce83a4c440a4d19adccc7fa"
+      "bytes": 11494,
+      "sha256": "af1a3ea2baa76727f344d58bf439e2b6c645054d75606a0563a3d5ae74d5cb28",
+      "git_blob": "0e4b540ecaefad0c383438065b1b90953ede170a"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -151,6 +151,76 @@
       "bytes": 131022,
       "sha256": "83e76811c90ff6df598ba834a58ba6af7c2215134703c8e6642ddb0aa09cc95a",
       "git_blob": "4f7dc2872bf5450a6a3a794fa06da86dbdcd02f2"
+    },
+    "model/joined-route/REPLAY.md": {
+      "bytes": 3001,
+      "sha256": "560a2cfe278211cb4d807ca6f61c91931479d3a024cdedf5c556532a69b36e22",
+      "git_blob": "9368ac914fd798f135b74b2dd742214f9945ed78"
+    },
+    "model/joined-route/candidate-closed-kit.json.gz": {
+      "bytes": 16543,
+      "sha256": "d6fb2d2f9a3a9e4a70cbbf99fd3a0806b3e4ccb779b1b76b2d149ab3510279db",
+      "git_blob": "4723f7526179611d4a8f3bbe9f4212e516322c9d"
+    },
+    "model/joined-route/candidate-join-kit.gd": {
+      "bytes": 23460,
+      "sha256": "9d36bbc9baf091e0eb29a374b7deab1e8f4002d0f91dfac2d1cdcf6c599b66e9",
+      "git_blob": "f9aad943d2c5b59290a23ab2725ceaa87d7ab1ed"
+    },
+    "model/joined-route/candidate-join.gd": {
+      "bytes": 22180,
+      "sha256": "2f4c985a73ff78564ed10837b6a967a263c6090781850e82065b8d5c4da47d2b",
+      "git_blob": "41585011ab78fb0a6ecf19a8cbe8571737c473c2"
+    },
+    "model/joined-route/candidate-kit.json.gz": {
+      "bytes": 41049,
+      "sha256": "cfbe5de3dcf5ba59b430d81464a13ebe5e6f42de27759afc15060082bd2d8651",
+      "git_blob": "c6410673e9e0adfed8e069fd9a2d5713b6e2d1af"
+    },
+    "model/joined-route/candidate-west-route.json": {
+      "bytes": 947,
+      "sha256": "9e8c5a695bcf752913982b35f958467baf7bed6abf12a57a978ad2445ab435cb",
+      "git_blob": "a2fb67414b6834fa1e45fd85357f8f227e911cde"
+    },
+    "model/joined-route/candidate.json.gz": {
+      "bytes": 41007,
+      "sha256": "7c948f3e02510effc463aea1e2ded09fd7e485dbe0d31d57b181272be9ba5b20",
+      "git_blob": "10397967630fc325142a20da4df4126727e9e592"
+    },
+    "model/joined-route/project.godot": {
+      "bytes": 196,
+      "sha256": "1d22ea343896d7ffddde8b9ba055aa1562e5ebb6964ab87b292f55bdae349043",
+      "git_blob": "1f3fab449e3e423cb762f1cf46e6f8de4d212861"
+    },
+    "model/joined-route/stock-closed-kit.json.gz": {
+      "bytes": 16530,
+      "sha256": "40313ffbd07f236585ecb8f62d107d5e91cdda6ffba1484067b628a8bb1b95f9",
+      "git_blob": "fc1b1b3f23d9645cd7ab780380ae4d6d6f849b42"
+    },
+    "model/joined-route/stock-join-kit.gd": {
+      "bytes": 23460,
+      "sha256": "76ae794e2aa77ad3e79c1e0bcf7ae8cc9a0eb6a5c317663ae51367747d962eb5",
+      "git_blob": "9e0c5b4b98673e3ac5c3da6a2a906df55c92aef5"
+    },
+    "model/joined-route/stock-join.gd": {
+      "bytes": 22180,
+      "sha256": "a879820a6b5949d3849de3cbb349f885d706dec0a82972283034446f7f060f19",
+      "git_blob": "b1be0453749f8913d068467de3b5fc9ced6c77db"
+    },
+    "model/joined-route/stock-kit.json.gz": {
+      "bytes": 41031,
+      "sha256": "9759ab68627241d16e62efea4c0241e6d9f261b1e0190123129d121089424e0e",
+      "git_blob": "98ebb812d61042a5b9fc6b1e059fd877eb382132"
+    },
+    "model/joined-route/stock-west-route.json": {
+      "bytes": 947,
+      "sha256": "b91819b23a7430ee1cd3f97826db3b9e544c909a9aee1f08af397fe043e439fa",
+      "git_blob": "c709bac9384cdab31ea222d8a75c85561b49579d"
+    },
+    "model/joined-route/stock.json.gz": {
+      "bytes": 41060,
+      "sha256": "91692998633ae9f98da6c78095705c3201d9f3d61e772a40019841001815bb07",
+      "git_blob": "ff8e147ba1e3cbdbcc82c5f5a98b0920af0db407"
     }
   },
   "typology": [
@@ -540,5 +610,55 @@
     "optional_kit": false,
     "geometry_changed": false,
     "timing": false
+  },
+  "joined_calibrated_native_roundtrip": {
+    "fixture": "model/joined-route",
+    "positive_runs": 4,
+    "closed_kit_negative_runs": 2,
+    "all_positive_same_body": true,
+    "ascending_transitions_each": 16,
+    "descending_transitions_each_including_grade": 16,
+    "ascent_sweeps_each": 415,
+    "flat_slide_steps_each": 323,
+    "descent_sweeps_each": 269,
+    "movement_samples_each": 1007,
+    "total_positive_movement_samples": 4028,
+    "bounded_airborne_stair_samples_each": 291,
+    "max_stride_m": 0.0300002098083496,
+    "return_error_m_max": 1.54366716742516e-05,
+    "optional_owners": 78,
+    "negative_closed_static_leaf_blocked_flat_attempt": 30,
+    "negative_closed_return": false,
+    "native_tread_omission_prior_control": true,
+    "geometry_changed": false,
+    "production_motor": false,
+    "historical_fixture_replay": false,
+    "timing": false,
+    "raw_json_receipts": {
+      "candidate-closed-kit.json.gz": {
+        "bytes": 275999,
+        "sha256": "8ac0c9ed0f82708f81b54fea201eab790ac9a53eb2ad0931828752aaa40838aa"
+      },
+      "candidate-kit.json.gz": {
+        "bytes": 860425,
+        "sha256": "4eae5cecd69a323feca7c9f8f8ca121cacbd22380721c8d8e80e4ddebba1556b"
+      },
+      "candidate.json.gz": {
+        "bytes": 860359,
+        "sha256": "aa1b267e4d7562582b39b36e23fa8b0475384f3227ce53dc52ee51d52adb0fca"
+      },
+      "stock-closed-kit.json.gz": {
+        "bytes": 275981,
+        "sha256": "027488eec959b324d4c429be6b9cdb04352584e864d6778cfd4d2cd6663a43ce"
+      },
+      "stock-kit.json.gz": {
+        "bytes": 860397,
+        "sha256": "4259cea1c7bec135e0388ada2385625ff2493e393aeafbdd405c57875df9c224"
+      },
+      "stock.json.gz": {
+        "bytes": 860339,
+        "sha256": "7c019aa2adb1314673eabf31819d772ffab26a957438bb3e666c2f026482eca2"
+      }
+    }
   }
 }
