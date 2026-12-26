@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SUPPORT 298 pass=0 position=(14.21, 2.775094, 9.58)
+SUPPORT 302 pass=0 position=(14.21, 2.945075, 9.3)
+SUPPORT 306 pass=0 position=(14.21, 3.115074, 9.02)
+SUPPORT 310 pass=0 position=(14.21, 3.285074, 8.74)
+SUPPORT 314 pass=0 position=(14.21, 3.455073, 8.46)
+SUPPORT 318 pass=0 position=(14.21, 3.625074, 8.18)
+SUPPORT 322 pass=0 position=(14.21, 3.795074, 7.9)
+SUPPORT 326 pass=0 position=(14.21, 3.965073, 7.62)
+SUPPORT 330 pass=0 position=(14.21, 4.135074, 7.34)
+COLLISION Native_330 up front tread 0_8 normal=(0.0, 1.0, 0.0) delta=(0.0, 0.0, -0.012) travel=(0.0, 0.0, -0.012)
+BLOCK mode=full target=341 pass=0 support_checks=10 moves=277
+FAIL unexpected stop at (14.21, 4.135074, 7.328)

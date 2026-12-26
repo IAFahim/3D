@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+COLLISION Native_302 up front tread 0_1 normal=(0.0, 0.282597, 0.959239) delta=(0.0, 0.0, -0.012) travel=(0.0, 0.0, -0.007313)
+BLOCK mode=full target=298 pass=0 support_checks=1 moves=68
+FAIL unexpected stop at (14.21, 2.78, 9.560681)
