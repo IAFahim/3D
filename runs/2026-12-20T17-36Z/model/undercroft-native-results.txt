@@ -1,0 +1,70 @@
+=== full-core-forward-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CORNER 1 tick=1249 pos=(13.49999, 0.895416, -0.6)
+CORNER 2 tick=1709 pos=(13.5, 0.895401, -5.2)
+CORNER 3 tick=2959 pos=(1.000014, 0.895419, -5.2)
+CORNER 4 tick=3419 pos=(1.0, 0.895398, -0.600006)
+CIRCUIT reverse=false kit=false checks=3420 distance=34.199965601787 max_foot=0.00460918664932 max_lateral=0.00001811981201 end=(1.0, 0.895398, -0.600006)
+
+=== full-core-reverse-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CORNER 1 tick=459 pos=(1.0, 0.895423, -5.199993)
+CORNER 2 tick=1709 pos=(13.49999, 0.895398, -5.2)
+CORNER 3 tick=2169 pos=(13.5, 0.895416, -0.600007)
+CORNER 4 tick=3419 pos=(1.000014, 0.895415, -0.6)
+CIRCUIT reverse=true kit=false checks=3420 distance=34.1999579146504 max_foot=0.00453456163406 max_lateral=0.00001907348633 end=(1.000014, 0.895415, -0.6)
+
+=== full-kit-forward-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CORNER 1 tick=1249 pos=(13.49999, 0.895416, -0.6)
+CORNER 2 tick=1709 pos=(13.5, 0.895401, -5.2)
+CORNER 3 tick=2959 pos=(1.000014, 0.895419, -5.2)
+CORNER 4 tick=3419 pos=(1.0, 0.895398, -0.600006)
+CIRCUIT reverse=false kit=true checks=3420 distance=34.199965601787 max_foot=0.00460918664932 max_lateral=0.00001811981201 end=(1.0, 0.895398, -0.600006)
+
+=== full-kit-reverse-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CORNER 1 tick=459 pos=(1.0, 0.895423, -5.199993)
+CORNER 2 tick=1709 pos=(13.49999, 0.895398, -5.2)
+CORNER 3 tick=2169 pos=(13.5, 0.895416, -0.600007)
+CORNER 4 tick=3419 pos=(1.000014, 0.895415, -0.6)
+CIRCUIT reverse=true kit=true checks=3420 distance=34.1999579146504 max_foot=0.00453456163406 max_lateral=0.00001907348633 end=(1.000014, 0.895415, -0.6)
+
+=== missing-core-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK missing ground initial support (1.01, 0.891, -0.6)
+
+=== missing-kit-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK missing ground initial support (1.01, 0.891, -0.6)
+
+=== pier-core-forward-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK pier sustained native stop reverse=false kit=false owner=["Native_Grounded reinforced pier shoe_004"] checks=377 pos=(4.469996, 0.894674, -3.1) stalled=30 prospective_step_m=.01
+
+=== pier-core-reverse-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK pier reverse=true kit=false owner=Native_Grounded reinforced pier shoe_007 checks=302 pos=(10.49, 0.894991, -3.100002)
+
+=== pier-kit-forward-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK pier sustained native stop reverse=false kit=true owner=["Native_Grounded reinforced pier shoe_004"] checks=377 pos=(4.469996, 0.894674, -3.1) stalled=30 prospective_step_m=.01
+
+=== pier-kit-reverse-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK pier reverse=true kit=true owner=Native_Grounded reinforced pier shoe_007 checks=302 pos=(10.49, 0.894991, -3.100002)
+
+=== Initial forward pier timeout (not counted) ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ERROR timeout
