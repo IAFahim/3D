@@ -4,7 +4,9 @@
 
 An original, fictional Dhaka inter-district terminal for a game environment. Three staggered standing-seam roofs admit light over a steel boarding hall. The street drop-off and shallow public ramp feed a raised concourse with a staffed ticket-bank layout, separate service pod, and three numbered boarding pockets. Platform rails and a tactile band separate waiting passengers from the coach apron except at the three marked gates. This is not a reconstruction, building specification, traffic plan, or accessibility certification.
 
-![Actual Blender model preview from the coach apron](Turncourt-Preview.jpg)
+![Actual corrected Blender model preview](Turncourt-Roof-Preview.jpg)
+
+[Original draft preview before the roof correction](Turncourt-Preview.jpg).
 
 | File | Contents |
 | --- | --- |
@@ -31,4 +33,14 @@ The unchanged exact exterior and optional fittings were imported into Godot 4.8 
 
 [Native occupancy receipt](interior/seat-native-proof.json) · [Fixture script](interior/seat-native-proof.gd) · [Exact derived seat targets and paths](interior/seat-native-targets.json).
 
-These are actual **static collision queries and test-only collider state transitions** on the existing draft, not a moving character's animation, a shipped reservation controller, an in-process JavaScript bridge, or a replay of the original 628 route checkpoints. No character rig or animation is supplied in the original assets; native seating animation and production integration are still unverified. Exterior, editable source, optional kit and original preview are unchanged. Draft not approved.
+These are actual **static collision queries and test-only collider state transitions** on the existing draft, not a moving character's animation, a shipped reservation controller, an in-process JavaScript bridge, or a replay of the original 628 route checkpoints. No character rig or animation is supplied in the original assets; native seating animation and production integration are still unverified. At the time of the seating recheck, the exterior, editable source, optional kit and original preview were unchanged. The later roof correction is documented below. Draft not approved.
+
+## December 26 roof-carrier visibility correction
+
+The original folded steel carriers in the middle and rear roof tiers protruded through the standing-seam sheet. The revised editable source clips only the protruding upper volume of 14 existing carriers to approximately 1 mm beneath the actual roof top, preserving their lower faces, modeled portal joins, and the seven original front-tier carriers. All 14 meshes remain closed; 752 other exterior mesh owners, every original GLB node (including restroom leaf metadata), materials, embedded maps and all 883 other editable mesh owners are unchanged. The optional furnishings are unchanged.
+
+![Matched before: exposed navy carrier through the sheet](roof-repair/roof-detail-before.jpg) ![Matched after: continuous roof surface](roof-repair/roof-detail-after.jpg)
+
+Godot 4.8 imported the exact original and corrected exterior meshes. On 6,405 matched roof-footprint rays, visible carrier hits dropped from 272 middle + 2,013 rear to zero (front control stayed zero). All 6,405 underside hits retained their previous height to within 0.001 mm. Three independent localized geometry reviews passed, including carrier closure, material/UV, modeled joins and protected owners. The prior native seating fixture was replayed on both exteriors, with byte-identical results: all 2,376 support rays, 96 seated boxes, 57,408 approach/return samples and occupancy controls retained their results. The original 628-route fixture, independent references, timing benchmark, complete interactions and whole-model approval remain open. This is a modeled visual correction only; not structural, building-code or weatherproofing certification.
+
+[Matched roof overview before](roof-repair/roof-full-before.jpg) · [After](roof-repair/roof-full-after.jpg) · [Native and independent proof summary](roof-repair/roof-repair-proof.json) · [Native ray fixture](roof-repair/ray-fixture.json) · [Godot script](roof-repair/roof-rays.gd).

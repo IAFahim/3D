@@ -1,0 +1,259 @@
+{
+  "scope": "localized modeled roof visibility, not structural engineering or whole-building approval",
+  "original_commit": "3cd75d094da30aec4d3a1c71f9b3b577f959872d",
+  "original_exterior_sha256": "8316cc37c1b8f8ea3ca2b355bb39f873eeb6136705bee5b25fbd531f74f3fbfe",
+  "candidate_exterior_sha256": "fe77c770d316c8bb32b94eed8c76148962c93476499ee06a267aec2cc866796d",
+  "candidate_blend_sha256": "791b73aa404bf800d88748fd7430dba7ec63ad147ff81b76c602e51b55d7980a",
+  "corrected_carriers": 14,
+  "protected_glb_owners_exact": 752,
+  "protected_editable_mesh_owners_exact": 883,
+  "all_original_glb_nodes_materials_images_binary_prefix_exact": true,
+  "cold_blender": {
+    "mesh_owners": 897,
+    "triangles": 12295,
+    "degenerate": 0,
+    "packed_maps_unchanged": 4
+  },
+  "outer_glb": {
+    "mesh_owners": 766,
+    "triangles": 10723
+  },
+  "native_godot_4_8": {
+    "matched_rays": 6405,
+    "stock_topmost_carrier": {
+      "1": 272,
+      "2": 2013
+    },
+    "fitted_topmost_carrier": {},
+    "max_bottom_delta_m": 9.536743199589637e-07,
+    "stock_raw_sha256": "57b92ac0941a3786acec36628589e609e335f7dc01067553224095c40f25a59d",
+    "fitted_raw_sha256": "d2e805d0ff8a59db76df7cc76f55174d904c524140ae15db7fbedda8e32dbd73",
+    "seat_occupancy_replay_exact": true,
+    "seat_occupancy_result_sha256": "279e4c297998027ef04d410ffcf0cf3636996f9fa64b3cb2c8c95a2dc105d2b7",
+    "seat_rays": 2376,
+    "seated_boxes": 96,
+    "approach_return_samples": 57408
+  },
+  "independent_scoped_reviews": [
+    {
+      "samples": 1953,
+      "stock_visible": 714,
+      "fitted_visible": 0,
+      "result": "PASS"
+    },
+    {
+      "samples": 6405,
+      "stock_visible": 2190,
+      "fitted_visible": 0,
+      "result": "PASS"
+    },
+    {
+      "samples": "21\u00d75\u00d7121 exact actual carrier/direct roof triangle grid",
+      "stock_penetrations": 4900,
+      "fitted_penetrations": 0,
+      "result": "PASS"
+    }
+  ],
+  "lower_corners_retained": 56,
+  "carrier_cut_clearance_nominal_mm": 1.0,
+  "previous_628_route_replay": false,
+  "render_scope": "matched actual Blender CPU roof-full and detail proof, plus oblique preview; not independent references",
+  "clip_report": [
+    {
+      "name": "Exposed folded roof steel carrier.001",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.4509701389475117,
+      "lowerCorners": 4,
+      "minClearanceToPlane": 2.4545739663039967e-07,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.002",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.4961505762458417,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -3.1967531732846055e-07,
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "Exposed folded roof steel carrier.004",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.4509702314455687,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.785620460381665e-07,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.005",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.49615055134410796,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.7280292485821747e-07,
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "Exposed folded roof steel carrier.007",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.45097021451980174,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -8.350771096843346e-08,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.008",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.4961504517371731,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.7280292485821747e-07,
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "Exposed folded roof steel carrier.010",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.4509701861026917,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -8.350771096843346e-08,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.011",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.49615035213023817,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.7280292485821747e-07,
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "Exposed folded roof steel carrier.013",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.45097016358195485,
+      "lowerCorners": 4,
+      "minClearanceToPlane": 2.1648003833973917e-07,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.014",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.4961503023267707,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.7280292485821747e-07,
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "Exposed folded roof steel carrier.016",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.45097014075911124,
+      "lowerCorners": 4,
+      "minClearanceToPlane": 3.8557411574657863e-07,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.017",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.4961502193209916,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.7280292485821747e-07,
+      "vertices": 8,
+      "faces": 6
+    },
+    {
+      "name": "Exposed folded roof steel carrier.019",
+      "roof": "Standing seam roof deck strip 1",
+      "plane": [
+        0.23538464766282302,
+        6.242230654863212
+      ],
+      "volumeBefore": 0.4524315853362087,
+      "volumeAfter": 0.4509702429366368,
+      "lowerCorners": 4,
+      "minClearanceToPlane": -1.3962778488973981e-07,
+      "vertices": 10,
+      "faces": 7
+    },
+    {
+      "name": "Exposed folded roof steel carrier.020",
+      "roof": "Standing seam roof deck strip 2",
+      "plane": [
+        0.14886363470111005,
+        4.597522689402842
+      ],
+      "volumeBefore": 0.5347606479913084,
+      "volumeAfter": 0.4961501529163683,
+      "lowerCorners": 4,
+      "minClearanceToPlane": 1.5716184087466445e-07,
+      "vertices": 8,
+      "faces": 6
+    }
+  ]
+}
