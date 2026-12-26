@@ -4,7 +4,9 @@
 
 This fictional Bangladeshi river-island school doubles as a community shelter in the game setting. The upper classrooms, cross-vent openings and shaded gallery sit over an open undercroft. A three-flight switchback ramp leads to the +2.76 m gallery, and a separate sixteen-tread stair provides a second approach. The original shape combines a wide corrugated roof, pale painted masonry, welded rails, rain gutters, and shaded classroom fronts. It isn't a real site, construction specification, flood-safety determination, or accessibility certification.
 
-![Native preview of this model, not an independent reference](Chars-Preview.jpg)
+![Current corrected draft native render](render/current-draft.png)
+
+[Original draft preview before localized repair](Chars-Preview.jpg)
 
 | File | Contents |
 | --- | --- |
@@ -14,7 +16,7 @@ This fictional Bangladeshi river-island school doubles as a community shelter in
 
 Model units are metres. Blender is Z-up with front toward negative Y; GLB uses the standard glTF Y-up conversion. The plot is 22.9 × 21.9 m. Three 11.04 m ramp flights each rise 0.92 m (1:12 nominal). The visible classroom leaves are stored open and separately selectable; a game can rig local hinge travel, but embedded door animation, breakable parts, and complete travel testing are not included in this checkpoint.
 
-## Verified
+## Verified on the original draft (before the localized repair)
 
 The editable file and both textured GLBs reopen in fresh Blender processes. Godot 4.8 exercised the exact exterior both with and without the optional classroom kit using a 0.46 m × 1.79 m controller proxy. Both assemblies passed all 614 checks, including the ramp, all three classroom thresholds, and descent to grade. The separate stair cleared 49 checks; the open undercroft route cleared 70. Removing ramp flight 2 or closing the third classroom door blocked the intended route; the gallery rail blocked a straight walk toward the drop. An earlier export placed the rear classroom wall above the roof sheet at 84 of 192 fixed downward samples; in this draft, the roof is the top hit at all 192. These are bounded game-space geometry and traversal checks, not physical-safety or cross-engine claims.
 
@@ -22,4 +24,16 @@ The [World Bank’s description of dual-use Bangladesh shelters](https://www.wor
 
 ## Open
 
-Independent transparent orthographic references, matched render pairs, orbit and LOD-zoom GIFs, portable LODs and billboard, full interaction review, 1,024-instance benchmark, and all independent review rounds remain open. The preview is an actual render of this editable draft, not an independent source reference. Nothing has passed the release gate.
+Independent transparent orthographic references, matched render pairs, orbit and LOD-zoom GIFs, portable LODs and billboard, full interaction review, 1,024-instance benchmark, and all independent review rounds remain open. The previews are actual native renders, not an independent source reference. Nothing has passed the release gate.
+
+## December 26 localized west landing correction
+
+The independent stair previously intersected the adjacent switchback landing at two treads and its eastern guard. The stair's eastern edge is narrowed from 2.19 m to 1.366 m total tread width while retaining all sixteen original rise/run profiles, the level arrival and the full original landing. The eastern guard is repositioned and narrowed in the X direction; three modeled connectors/posts close the resulting upper gallery seam. This is a game-asset correction only, not real-world construction or accessibility guidance.
+
+| Original intersection | Corrected stair and landing |
+| --- | --- |
+| ![Before](render/landing-before.png) | ![After](render/landing-after.png) |
+
+Native Blender cold reopen: 790 mesh owners, four packed maps unchanged; 400/400 tread support rays. Native Godot 4.8 new matched local fixture: 600/600 landing supports; clear samples **470 → 563**, zero remaining intrusive stair hits and no new collision names; **1,000/1,000** stair collision results identical at four fixed lateral positions including the original X = −1.745 m; new stair-bay guard blocks **18/18** versus 6/18 before. Both exterior/optional masks agree. The remaining 37 blocked landing samples are existing non-stair geometry, including intact perimeter guards. All 679 protected exterior mesh owners (including door/ramp metadata), 758 protected native mesh owners, 19 exterior materials and original texture bytes match exactly. [Localized fixture results](model/landing-proof.json).
+
+**Still draft, not approved.** The prior 614/49/70 route tests and 192 roof rays belong to the original checkpoint; the exact legacy test fixture was not available to replay. The new local collision fixture is not an end-to-end controller or timing benchmark. Independent reference, LODs, full interactions, formal review and release gates remain open.

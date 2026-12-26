@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 3654,
-      "sha256": "f64bb282bd12c2ced024784bca1817f3dc0f37cc93117e4e87a8101a30cf9e1d",
-      "git_blob": "7cc41df37efccb062a4b0f87520f308669287945"
+      "bytes": 5641,
+      "sha256": "f3c87a62a22044d4ea70455a7979ac071be60c0e450ab591fa60eac2e0c704fc",
+      "git_blob": "e18cf46c35493a7f2788b97d42a7c7fa204c0846"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -18,19 +18,39 @@
       "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
     },
     "model/Chars-Exterior.glb": {
-      "bytes": 1077496,
-      "sha256": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
-      "git_blob": "21e29b2ec4f162ea9395779b0d08ff5b86e0ff9a"
+      "bytes": 1082728,
+      "sha256": "7cf7a7ff80f3b08e96ca0b103abdec1b8ad5a438d142ad044099bedd128a772c",
+      "git_blob": "e8673f29e2109beb169e3903f2723166f6ad6e90"
     },
     "model/Chars-Gallery-Shelter.blend": {
-      "bytes": 316384,
-      "sha256": "4208c7465c189f48ae560aeda006cdcec05f6d1c67ccfcbaf1b09fb7c6c2e2fa",
-      "git_blob": "8a3ca552b02fcc6b87cdf2723a13128a56cb4b9f"
+      "bytes": 314467,
+      "sha256": "cc4f42a39698827ffa8afa7f233c0c5d4e877b5673e503f1ff4b95e65477f0e0",
+      "git_blob": "e70b2cfd9965c60592d82c7012d1ae2e1a5a38ac"
     },
     "interior/Chars-Optional-Classroom.glb": {
       "bytes": 137764,
       "sha256": "e65348bde1bcd4f7e2eac5ef7f2b8d1ad022ff1dca3254d12a08638b1960fa58",
       "git_blob": "1d3b1d41f41983a81c49f29d99d137d1d726cee8"
+    },
+    "render/landing-before.png": {
+      "bytes": 785332,
+      "sha256": "bb3397b11a62bba62b87d17a735fc610906230411901a2374ce151038f2ca2de",
+      "git_blob": "61af541795179e42eafdd15161edffd7e8a1f20a"
+    },
+    "render/landing-after.png": {
+      "bytes": 789282,
+      "sha256": "5e371b6007b194297021f7b4176ab2f588dd7ff68ce0f616c4fa585c3d44f578",
+      "git_blob": "af45908e36ba8ab74f73cb01f0f2a4052219cb38"
+    },
+    "render/current-draft.png": {
+      "bytes": 517286,
+      "sha256": "ef63d3486be10e459814c1087229b37d2c2b7b55ad7415d72c622e8e074f0d5f",
+      "git_blob": "f8d4f6b8ae38a7d9f37436ab9d3d84728c749067"
+    },
+    "model/landing-proof.json": {
+      "bytes": 190622,
+      "sha256": "5181588f61f4f590ab8d467c4b2167de9ce2bd0c8141af44e58f59760a2a0d94",
+      "git_blob": "66d74ed522cccc5fe4f6ced1f760290fc1e4de0f"
     }
   },
   "typology": [
@@ -45,278 +65,7 @@
     },
     "license_source": "https://imphenzia.com/imphenzia-pixpal"
   },
-  "cold_open": [
-    {
-      "file": "Chars-Exterior.glb",
-      "sha": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
-      "count": 708,
-      "triangles": 8056,
-      "bounds": [
-        [
-          -4.699999809265137,
-          18.200000762939453
-        ],
-        [
-          -12.5,
-          9.399999618530273
-        ],
-        [
-          -0.25,
-          6.559999942779541
-        ]
-      ],
-      "materials": [
-        "beam",
-        "brick",
-        "clay",
-        "concrete",
-        "cream",
-        "grass",
-        "green",
-        "plaster",
-        "roof",
-        "rooflight",
-        "rust",
-        "sand",
-        "shade",
-        "splash",
-        "steel",
-        "teal",
-        "tread",
-        "trim",
-        "verge"
-      ],
-      "images": [
-        {
-          "name": "ImphenziaPixPal_Emission",
-          "size": 6820,
-          "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
-        },
-        {
-          "name": "ImphenziaPixPal_BaseColor",
-          "size": 14612,
-          "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
-        },
-        {
-          "name": "PixPal-glTF-metallicRoughness",
-          "size": 307,
-          "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
-        }
-      ],
-      "animations": [],
-      "degenerate": 0
-    },
-    {
-      "file": "Chars-Optional-Classroom.glb",
-      "sha": "e65348bde1bcd4f7e2eac5ef7f2b8d1ad022ff1dca3254d12a08638b1960fa58",
-      "count": 78,
-      "triangles": 936,
-      "bounds": [
-        [
-          2.0399999618530273,
-          14.460000038146973
-        ],
-        [
-          2.880000114440918,
-          7.670000076293945
-        ],
-        [
-          2.759999990463257,
-          4.71999979019165
-        ]
-      ],
-      "materials": [
-        "board",
-        "steel",
-        "wood"
-      ],
-      "images": [
-        {
-          "name": "ImphenziaPixPal_Emission",
-          "size": 6820,
-          "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
-        },
-        {
-          "name": "ImphenziaPixPal_BaseColor",
-          "size": 14612,
-          "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
-        },
-        {
-          "name": "PixPal-glTF-metallicRoughness",
-          "size": 307,
-          "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
-        }
-      ],
-      "animations": [],
-      "degenerate": 0
-    },
-    {
-      "file": "Chars-Gallery-Shelter.blend",
-      "sha": "4208c7465c189f48ae560aeda006cdcec05f6d1c67ccfcbaf1b09fb7c6c2e2fa",
-      "count": 787,
-      "triangles": 9004,
-      "bounds": [
-        [
-          -100.0,
-          100.0
-        ],
-        [
-          -100.0,
-          100.0
-        ],
-        [
-          -0.28999999165534973,
-          6.559999942779541
-        ]
-      ],
-      "materials": [
-        "beam",
-        "board",
-        "brick",
-        "clay",
-        "concrete",
-        "cream",
-        "grass",
-        "green",
-        "mud",
-        "plaster",
-        "roof",
-        "rooflight",
-        "rust",
-        "sand",
-        "shade",
-        "splash",
-        "steel",
-        "teal",
-        "tread",
-        "trim",
-        "verge",
-        "wood"
-      ],
-      "images": [
-        {
-          "name": "ImphenziaPixPal_Attributes.png",
-          "packed": true,
-          "size": [
-            128,
-            128
-          ]
-        },
-        {
-          "name": "ImphenziaPixPal_BaseColor.png",
-          "packed": true,
-          "size": [
-            128,
-            128
-          ]
-        },
-        {
-          "name": "ImphenziaPixPal_Emission.png",
-          "packed": true,
-          "size": [
-            128,
-            128
-          ]
-        },
-        {
-          "name": "PixPal-glTF-metallicRoughness.png",
-          "packed": true,
-          "size": [
-            128,
-            128
-          ]
-        }
-      ],
-      "animations": [],
-      "degenerate": 0
-    }
-  ],
-  "native_checks": [
-    {
-      "count": 232,
-      "engine": "4.8-stable (official)",
-      "expected": 240,
-      "failures": [
-        [
-          "Classroom 3 access",
-          "lateral",
-          "Room 3 main opening operable leaf · 100deg rest",
-          "(11.12, 2.824875, 0.130277)"
-        ]
-      ],
-      "mode": "closed-door",
-      "pass": true
-    },
-    {
-      "count": 614,
-      "engine": "4.8-stable (official)",
-      "expected": 614,
-      "failures": [],
-      "mode": "combined",
-      "pass": true
-    },
-    {
-      "count": 614,
-      "engine": "4.8-stable (official)",
-      "expected": 614,
-      "failures": [],
-      "mode": "exterior",
-      "pass": true
-    },
-    {
-      "count": 3,
-      "engine": "4.8-stable (official)",
-      "expected": 6,
-      "failures": [
-        [
-          "Blocked gallery drop",
-          "lateral",
-          "Front gallery guard continuous handrail",
-          "(8.4, 2.824924, 1.844714)"
-        ]
-      ],
-      "mode": "guard",
-      "pass": true
-    },
-    {
-      "count": 78,
-      "engine": "4.8-stable (official)",
-      "expected": 240,
-      "failures": [
-        [
-          "Flight 2",
-          "down",
-          "East switchback landing continuous turning slab",
-          "(11.73, 0.62494, 6.82)",
-          0.939166665077209
-        ]
-      ],
-      "mode": "omit-ramp",
-      "pass": true
-    },
-    {
-      "count": 49,
-      "engine": "4.8-stable (official)",
-      "expected": 49,
-      "failures": [],
-      "mode": "stairs",
-      "pass": true
-    },
-    {
-      "count": 70,
-      "engine": "4.8-stable (official)",
-      "expected": 70,
-      "failures": [],
-      "mode": "undercroft",
-      "pass": true
-    }
-  ],
-  "roof_top_matched_hits": {
-    "before": 108,
-    "after": 192,
-    "fixed_samples": 192
-  },
-  "preview": "actual editable source render, no independent orthos",
+  "preview": "Native matched before/after and current draft renders; original preview retained. No independent orthographic references.",
   "open": [
     "independent references",
     "matched renders",
@@ -325,5 +74,311 @@
     "full interaction range and detachable review",
     "1024-instance timed benchmark",
     "independent review"
-  ]
+  ],
+  "prior_checkpoint_evidence": {
+    "commit": "c2a594e93692e35ade1083842eb02d71db2d39c2",
+    "cold_open": [
+      {
+        "file": "Chars-Exterior.glb",
+        "sha": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
+        "count": 708,
+        "triangles": 8056,
+        "bounds": [
+          [
+            -4.699999809265137,
+            18.200000762939453
+          ],
+          [
+            -12.5,
+            9.399999618530273
+          ],
+          [
+            -0.25,
+            6.559999942779541
+          ]
+        ],
+        "materials": [
+          "beam",
+          "brick",
+          "clay",
+          "concrete",
+          "cream",
+          "grass",
+          "green",
+          "plaster",
+          "roof",
+          "rooflight",
+          "rust",
+          "sand",
+          "shade",
+          "splash",
+          "steel",
+          "teal",
+          "tread",
+          "trim",
+          "verge"
+        ],
+        "images": [
+          {
+            "name": "ImphenziaPixPal_Emission",
+            "size": 6820,
+            "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+          },
+          {
+            "name": "ImphenziaPixPal_BaseColor",
+            "size": 14612,
+            "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+          },
+          {
+            "name": "PixPal-glTF-metallicRoughness",
+            "size": 307,
+            "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+          }
+        ],
+        "animations": [],
+        "degenerate": 0
+      },
+      {
+        "file": "Chars-Optional-Classroom.glb",
+        "sha": "e65348bde1bcd4f7e2eac5ef7f2b8d1ad022ff1dca3254d12a08638b1960fa58",
+        "count": 78,
+        "triangles": 936,
+        "bounds": [
+          [
+            2.0399999618530273,
+            14.460000038146973
+          ],
+          [
+            2.880000114440918,
+            7.670000076293945
+          ],
+          [
+            2.759999990463257,
+            4.71999979019165
+          ]
+        ],
+        "materials": [
+          "board",
+          "steel",
+          "wood"
+        ],
+        "images": [
+          {
+            "name": "ImphenziaPixPal_Emission",
+            "size": 6820,
+            "sha": "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+          },
+          {
+            "name": "ImphenziaPixPal_BaseColor",
+            "size": 14612,
+            "sha": "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+          },
+          {
+            "name": "PixPal-glTF-metallicRoughness",
+            "size": 307,
+            "sha": "d96a5d35e019fa548e225c66ebd3cfe643910f872fc8122d989ebc1e2560ce76"
+          }
+        ],
+        "animations": [],
+        "degenerate": 0
+      },
+      {
+        "file": "Chars-Gallery-Shelter.blend",
+        "sha": "4208c7465c189f48ae560aeda006cdcec05f6d1c67ccfcbaf1b09fb7c6c2e2fa",
+        "count": 787,
+        "triangles": 9004,
+        "bounds": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -0.28999999165534973,
+            6.559999942779541
+          ]
+        ],
+        "materials": [
+          "beam",
+          "board",
+          "brick",
+          "clay",
+          "concrete",
+          "cream",
+          "grass",
+          "green",
+          "mud",
+          "plaster",
+          "roof",
+          "rooflight",
+          "rust",
+          "sand",
+          "shade",
+          "splash",
+          "steel",
+          "teal",
+          "tread",
+          "trim",
+          "verge",
+          "wood"
+        ],
+        "images": [
+          {
+            "name": "ImphenziaPixPal_Attributes.png",
+            "packed": true,
+            "size": [
+              128,
+              128
+            ]
+          },
+          {
+            "name": "ImphenziaPixPal_BaseColor.png",
+            "packed": true,
+            "size": [
+              128,
+              128
+            ]
+          },
+          {
+            "name": "ImphenziaPixPal_Emission.png",
+            "packed": true,
+            "size": [
+              128,
+              128
+            ]
+          },
+          {
+            "name": "PixPal-glTF-metallicRoughness.png",
+            "packed": true,
+            "size": [
+              128,
+              128
+            ]
+          }
+        ],
+        "animations": [],
+        "degenerate": 0
+      }
+    ],
+    "native_checks": [
+      {
+        "count": 232,
+        "engine": "4.8-stable (official)",
+        "expected": 240,
+        "failures": [
+          [
+            "Classroom 3 access",
+            "lateral",
+            "Room 3 main opening operable leaf · 100deg rest",
+            "(11.12, 2.824875, 0.130277)"
+          ]
+        ],
+        "mode": "closed-door",
+        "pass": true
+      },
+      {
+        "count": 614,
+        "engine": "4.8-stable (official)",
+        "expected": 614,
+        "failures": [],
+        "mode": "combined",
+        "pass": true
+      },
+      {
+        "count": 614,
+        "engine": "4.8-stable (official)",
+        "expected": 614,
+        "failures": [],
+        "mode": "exterior",
+        "pass": true
+      },
+      {
+        "count": 3,
+        "engine": "4.8-stable (official)",
+        "expected": 6,
+        "failures": [
+          [
+            "Blocked gallery drop",
+            "lateral",
+            "Front gallery guard continuous handrail",
+            "(8.4, 2.824924, 1.844714)"
+          ]
+        ],
+        "mode": "guard",
+        "pass": true
+      },
+      {
+        "count": 78,
+        "engine": "4.8-stable (official)",
+        "expected": 240,
+        "failures": [
+          [
+            "Flight 2",
+            "down",
+            "East switchback landing continuous turning slab",
+            "(11.73, 0.62494, 6.82)",
+            0.939166665077209
+          ]
+        ],
+        "mode": "omit-ramp",
+        "pass": true
+      },
+      {
+        "count": 49,
+        "engine": "4.8-stable (official)",
+        "expected": 49,
+        "failures": [],
+        "mode": "stairs",
+        "pass": true
+      },
+      {
+        "count": 70,
+        "engine": "4.8-stable (official)",
+        "expected": 70,
+        "failures": [],
+        "mode": "undercroft",
+        "pass": true
+      }
+    ],
+    "roof_top_matched_hits": {
+      "before": 108,
+      "after": 192,
+      "fixed_samples": 192
+    }
+  },
+  "cold_open_localized_v2": {
+    "exterior": {
+      "mesh_owners": 711,
+      "triangles": 8092,
+      "sha256": "7cf7a7ff80f3b08e96ca0b103abdec1b8ad5a438d142ad044099bedd128a772c",
+      "Godot4.8_imported": true
+    },
+    "editable": {
+      "mesh_owners": 790,
+      "triangles": 9040,
+      "packed_images_exact": 4,
+      "sha256": "cc4f42a39698827ffa8afa7f233c0c5d4e877b5673e503f1ff4b95e65477f0e0",
+      "Blender4.3.2_reopened": true
+    },
+    "optional": {
+      "file_unchanged": true,
+      "mesh_owners": 78
+    }
+  },
+  "localized_static_checks": {
+    "fixture": "model/landing-proof.json",
+    "tread_rays": 400,
+    "landing_support": 600,
+    "landing_clear_before": 470,
+    "landing_clear_after": 563,
+    "stair_queries_exact": 1000,
+    "guard_blocked_before": 6,
+    "guard_blocked_after": 18,
+    "protected_exterior": 679,
+    "protected_native": 758,
+    "full_prior_route_replay": false
+  }
 }
