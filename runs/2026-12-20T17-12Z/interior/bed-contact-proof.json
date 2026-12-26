@@ -1,0 +1,228 @@
+{
+  "baselineCommit": "ea11567cf38367ba04c842a17994e97f06063f26",
+  "originalSourceSha256": "1e4713aa7e6b8dba379bc68b59424a34f65ac53a68ae38a2f8eb8d5888e90a06",
+  "candidateSourceSha256": "ae4ebe8d89b166fc2c174702da99eeb2497a6479ebc5c7ef7e4814f890b561fb",
+  "exteriorSha256": "466d038a658ddd19f1f77113c9a80f6d6b509488163ae0245025c439093513d4",
+  "originalCoreSha256": "52044141a173d192751731304b575c69843aba5e9926b6f9adc7229f6a32ef1e",
+  "candidateCoreSha256": "ae81a7243c810650bc02459ba69e90c91c3af4e4e296db4d63f2ae911e71531d",
+  "nativeGodot4.8": {
+    "STOCK": {
+      "animations": [
+        [
+          "ext",
+          "AnimationPlayer",
+          [
+            "00 All doors synchronized",
+            "Apartment 1 rain-lane door · pivot",
+            "Apartment 2 rain-lane door · pivot",
+            "Apartment 3 rain-lane door · pivot",
+            "Balcony 1 privacy and rain door · pivot",
+            "Balcony 2 privacy and rain door · pivot",
+            "Roof wind-latch door · pivot"
+          ]
+        ]
+      ],
+      "counts": [
+        1335,
+        75,
+        16202,
+        900
+      ],
+      "rows": [
+        {
+          "bed_top": 0.649999976158142,
+          "cover_top": 0.910000026226044,
+          "disabled_side_hits": 0,
+          "door": "ext/Apartment 1 rain-lane door · pivot/Apartment 1 rain-lane door · removable leaf",
+          "door_x": 1.49300003051758,
+          "floor_top": 0.231000006198883,
+          "full_stop": {
+            "owner": "core/Handwoven cover",
+            "x": -2.38984370231628
+          },
+          "gap_m": 0.0990000069141388,
+          "level": 1,
+          "mattress_top": 0.860000014305115,
+          "path_samples": 87,
+          "path_segments": 4,
+          "plinth_stop": {
+            "owner": "core/Bed plinth",
+            "x": -2.39987778663635
+          },
+          "removed_stop": {
+            "owner": "",
+            "x": -2.89999938011169
+          },
+          "side_hits": 0
+        },
+        {
+          "bed_top": 3.76999998092651,
+          "cover_top": 4.03000020980835,
+          "disabled_side_hits": 0,
+          "door": "ext/Apartment 2 rain-lane door · pivot/Apartment 2 rain-lane door · removable leaf",
+          "door_x": 1.49300003051758,
+          "floor_top": 3.3510000705719,
+          "full_stop": {
+            "owner": "core/Handwoven cover_001",
+            "x": -2.38984370231628
+          },
+          "gap_m": 0.0989999771118164,
+          "level": 2,
+          "mattress_top": 3.98000001907349,
+          "path_samples": 87,
+          "path_segments": 4,
+          "plinth_stop": {
+            "owner": "core/Bed plinth_001",
+            "x": -2.39987778663635
+          },
+          "removed_stop": {
+            "owner": "",
+            "x": -2.89999938011169
+          },
+          "side_hits": 0
+        },
+        {
+          "bed_top": 6.8899998664856,
+          "cover_top": 7.15000009536743,
+          "disabled_side_hits": 0,
+          "door": "ext/Apartment 3 rain-lane door · pivot/Apartment 3 rain-lane door · removable leaf",
+          "door_x": 1.49300003051758,
+          "floor_top": 6.47100019454956,
+          "full_stop": {
+            "owner": "core/Handwoven cover_002",
+            "x": -2.38984370231628
+          },
+          "gap_m": 0.0989999771118164,
+          "level": 3,
+          "mattress_top": 7.09999990463257,
+          "path_samples": 87,
+          "path_segments": 4,
+          "plinth_stop": {
+            "owner": "core/Bed plinth_002",
+            "x": -2.39987778663635
+          },
+          "removed_stop": {
+            "owner": "",
+            "x": -2.89999938011169
+          },
+          "side_hits": 0
+        }
+      ]
+    },
+    "CANDIDATE": {
+      "animations": [
+        [
+          "ext",
+          "AnimationPlayer",
+          [
+            "00 All doors synchronized",
+            "Apartment 1 rain-lane door · pivot",
+            "Apartment 2 rain-lane door · pivot",
+            "Apartment 3 rain-lane door · pivot",
+            "Balcony 1 privacy and rain door · pivot",
+            "Balcony 2 privacy and rain door · pivot",
+            "Roof wind-latch door · pivot"
+          ]
+        ]
+      ],
+      "counts": [
+        1335,
+        75,
+        16202,
+        900
+      ],
+      "rows": [
+        {
+          "bed_top": 0.649999976158142,
+          "cover_top": 0.910000026226044,
+          "disabled_side_hits": 0,
+          "door": "ext/Apartment 1 rain-lane door · pivot/Apartment 1 rain-lane door · removable leaf",
+          "door_x": 1.49300003051758,
+          "floor_top": 0.231000006198883,
+          "full_stop": {
+            "owner": "core/Handwoven cover",
+            "x": -2.38984370231628
+          },
+          "gap_m": -0.00100001692771912,
+          "level": 1,
+          "mattress_top": 0.860000014305115,
+          "path_samples": 87,
+          "path_segments": 4,
+          "plinth_stop": {
+            "owner": "core/Bed plinth",
+            "x": -2.39987778663635
+          },
+          "removed_stop": {
+            "owner": "",
+            "x": -2.89999938011169
+          },
+          "side_hits": 9
+        },
+        {
+          "bed_top": 3.76999998092651,
+          "cover_top": 4.03000020980835,
+          "disabled_side_hits": 0,
+          "door": "ext/Apartment 2 rain-lane door · pivot/Apartment 2 rain-lane door · removable leaf",
+          "door_x": 1.49300003051758,
+          "floor_top": 3.3510000705719,
+          "full_stop": {
+            "owner": "core/Handwoven cover_001",
+            "x": -2.38984370231628
+          },
+          "gap_m": -0.000999689102172852,
+          "level": 2,
+          "mattress_top": 3.98000001907349,
+          "path_samples": 87,
+          "path_segments": 4,
+          "plinth_stop": {
+            "owner": "core/Bed plinth_001",
+            "x": -2.39987778663635
+          },
+          "removed_stop": {
+            "owner": "",
+            "x": -2.89999938011169
+          },
+          "side_hits": 9
+        },
+        {
+          "bed_top": 6.88999938964844,
+          "cover_top": 7.15000009536743,
+          "disabled_side_hits": 0,
+          "door": "ext/Apartment 3 rain-lane door · pivot/Apartment 3 rain-lane door · removable leaf",
+          "door_x": 1.49300003051758,
+          "floor_top": 6.47100019454956,
+          "full_stop": {
+            "owner": "core/Handwoven cover_002",
+            "x": -2.38984370231628
+          },
+          "gap_m": -0.000999927520751953,
+          "level": 3,
+          "mattress_top": 7.09999990463257,
+          "path_samples": 87,
+          "path_segments": 4,
+          "plinth_stop": {
+            "owner": "core/Bed plinth_002",
+            "x": -2.39987778663635
+          },
+          "removed_stop": {
+            "owner": "",
+            "x": -2.89999938011169
+          },
+          "side_hits": 9
+        }
+      ]
+    }
+  },
+  "nativeChecks": 5637,
+  "nativeFaults": 0,
+  "nativeSourceSnapshot": {
+    "objectCount": 1421,
+    "meshCount": 1411,
+    "materialCount": 22,
+    "actions": 6,
+    "packedImages": 4,
+    "changedGeometryOwners": 3,
+    "changedVertices": 12
+  },
+  "scope": "localized static bed floor contact repair; exact old 89 controller route not replayed; no physical safety/building approval or performance claim"
+}
