@@ -1,0 +1,26 @@
+{
+  "source_commit": "b976bd29297a0fbbafb3bf8d79918a665d24f468",
+  "exterior_sha256": "6c6af5b8cf31d991f9d08e5175b9bd9b715f50389e1d0ea93796de1ff3ca899f",
+  "optional_core_sha256": "ae81a7243c810650bc02459ba69e90c91c3af4e4e296db4d63f2ae911e71531d",
+  "controller_sha256": "1e141015137dcc5181fe689e6fd185777e00f8eb0b30afcf81e62216af086064",
+  "engine": "Godot 4.8",
+  "instances": 2,
+  "selected_pane": "Street sash 0.0 replaceable glass",
+  "positive_configurations": 2,
+  "stages_each": 7,
+  "rays_combined": 1624,
+  "expected_owner_hits": 1324,
+  "postbaseline_position_matches": 1092,
+  "expected_clear_rays": 300,
+  "effective_transitions_each": 4,
+  "negative_configurations": 4,
+  "scope": "One opaque mesh pane visibility/collision state, same transform and mesh resource, sampled rays, not physical glass fracture, animation or whole building approval. No asset changes.",
+  "logs": {
+    "full-core-final.log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTAGE baseline hits=116 clear=0 transitions=0\nSTAGE detach hits=66 clear=50 transitions=1\nSTAGE detach-idempotent hits=66 clear=50 transitions=1\nSTAGE reset hits=116 clear=0 transitions=2\nSTAGE reset-idempotent hits=116 clear=0 transitions=2\nSTAGE detach-next hits=66 clear=50 transitions=3\nSTAGE reset-next hits=116 clear=0 transitions=4\nPASS mode=full kit=false unchanged_hit_checks=662 transitions=4\n",
+    "full-kit-final.log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTAGE baseline hits=116 clear=0 transitions=0\nSTAGE detach hits=66 clear=50 transitions=1\nSTAGE detach-idempotent hits=66 clear=50 transitions=1\nSTAGE reset hits=116 clear=0 transitions=2\nSTAGE reset-idempotent hits=116 clear=0 transitions=2\nSTAGE detach-next hits=66 clear=50 transitions=3\nSTAGE reset-next hits=116 clear=0 transitions=4\nPASS mode=full kit=true unchanged_hit_checks=662 transitions=4\n",
+    "stale-core-final.log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTAGE baseline hits=116 clear=0 transitions=0\nSTATE MISMATCH stale 0 Street sash 0_0 replaceable glass detached=true visible=false disabled=false\nSTALE visual hidden but native ray still hits selected\n",
+    "stale-kit-final.log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTAGE baseline hits=116 clear=0 transitions=0\nSTATE MISMATCH stale 0 Street sash 0_0 replaceable glass detached=true visible=false disabled=false\nSTALE visual hidden but native ray still hits selected\n",
+    "wrong-core-final.log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTAGE baseline hits=116 clear=0 transitions=0\nSTATE MISMATCH wrong 0 Street sash 0_0 replaceable glass detached=false visible=true disabled=false\nWRONG owner selected ray still hit, sibling ray clear\n",
+    "wrong-kit-final.log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTAGE baseline hits=116 clear=0 transitions=0\nSTATE MISMATCH wrong 0 Street sash 0_0 replaceable glass detached=false visible=true disabled=false\nWRONG owner selected ray still hit, sibling ray clear\n"
+  }
+}
