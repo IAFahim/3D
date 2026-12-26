@@ -1,6 +1,6 @@
 {
   "title": "Dhaka Turncourt Bus Concourse",
-  "status": "Draft \u00b7 not approved",
+  "status": "Draft · not approved",
   "slot_utc": "2026-12-20T17:48:00Z",
   "lane": "urban-infrastructure",
   "base_main": "3d14fd43fc3b893f37b477c7a1ce310e83ffde8d",
@@ -16,9 +16,9 @@
   },
   "public_files": {
     "README.md": {
-      "bytes": 8334,
-      "sha256": "6f8c2be5476f6123647677f8a8239d2c74bbd6c34cb07c57b514753d631200a5",
-      "git_blob": "6f948dac3553433b03b5ca1dee8ee22b3cf12319"
+      "bytes": 9761,
+      "sha256": "4a18f65969a13075a5b67707a2dfd594b256a2c55598c0a6024c4099710507b0",
+      "git_blob": "b07e4d77e9e7f586b3fa42cb472e9a73c6c2f522"
     },
     "Turncourt-Preview.jpg": {
       "bytes": 141362,
@@ -114,6 +114,21 @@
       "bytes": 3141,
       "sha256": "ffa457582b42b7a707663e90e75c858afc9eebde92f0288fb3aeb729b1ce8962",
       "git_blob": "d7e1a2110e16c905d4aea1738535aeca31d76fc8"
+    },
+    "model/basin-access-route.gd": {
+      "bytes": 3726,
+      "sha256": "52f46924558ed57c47ba1e51161721ec80c84e7be579329259398dfe26c458ec",
+      "git_blob": "e590c1ddb7a3d769a332adb7911dec53f74e9d3c"
+    },
+    "model/basin-access-project.godot": {
+      "bytes": 187,
+      "sha256": "e16c50ff4aed547659deb8b58481b7130cb872629584d5c8a5f4d5c6630c6210",
+      "git_blob": "5b78809d351de42ab7c8884d0c084830a9bf823d"
+    },
+    "model/basin-access-native-results.txt": {
+      "bytes": 1655,
+      "sha256": "dc0f06d837ea948ef55d567f44253bf1ed393d9eb7ce6c6cbdb29192bb329eb7",
+      "git_blob": "d543b9ca54934f32c17e698d9c494984e45977ee"
     }
   },
   "cold_open": [
@@ -124,12 +139,12 @@
       "triangles": 12367,
       "bounds": [
         [
-          -100.0,
-          100.0
+          -100,
+          100
         ],
         [
-          -100.0,
-          100.0
+          -100,
+          100
         ],
         [
           -0.25099998712539673,
@@ -295,7 +310,7 @@
         [
           "Passenger-to-bus apron screened crossing",
           "lateral",
-          "Bus apron pedestrian separator \u00b7 post_021",
+          "Bus apron pedestrian separator · post_021",
           "(4.2, 0.186583, -9.909503)"
         ]
       ],
@@ -360,7 +375,7 @@
     "historical628Replay": false
   },
   "roof_repair": {
-    "status": "localized roof visibility correction, Draft \u00b7 not approved",
+    "status": "localized roof visibility correction, Draft · not approved",
     "proof": "roof-repair/roof-repair-proof.json",
     "original_exterior_sha256": "8316cc37c1b8f8ea3ca2b355bb39f873eeb6136705bee5b25fbd531f74f3fbfe",
     "corrected_carriers": 14,
@@ -370,14 +385,14 @@
     "native_godot_matched_rays": 6405,
     "visible_carrier_before": 2285,
     "visible_carrier_after": 0,
-    "max_underside_difference_m": 9.536743199589637e-07,
+    "max_underside_difference_m": 9.536743199589637e-7,
     "prior_seating_occupancy_byte_identical": true,
     "historical628Replay": false,
     "independent_localized_reviews_passed": 3,
     "full_model_approved": false
   },
   "ledge_support_repair": {
-    "status": "localized ticket-counter sign support correction, Draft \u00b7 not approved",
+    "status": "localized ticket-counter sign support correction, Draft · not approved",
     "proof": "ledge-support/ledge-support-proof.json",
     "six_supports": 6,
     "original_exterior_owners_exact": 766,
