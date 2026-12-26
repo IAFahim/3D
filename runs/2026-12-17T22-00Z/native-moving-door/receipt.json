@@ -1,0 +1,31 @@
+{
+  "source_commit": "bab6ade479abf41d7d477ee8854cab81a614ffdc",
+  "source_glb_sha256": "6fb29d8c55fe9ad4f299caa8facc95303d44355510198793a3880b9148dda71c",
+  "source_glb_git": "a67fd9fe6ce52e79f6e3746f9ae98be2139615ef",
+  "engine": "Godot 4.8",
+  "native_rectangular_parts": 4,
+  "angular_step_degrees": 0.25,
+  "outside_pose_checks": 824,
+  "occupied_pose_checks": 413,
+  "blocked_before_degrees": -71,
+  "first_rejected_degrees": -70.75,
+  "hold_ticks": 30,
+  "native_escape_moves": 99,
+  "occupied_support_checks": 130,
+  "max_positive_native_pose_error": 0,
+  "unguarded_detected_degrees": -70.75,
+  "stale_detected_basis_difference": 0.00436331983656,
+  "scope": "Explicit native sampled angular guard, exact imported four convex rectangles, runtime fixture only. Not continuous swept volume, all static environmental clearance, embedded animation, general gameplay controller or full building approval. No asset geometry change.",
+  "hashes": {
+    "project/door.gd": "adaf2aed764bbffa35f9c04f5119691a6cb7a3e38baef67af06dda84f32565d3",
+    "project/doorparts.json": "f4f15b039015fc83aef71140f632684316f633dc66872f8b1a2e07030d90171e",
+    "project/project.godot": "6ebbdf19e2517a656c118e2df66edd593bd3855aaf56c23ed6a14407ed885890",
+    "derive-parts.py": "725ad1c03a27277993a0d43a5bad4c7950c9a537fedab82363e037747b075ed5"
+  },
+  "logs": {
+    "empty": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nPASS mode=empty angle=0.0 checks=824 support=1 pause=false blocked=0.0 walk=0 max_pose_error=0.0\n",
+    "occupied": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nPAUSE angle=-71.0 proposed=-70.75 held=30\nCLEARED positioned=(-0.99, 1.015161, 1.2) moves=99\nPASS mode=occupied angle=0.0 checks=413 support=130 pause=true blocked=-70.75 walk=99 max_pose_error=0.0\n",
+    "unguarded": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nUNGUARDED overlap angle=-70.75 checks=130\n",
+    "stale": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSTALE detected pose_error=0.00436331983656\n"
+  }
+}
