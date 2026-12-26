@@ -1,0 +1,33 @@
+{
+  "baselineCommit": "a7bbde11ec2cef02872afa84b380ee96d76c62f3",
+  "sourceOriginalSha256": "d979ed469c8374fbab294adce0b6ec5256c6e7d23de59022613efc32cb15d8c0",
+  "sourceCorrectedSha256": "882f4f004e4f75c61a599a57bc30a6d7585bf58a08d722ac5bb540c67b3aafc9",
+  "originalExteriorSha256": "37f4c9650b2462f95121b997cf4af991749c4bbaa10247ad1b5d1b927a9d7e59",
+  "correctedExteriorSha256": "34d34e9bde2be68b7fe5da4ce7bd0689dd2d2d3924b5dd4693e509921fc1dc0a",
+  "sourceColdReopen": {
+    "objects": 276,
+    "meshes": 266,
+    "materials": 20,
+    "actions": 8,
+    "packedImages": 4,
+    "changedTransform": "South work court · storage vessel 0, X=-0.18m only"
+  },
+  "nativeGodot4.8": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nstock center_x=-0.12000000476837 stop_x=-0.60008585453033 disabled_stop_x=-0.40000033378601 west_contact=(-0.2492, 0.49, 4.02) planter_ray=South work court · storage vessel 0__collision planter_ray_contact=(0.02, 0.49, 4.02)\ncandidate center_x=-0.30000001192093 stop_x=-0.78027385473251 disabled_stop_x=-0.40000033378601 west_contact=(-0.4292, 0.49, 4.02) planter_ray=Earth inside potting bed__collision planter_ray_contact=(0.02, 0.297, 4.02)\nPASS 22 native import, hit and capsule checks (untimed)\n",
+  "independentGeometry": {
+    "singleNodeDelta": 243,
+    "unchangedMeshOwners": 251,
+    "exactOriginalBINBytes": 460540,
+    "stockIntersectingTriangles": 12,
+    "stockInteriorAreaM2": 0.11349859337885707,
+    "candidateInteriorAreaM2": 0,
+    "gapM": 0.01999999985098838,
+    "supportedBaseVertices": 12,
+    "closedBedFaces": 6,
+    "exactSweptRouteSegmentsPerVersion": 6,
+    "oldReachable": 6521,
+    "newReachable": 6217,
+    "oldReachableNowCoveredByVessel": 304,
+    "openButDisconnected": 0
+  },
+  "scope": "localized repair; original full-compound traversal not replayed; no approval or physical safety certification"
+}

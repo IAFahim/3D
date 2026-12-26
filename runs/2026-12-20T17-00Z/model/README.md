@@ -2,17 +2,31 @@
 
 **Draft · not approved** · Village homes · 2026-12-20 17:00 UTC
 
-![Blender preview of the draft courtyard compound](Preview.jpg)
+![Current corrected draft native render](current-draft.png)
+
+[Original pre-repair preview](Preview.jpg)
 
 An original 19.4 × 16.4 m family compound study: two sleeping ranges and a detached cooking house share a raised, working courtyard. Porch roofs, an offset privacy entry, and rainwater jars are actual modeled geometry. This is a fictional study, not a surveyed house or building-code certification.
 
 - [Editable Blender source](Ullahpara-Courtyard.blend)
 - [Textured exterior GLB](Ullahpara-Courtyard-Exterior.glb) · closed at rest; its animation moves four doors and four shutters.
 - [Separate optional interior GLB](Ullahpara-Courtyard-Interiors.glb)
-- [Draft verification data](Draft-checks.json)
+- [Original draft verification data (before repair)](Draft-checks.json)
 
-The source and both GLBs reopened independently. The exact open exterior passed 625 sampled walking positions, including with the separate interior loaded. Closing the doors blocked all four room approaches in the body-ray check. This is sampled geometry evidence, not engine collision or a full motion sweep.
+Before the localized repair, the original source and both GLBs reopened independently. The exact original open exterior passed 625 sampled walking positions, including with the separate interior loaded. Closing the doors blocked all four room approaches in the body-ray check. This is sampled geometry evidence, not engine collision or a full motion sweep.
 
 The [AUST Journal Ullahpara field study](https://www.aust.edu/storage/files/4gnlx0OObWA3mSORZAVrdIGQ2i7v9xUcAMM18NTP.pdf) informed the courtyard arrangement; no source imagery, plans, or specific home were reproduced. Uses the three main-branch [Imphenzia PixPal CC0](https://imphenzia.com/imphenzia-pixpal) maps. Base color and emission are embedded unchanged; glTF roughness and metallic are a channel conversion from the exact packed Attributes map.
 
 Independent reference alignment, full interaction and engine collision, orbit and LOD GIFs, LODs, billboard, the 1,024-building benchmark, and independent review are still open.
+
+## December 26 localized planter and vessel correction
+
+The south work-court storage vessel intersected the existing solid potting bed. The exact editable source and exterior GLB now move this one vessel 0.18 m west. Nothing else in the native model or exported binary data has been altered.
+
+| Prior contact | Corrected separation |
+| --- | --- |
+| ![Before](vessel-before.png) | ![After](vessel-after.png) |
+
+Native Godot 4.8: 22/22 local import, ray, and moving-capsule checks passed. Actual geometry: 12 intersecting vessel triangles → 0, 20 mm gap, 12/12 floor support points; 251 protected exterior mesh owners and entire original GLB binary chunk identical. Editable Blender source reopened exactly; 275 other object transforms, all 266 meshes, 20 material graphs, 8 actions and 4 packed image bytes are unchanged. The 25 mm local footprint audit removed 304 previously reachable samples but created no disconnected open ground; this is an intended occupied-footprint tradeoff, not a claim that every original walking point stays clear. [Localized verification](Vessel-repair-checks.json).
+
+**Draft only.** The earlier 625-position full-compound sample was on the original draft and was not rerun. No approval, whole-compound controller behavior, LOD or benchmark claim.
