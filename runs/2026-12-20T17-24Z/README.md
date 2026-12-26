@@ -4,7 +4,9 @@
 
 This original Old Dhaka study is a fictional, abandoned late-Mughal-influenced bathhouse. It is not a reconstruction of Lalbagh Fort or any known address. The main room has an actual hollow masonry dome with three modeled openings, not a closed ceiling beneath a decorative dome. A smaller barrel-vaulted cool room opens onto a wet service court with a protected outlook. The conserved entrance and ruined service wing are visibly distinct. Existing water geometry represents standing rainwater, not a working bath or water simulation.
 
-![Native model preview, not an independent reference](Buriganga-Preview.jpg)
+![Current corrected draft render](render/current-draft.png)
+
+[Original draft preview (before localized attachment repair)](Buriganga-Preview.jpg)
 
 | Files | Contents |
 | --- | --- |
@@ -14,7 +16,7 @@ This original Old Dhaka study is a fictional, abandoned late-Mughal-influenced b
 
 Coordinates are meters. Blender uses Z up and the entrance faces negative Y; the GLB uses normal glTF Y-up conversion. Site extent is approximately 17.37 × 16.25 m; the main dome reaches 5.44 m above datum. The playable route starts at street level, rises by two 100 mm steps to the +0.20 m floor, passes the main and cool rooms and opens into the east service court. Not all modeled ground is advertised as a playable route. No climb, functioning plumbing, roof access, or underground heating is claimed.
 
-## Verified in this draft
+## Verified on the original draft (before the localized repair)
 
 The Blender file and both GLBs opened from fresh processes. The exact GLB in Godot 4.8 cleared 49 round-trip route checkpoints with and without optional fittings using a 0.46 m wide × 1.79 m tall CharacterBody3D. Its interior exclusion gate and all four tested exterior fence approaches blocked the proxy; omitting the portico floor failed at the second step. This tests collision on one specified route, not all engine controls, jumping, or Unity. Sampled arch headroom is at least 2.306 m across the middle 0.64 m of each of four openings. Narrow masonry bearing closures eliminated 246 missing ray hits along the cool-room vault in matched Blender/export checks without changing the four arch clearance profiles.
 
@@ -22,4 +24,16 @@ The Blender file and both GLBs opened from fresh processes. The exact GLB in God
 
 ## Open gates
 
-The preview is a real render of this draft, not an independent orthographic source reference. The independent transparent reference set, matched renders, orbit and LOD transition GIFs, portable LODs/billboard, formal review rounds, and 1,024-instance benchmark are still open. The extant locks are static conservation barriers, not working historic doors. No release or approval is claimed.
+The previews are real native model renders, not an independent orthographic source reference. The independent transparent reference set, matched renders, orbit and LOD transition GIFs, portable LODs/billboard, formal review rounds, and 1,024-instance benchmark are still open. The extant locks are static conservation barriers, not working historic doors. No release or approval is claimed.
+
+## December 26 localized attachment correction
+
+Both terracotta string courses on the cool-room barrel vault were detached from their sloped backing in the original draft. The editable Blender source now shears only the 16 depth vertices of the two bands; their approximately 69 mm thickness and distinct relief profiles remain. No other mesh owners or optional fittings were changed.
+
+| Original detail | Corrected detail |
+| --- | --- |
+| ![Before](render/attachment-before.png) | ![After](render/attachment-after.png) |
+
+Matched native Blender checks: 846 contact rays, original gaps 49.05–194.20 mm, corrected horizontal embed 0.99987–1.00011 mm. Godot 4.8 repeated 846 local contact rays (0.9501–1.0107 mm positive), 168 capsule queries and 16 clearance queries unchanged; 522 other exterior owners unchanged. All 529 primitives (9,194 triangles) agree with a fresh native GLB re-export. Three independent scoped geometry reviews and a matched visual review passed. [Check results](model/attachment-proof.json).
+
+**Still draft, not approved.** This localized static correction has not rerun the original 49-point playable route, artistic gates, LODs or performance tests. No real-world structural or safety certification is implied.
