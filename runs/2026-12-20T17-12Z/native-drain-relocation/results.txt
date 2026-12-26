@@ -1,0 +1,34 @@
+=== core-full-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RELOCATION kit=false states=7 checks=518 max_error=0.00000002980232 restore=0.0
+
+=== core-stale-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK stale selected still at old .07m native collision Native_Lift-out street-drain grate_008
+
+=== core-wrong-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK wrong selected still at old .07m native collision Native_Lift-out street-drain grate_008
+
+=== kit-full-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RELOCATION kit=true states=7 checks=518 max_error=0.00000002980232 restore=0.0
+
+=== kit-stale-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK stale selected still at old .07m native collision Native_Lift-out street-drain grate_008
+
+=== kit-wrong-final.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK wrong selected still at old .07m native collision Native_Lift-out street-drain grate_008
+
+=== initial fixture count setup error (not counted) ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ERROR exterior count 1335
