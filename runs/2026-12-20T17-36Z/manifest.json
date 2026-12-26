@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 8387,
-      "sha256": "f23be90ad63353938703e959cc021b8f8ddcab6e7db479a0c6dcd31768d63f9b",
-      "git_blob": "7e9964247b6983ef876705aedaec0e4de082438a"
+      "bytes": 9925,
+      "sha256": "198a2d2ea738fa508519180fa444ff1baf9e5ef0814795628f729ea88d2555e0",
+      "git_blob": "3a9d55a1542843634ce83a4c440a4d19adccc7fa"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -101,6 +101,56 @@
       "bytes": 382242,
       "sha256": "d998c763c24f080fdab30fdb1b6936f8e7670d584c1048edd4a76a7dab63b2cd",
       "git_blob": "55b23455a117b7f93b02f114266e06caa20f6d06"
+    },
+    "model/room1-local/REPLAY.md": {
+      "bytes": 1412,
+      "sha256": "1a5ac808963d739c742da8936c57cec97c768e5faa894a481b0bf7dfc3421c7f",
+      "git_blob": "ea0d98f4a0e46a37f202b42777d5c8d4dfa19748"
+    },
+    "model/room1-local/candidate-diagnostic.gd": {
+      "bytes": 20461,
+      "sha256": "9d1416429b29c8ae931afc17f1ee4cfc281e5fe2129f461c7de6752557a0c828",
+      "git_blob": "ee1a0943866c8c286d0b57f248be8e9e8af7963e"
+    },
+    "model/room1-local/candidate-diagnostic.json": {
+      "bytes": 3483,
+      "sha256": "c03bba5800ba41d44f1d953321df4fefbaa3f494b8acf165c5bbd8fcc3544b8f",
+      "git_blob": "b068498a0f0c9db3feb48deba9ac18ec0177d159"
+    },
+    "model/room1-local/candidate-slide.gd": {
+      "bytes": 19328,
+      "sha256": "6ab44e059a762f9fe55704905071541e8ff1106d525e30436710a72ca4706c9e",
+      "git_blob": "fb89375a86e1d236ac36313bdcdf2a4e8eaff099"
+    },
+    "model/room1-local/candidate-slide.json": {
+      "bytes": 131022,
+      "sha256": "0648604885726f3a6ba5bb0d1bc9f3dc141d07da384e6469c046232b983f5b49",
+      "git_blob": "a9d7a036b4a2152e6b67abc5debacac5ea48417c"
+    },
+    "model/room1-local/project.godot": {
+      "bytes": 196,
+      "sha256": "1d22ea343896d7ffddde8b9ba055aa1562e5ebb6964ab87b292f55bdae349043",
+      "git_blob": "1f3fab449e3e423cb762f1cf46e6f8de4d212861"
+    },
+    "model/room1-local/stock-diagnostic.gd": {
+      "bytes": 20461,
+      "sha256": "5162c4e8dc6f512b6da685de74692b5ebeca7ffee6e669fa2ba2e8ce7f3b479f",
+      "git_blob": "cd9720dfab37a8e5db6e7ff999ec602badcabe27"
+    },
+    "model/room1-local/stock-diagnostic.json": {
+      "bytes": 3483,
+      "sha256": "17b069c96c4d035731ab1a29e377cd643680bde4282764fd52cbb812cfc22f9b",
+      "git_blob": "e5b82c59081e181c782eb774f688eb3faf83c49b"
+    },
+    "model/room1-local/stock-slide.gd": {
+      "bytes": 19328,
+      "sha256": "4f7aa27dd1705525070222c727d60a5094d3af357bf0f1ed687d28d87cb2df09",
+      "git_blob": "3be918ad0555552ac7de9ed89b65d02316c94abc"
+    },
+    "model/room1-local/stock-slide.json": {
+      "bytes": 131022,
+      "sha256": "83e76811c90ff6df598ba834a58ba6af7c2215134703c8e6642ddb0aa09cc95a",
+      "git_blob": "4f7dc2872bf5450a6a3a794fa06da86dbdcd02f2"
     }
   },
   "typology": [
@@ -464,5 +514,31 @@
     "geometry_changed": false,
     "full_prior_route_replay": false,
     "fixture_dir": "model/stair-calibration"
+  },
+  "room1_local_native_diagnostic": {
+    "fixture": "model/room1-local",
+    "old_foot_below_deck_m": 0.00291037559509277,
+    "old_hit_owner": "Continuous classroom and gallery structural deck",
+    "old_hit_normal": [
+      0,
+      1,
+      0
+    ],
+    "positive_query_at_deck_plus_m": 0.0003,
+    "positive_query_clear": true,
+    "old_style_lateral_step_passed": false,
+    "local_slide_forward_steps_each": 46,
+    "local_slide_reverse_steps_each": 46,
+    "local_total_steps": 184,
+    "max_stride_m": 0.0300000905990601,
+    "return_position_error_m": 7.128715515e-05,
+    "matching_contact_support_and_movement_records": true,
+    "no_nonfloor_collisions": true,
+    "local_start_near_doorway": true,
+    "full_stair_to_room_continuity": false,
+    "descent": false,
+    "optional_kit": false,
+    "geometry_changed": false,
+    "timing": false
   }
 }

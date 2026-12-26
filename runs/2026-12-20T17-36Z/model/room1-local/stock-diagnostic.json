@@ -1,0 +1,178 @@
+{
+  "capsule": [
+    0.6,
+    1.8
+  ],
+  "engine": "4.8-stable (official)",
+  "errors": [],
+  "floor_owner": "Continuous classroom and gallery structural deck",
+  "floor_y": 2.75999999046326,
+  "local_forward": {
+    "at": [
+      1.12000000476837,
+      2.75984311103821,
+      -0.159999415278435
+    ],
+    "collision": {
+      "hit": true,
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "owner": "Continuous classroom and gallery structural deck",
+      "point": [
+        1.12000000476837,
+        2.75999999046326,
+        -0.159999415278435
+      ],
+      "remainder": [
+        0.0,
+        0.0,
+        -0.0299999993294477
+      ],
+      "travel": [
+        0.0,
+        0.00296807289123535,
+        0.0
+      ]
+    },
+    "reason": "actual lateral collision",
+    "samples": [],
+    "success": false
+  },
+  "local_return": {
+    "reason": "local forward incomplete; no relocation",
+    "success": false
+  },
+  "old_foot": [
+    1.12000000476837,
+    2.75708961486816,
+    -0.159999415278435
+  ],
+  "old_gap_m": -0.00291037559509277,
+  "old_up_no_recovery": {
+    "hit": true,
+    "lift_m": 0.0149103755950928,
+    "normal": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "owner": "Continuous classroom and gallery structural deck",
+    "point": [
+      1.12000000476837,
+      2.75999999046326,
+      -0.159999415278435
+    ],
+    "pose": [
+      1.12000000476837,
+      2.75708961486816,
+      -0.159999415278435
+    ],
+    "recovery_as_collision": false,
+    "remainder": [
+      0.0,
+      0.0149103756994009,
+      0.0
+    ],
+    "travel": [
+      0.0,
+      0.00278139114379883,
+      0.0
+    ]
+  },
+  "old_up_recovery": {
+    "hit": true,
+    "lift_m": 0.0149103755950928,
+    "normal": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "owner": "Continuous classroom and gallery structural deck",
+    "point": [
+      1.12000000476837,
+      2.75999999046326,
+      -0.159999415278435
+    ],
+    "pose": [
+      1.12000000476837,
+      2.75708961486816,
+      -0.159999415278435
+    ],
+    "recovery_as_collision": true,
+    "remainder": [
+      0.0,
+      0.0149103756994009,
+      0.0
+    ],
+    "travel": [
+      0.0,
+      0.00278139114379883,
+      0.0
+    ]
+  },
+  "original_sha": "bdaadbce8c7c0e6d79eb4ee94525734b58dfd8af109178e4e65daf58e7cad13c",
+  "positive_up_no_recovery": {
+    "hit": false,
+    "lift_m": 0.012,
+    "pose": [
+      1.12000000476837,
+      2.76029992103577,
+      -0.159999415278435
+    ],
+    "recovery_as_collision": false
+  },
+  "positive_up_recovery": {
+    "hit": false,
+    "lift_m": 0.012,
+    "pose": [
+      1.12000000476837,
+      2.76029992103577,
+      -0.159999415278435
+    ],
+    "recovery_as_collision": true
+  },
+  "scope": "native headless game movement only",
+  "spawn_foot": [
+    1.12000000476837,
+    2.75687503814697,
+    -0.159999415278435
+  ],
+  "spawn_settle": {
+    "hit": true,
+    "normal": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "owner": "Continuous classroom and gallery structural deck",
+    "point": [
+      1.12000000476837,
+      2.75999999046326,
+      -0.159999415278435
+    ],
+    "remainder": [
+      0.0,
+      -0.0118749998509884,
+      0.0
+    ],
+    "travel": [
+      0.0,
+      -0.0201250016689301,
+      0.0
+    ]
+  },
+  "stock_meshes": 708,
+  "stock_owners": {
+    "colliders": 708,
+    "floor_ray_owners": 20,
+    "omitted": [],
+    "open_room1_leaf": 1,
+    "original_east_rails": 11,
+    "original_treads": 16,
+    "original_west_rails": 11,
+    "source": 708
+  }
+}
