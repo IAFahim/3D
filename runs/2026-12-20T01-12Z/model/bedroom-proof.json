@@ -1,0 +1,173 @@
+{
+  "status": "draft; scoped geometry and native fixture only",
+  "stockCommit": "f855056c1a97c34cd9e63092bf94aca3f87e84b8",
+  "author": {
+    "target": "203 garden optional bedroom divider 2",
+    "leaf": "608 garden optional bedroom privacy leaf 2",
+    "guidePart": 608,
+    "protectedOwners": 607,
+    "targetTriangles": 28,
+    "leafTriangles": 12,
+    "oldTriangleCount": 7296,
+    "newTriangleCount": 7324,
+    "targetVolume": 1.940525577664142,
+    "leafVolume": 0.07704000001370893,
+    "hinge": [
+      3.049999952316284,
+      -12.555000305175781,
+      7.849999904632568
+    ],
+    "uv": [
+      0.16796875,
+      0.49609375
+    ],
+    "leafProps": {
+      "guidePart": 608,
+      "exactOBJName": "interior__garden_optional_bedroom_privacy_leaf_2",
+      "role": "Removable interior panels",
+      "guideSupport": false,
+      "surfaceRole": "interior",
+      "optional": true,
+      "hingeAxis": "local +Z (Blender), +Y (glTF)",
+      "closedAngleDegrees": 0,
+      "openAngleDegrees": -90
+    }
+  },
+  "graft": {
+    "protectedOwners": 607,
+    "protectedOriginalBinaryBytes": 481628,
+    "stockSHA256": "700d06d588072887f8108e620ed82ce949884ecbdde90ce7805198b2ac63516a",
+    "candidateSHA256": "d62aa056f3fefded7b13253b33c3fc69ee938da0992aee3eb584bd4119d72a1f",
+    "targetMesh": 414,
+    "newMesh": 608,
+    "newNode": 608,
+    "nativeAttributeEquality": true
+  },
+  "cold_reopen": {
+    "meshOwners": 609,
+    "triangles": 7324,
+    "packedImages": [
+      [
+        "ImphenziaPixPal_Attributes.png",
+        869,
+        "30474f4b497a7bcc5f2315b432ae172ed4a714c264b6196a81b78fdb9bcefad9"
+      ],
+      [
+        "ImphenziaPixPal_BaseColor.png",
+        14612,
+        "ddf191b01d541ccde7fafeac9e9865e75543b5cfa9cff0b82453fa45d23aeea5"
+      ],
+      [
+        "ImphenziaPixPal_Emission.png",
+        6820,
+        "088aa152d78a1536953812ebf8e9c3a2bef8dd4a8ec24057c25f9fa2d1df7165"
+      ]
+    ],
+    "snapshotExact": true
+  },
+  "actual_native_runs": {
+    "stock_closed": {
+      "blockers": {
+        "owner_203": 3
+      },
+      "failed": false,
+      "floor_failures": 0,
+      "last_position": [
+        3.5,
+        8.72534847259521,
+        12.2686595916748
+      ],
+      "max_horizontal_error_m": 0.0630683898925781,
+      "mode": "closed",
+      "positive": false,
+      "samples": 432,
+      "stopped": true
+    },
+    "stock_no_kit": {
+      "blockers": {},
+      "failed": false,
+      "floor_failures": 0,
+      "last_position": [
+        12.3999996185303,
+        8.72541999816895,
+        10.4650001525879
+      ],
+      "max_horizontal_error_m": 0.000188827514648438,
+      "mode": "no-kit",
+      "positive": true,
+      "samples": 986,
+      "stopped": false
+    },
+    "candidate_open": {
+      "blockers": {},
+      "failed": false,
+      "floor_failures": 0,
+      "last_position": [
+        12.3999996185303,
+        8.72541999816895,
+        10.4650001525879
+      ],
+      "max_horizontal_error_m": 0.000188827514648438,
+      "mode": "open",
+      "native_swing_hits": 0,
+      "native_swing_samples": 361,
+      "positive": true,
+      "samples": 986,
+      "stopped": false
+    },
+    "candidate_closed": {
+      "blockers": {
+        "owner_608": 3
+      },
+      "failed": false,
+      "floor_failures": 0,
+      "last_position": [
+        3.5,
+        8.72542572021484,
+        12.3048076629639
+      ],
+      "max_horizontal_error_m": 0.0518102645874023,
+      "mode": "closed",
+      "native_swing_hits": 0,
+      "native_swing_samples": 361,
+      "positive": false,
+      "samples": 433,
+      "stopped": true
+    },
+    "candidate_no_kit": {
+      "blockers": {},
+      "failed": false,
+      "floor_failures": 0,
+      "last_position": [
+        12.3999996185303,
+        8.72541999816895,
+        10.4650001525879
+      ],
+      "max_horizontal_error_m": 0.000188827514648438,
+      "mode": "no-kit",
+      "native_swing_hits": 0,
+      "native_swing_samples": 361,
+      "positive": true,
+      "samples": 986,
+      "stopped": false
+    }
+  },
+  "independentScopedReviews": 3,
+  "p1p2": 0,
+  "candidateBlendSha256": "10d5b65521b18e2ed3070cc3622565906d8f1e702d4a3fd6564e0d6fa9cabbf1",
+  "candidateGlbSha256": "d62aa056f3fefded7b13253b33c3fc69ee938da0992aee3eb584bd4119d72a1f",
+  "limitations": [
+    "Small capsule and existing rear landing only.",
+    "Static placed leaf and discrete shape queries, no dynamic door or actual gameplay controller.",
+    "No full stair, LOD, independent reference art, mobile performance or whole model approval.",
+    "Stock startup fontconfig/log-directory warnings; intended physics result recorded."
+  ],
+  "render_receipts": {
+    "before": "33a82e3102c908ead4daf34fa2e722a741c3528de7f24ac0932c450e7b2e4a8d",
+    "open": "5645d700d9e868492997a10256ddfb30b1d1b14b2831dbced065d55e12a864cf",
+    "closed": "cfa6c725f48947544df16dfe513a47877129373ecc2744acc4bc0222b5148145",
+    "reverse": "303d6940381fd69e5210f02ac8f5505c44da76c2b8002ebf56a0a6839da77132",
+    "full": "d06c8a7f0555b640c6b312c3566768b3c321de24188b2e0436663eb131f2b095"
+  },
+  "render_note": "Actual controlled Blender 4.3.2 CPU renders; preview lighting/camera only, no separate reference or art approval."
+}
