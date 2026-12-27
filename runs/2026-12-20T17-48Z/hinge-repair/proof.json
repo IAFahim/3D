@@ -1,0 +1,52 @@
+{
+  "scope": "Localized modeled attachment of two original open restroom leaves. Draft, not approved. Fixed sampled poses; not continuous animation/collision, structural or whole-building assessment.",
+  "parent": "c33f658c8e9b7c1b5be0e32b05af0aa776a633dd",
+  "source": {
+    "original_sha256": "d037b2fa17d4cdcdcbd057ac755a90d09b174bf31e6ab5a42a8b43b4635b0268",
+    "candidate_sha256": "f5bb2be68e8fe26da7e0da52285fe581d21a27a3fa003adc8c860aa23bedd6b9",
+    "protected_mesh_records": 903,
+    "new_meshes": 8,
+    "packed_images_protected": 4
+  },
+  "exterior": {
+    "original_sha256": "0736a8add9c752d4d18ba854dd5b56e707d23b1496c59f3fb2264b501652022b",
+    "candidate_sha256": "ff532d595f9e65e3030b1c076c57ee70eb9b7ca2895f018cb77b73c38808752f",
+    "protected_mesh_and_node_owners": 772,
+    "protected_accessors": 2376,
+    "protected_buffer_views": 2379,
+    "protected_BIN_prefix_bytes": 700036,
+    "appended_BIN_bytes": 15792,
+    "mesh_additions": "4 navy brackets and 4 navy pins; no original geometry moved"
+  },
+  "kit": {
+    "sha256": "df40590f25a582d10b574b6174ea268d9371cc20df7090245c8e87f86703c110",
+    "owners": 130,
+    "changed": false
+  },
+  "hardware": {
+    "geometry": "four 36x27x80 mm brackets and four 30mm diameter x80mm high closed 16-sided pins; 2 per leaf, at unchanged x16.8/19.01 pivot z.096 and y.45/1.95",
+    "modeled_original_gap_mm": 31,
+    "jamb_embed_mm": 4.99999895692,
+    "pin_bracket_overlap_mm": 4.6970397234
+  },
+  "native": {
+    "engine": "Godot 4.8",
+    "original_attachment_samples": 0,
+    "candidate_attachment_samples": 36,
+    "fixed_poses_per_arm": 626,
+    "pose_angles": "two leaves, [-180,-102] degrees, quarter-degree samples; test arc not authored animation",
+    "own_pin_interior_points": 1252,
+    "min_bracket_clearance_mm": 8.99992632866,
+    "matched_basin_routes_per_arm": 4,
+    "samples_per_route": 630,
+    "route_checks_per_arm": 2520,
+    "route_matched_summary_exact": true,
+    "max_foot_deviation_mm": 0.4269361496,
+    "max_lateral_mm": 0.0008392334
+  },
+  "restrictions": [
+    "No continuous authored door animation or swept full-scene collision test",
+    "No actual hand use, structural safety, building-code or accessibility certification",
+    "Independent references, full LODs, timed performance and whole-model review remain open"
+  ]
+}

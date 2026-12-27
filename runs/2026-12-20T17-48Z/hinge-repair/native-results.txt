@@ -1,0 +1,61 @@
+=== original-contact.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+JAMBS [&"Service pod entrance nib", &"Service pod entrance nib_001", &"Service pod entrance nib_002"] LEAVES [&"Named restroom leaf, outward and resting open", &"Named restroom leaf, outward and resting open_001"] BRACKETS [] PINS []
+CONTACTS 0 /36 min_jamb=1.0 min_pin=1.0
+POSES 626 own_hinge_contacts=0 bracket_clear_m=0.00899992632866
+
+=== candidate-contact.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+JAMBS [&"Service pod entrance nib", &"Service pod entrance nib_001", &"Service pod entrance nib_002"] LEAVES [&"Named restroom leaf, outward and resting open", &"Named restroom leaf, outward and resting open_001"] BRACKETS [&"Restroom 1 lower hinge bracket", &"Restroom 1 upper hinge bracket", &"Restroom 2 lower hinge bracket", &"Restroom 2 upper hinge bracket"] PINS [&"Restroom 1 lower hinge pin", &"Restroom 1 upper hinge pin", &"Restroom 2 lower hinge pin", &"Restroom 2 upper hinge pin"]
+CONTACTS 36 /36 min_jamb=0.00499999895692 min_pin=0.0046970397234
+POSES 626 own_hinge_contacts=1252 bracket_clear_m=0.00899992632866
+
+=== original-core-east.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=true kit=false pos=(18.495, 1.075427, -1.749999) own= own_point=<null> cross=Native_Service pod solid partition_001 cross_point=(17.825, 1.31568, -1.941885)
+ROUNDTRIP east=true kit=false checks=630 max_foot=0.0004269361496 max_lateral=0.0000008392334 end=(18.495, 1.075427, 1.4)
+
+=== original-core-west.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=false kit=false pos=(16.23, 1.075427, -1.749999) own= own_point=<null> cross=Native_Service pod solid partition_001 cross_point=(17.635, 1.201013, -2.105696)
+ROUNDTRIP east=false kit=false checks=630 max_foot=0.0004269361496 max_lateral=0.00000045776367 end=(16.23, 1.075427, 1.4)
+
+=== original-kit-east.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=true kit=true pos=(18.495, 1.075427, -1.749999) own=Native_Separate service ceramic basin_001 own_point=(18.585, 1.09, -2.264286) cross=Native_Service pod solid partition_001 cross_point=(17.825, 1.31568, -1.941885)
+ROUNDTRIP east=true kit=true checks=630 max_foot=0.0004269361496 max_lateral=0.0000008392334 end=(18.495, 1.075427, 1.4)
+
+=== original-kit-west.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=false kit=true pos=(16.23, 1.075427, -1.749999) own=Native_Separate service ceramic basin own_point=(16.37571, 1.09, -2.264286) cross=Native_Service pod solid partition_001 cross_point=(17.635, 1.201013, -2.105696)
+ROUNDTRIP east=false kit=true checks=630 max_foot=0.0004269361496 max_lateral=0.00000045776367 end=(16.23, 1.075427, 1.4)
+
+=== candidate-core-east.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=true kit=false pos=(18.495, 1.075427, -1.749999) own= own_point=<null> cross=Native_Service pod solid partition_001 cross_point=(17.825, 1.31568, -1.941885)
+ROUNDTRIP east=true kit=false checks=630 max_foot=0.0004269361496 max_lateral=0.0000008392334 end=(18.495, 1.075427, 1.4)
+
+=== candidate-core-west.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=false kit=false pos=(16.23, 1.075427, -1.749999) own= own_point=<null> cross=Native_Service pod solid partition_001 cross_point=(17.635, 1.201013, -2.105696)
+ROUNDTRIP east=false kit=false checks=630 max_foot=0.0004269361496 max_lateral=0.00000045776367 end=(16.23, 1.075427, 1.4)
+
+=== candidate-kit-east.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=true kit=true pos=(18.495, 1.075427, -1.749999) own=Native_Separate service ceramic basin_001 own_point=(18.585, 1.09, -2.264286) cross=Native_Service pod solid partition_001 cross_point=(17.825, 1.31568, -1.941885)
+ROUNDTRIP east=true kit=true checks=630 max_foot=0.0004269361496 max_lateral=0.0000008392334 end=(18.495, 1.075427, 1.4)
+
+=== candidate-kit-west.log ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=false kit=true pos=(16.23, 1.075427, -1.749999) own=Native_Separate service ceramic basin own_point=(16.37571, 1.09, -2.264286) cross=Native_Service pod solid partition_001 cross_point=(17.635, 1.201013, -2.105696)
+ROUNDTRIP east=false kit=true checks=630 max_foot=0.0004269361496 max_lateral=0.00000045776367 end=(16.23, 1.075427, 1.4)
