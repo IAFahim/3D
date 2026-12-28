@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ERROR: floor { "position": (-4.65, 0.24, -7.92), "normal": (0.0, 1.0, 0.0), "face_index": 11, "collider_id": 45332040083, "collider": N_North two-room sleeping range · brick plinth:<StaticBody3D#45332040083>, "shape": 0, "rid": RID(3861175599126) }
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] fail (res://bed-proof.gd:8)
+       [1] run (res://bed-proof.gd:43)

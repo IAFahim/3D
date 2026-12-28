@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Ullahpara optional bed proof"
+[rendering]
+renderer/rendering_method="gl_compatibility"

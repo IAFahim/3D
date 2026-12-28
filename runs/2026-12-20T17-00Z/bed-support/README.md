@@ -1,0 +1,26 @@
+# Ullahpara optional beds — localized modeled support repair
+
+**Draft, not approved.** Exact published draft `0fd2a7c189fd567d172e1812a11a711775a6f179`; main index `65487bf9b08c7b1377e704a0eecb7f67bd0309a7` at acquisition. Original Blender Git blob `dc545fd0fcb2353dadd239368e29d6660a0d4492`, SHA-256 `882f4f004e4f75c61a599a57bc30a6d7585bf58a08d722ac5bb540c67b3aafc9`. Exterior Git blob `cb825f32dcd9f520f4301e44a28fb7932f090113`, SHA-256 `34d34e9bde2be68b7fe5da4ce7bd0689dd2d2d3924b5dd4693e509921fc1dc0a` (unchanged). Original optional interiors Git blob `53a0d99ee3c41cbcbd7e9af3db52f20bee413405`, SHA-256 `9497849ad655482026fcd064661416a233f4dcab501e7c12545f1cc6c08488a0`.
+
+Three existing optional interior bed-frame meshes (owners 0, 3, 7) are each a twelve-triangle box, underside at 0.415 m, above the corresponding existing finished threshold and coplanar brick plinth top at 0.240 m, with no modeled support. Actual world-space triangle audit confirmed a 175 mm unobstructed gap at 60 future support samples; the nearest matching wall broad-phase clearance is ≥185 mm. The three original bedding and headrest assemblies remain untouched; no change to other furniture or previous vessel, privacy and door/shutter checks.
+
+Added 12 matching Raw dark sal wood feet, each 75×75×177 mm, four per bed, centers 120 mm inside both frame footprint edges, world y .239… .416 m, giving nominal 1 mm modeled overlap with floor and frame. GLB world x/z centers:
+- North room 1: x −4.65, −3.33; z −7.92, −6.10.
+- North room 2: x 2.03, 3.35; z −7.92, −6.10.
+- East grandparents room: x 6.28, 8.10; z 2.68, 4.00.
+
+Candidate editable source `c428c0d6b17a8240991b2ab16b446be21f81683a39888bc288db462529487216`; candidate optional interiors `05c17a86e3ba78eae2c04df3a91a93b829ee54bc803e4e532338bcdf622c9cb9`. Original 276 source objects, all 20 node material graphs, eight actions and four images' packed bytes and original relative image filepath strings unchanged on independent reopen. Original kit 13 nodes/meshes/referenced accessors and views, materials, textures, images and all 33,596 BIN bytes preserved. Twelve added meshes/geometry copied from reopened selected-only Blender export `57f2b335363211391bc6b15ff137ac14b5c7651b0f9a133ae2a9dd3a5242f7b9`, which is byte-identical to initial selected export. No unrelated full re-export. Core/exterior byte-identical. Existing CC0 palette only; no new external assets.
+
+Actual native Godot 4.8 on original/candidate/candidate-with-leg-collisions-disabled: 60 named floor hits and 60 frame underside hits in every arm; support top/bottom rays 0+0 → 60+60 → 0+0, 1 mm modeled overlap and intended same leg top/bottom owner. Initial untargeted floor ray hit the coplanar original plinth; preserved diagnostic and used separate intended floor/frame layer flags (all geometry retained in occupancy mask). Actual upright capsule (radius .23 m, height 1.79 m, foot .241 m) intersection masks identical across all three arms: 5,384 sampled poses in three affected rooms, 2,004 occupied. Mask SHA-256 `6d81b76dd544692ff3f65cf926a8edf92f6ad7aae7394770988563cdd00c099d`. Across three local adjacent-bed corridors, 169 floor-supported native swept-capsule shape-cast increments per arm unchanged. This is a bounded standing/collision result, not crouched access under the bed or a CharacterBody gameplay controller replay. The historical original 625 positions were not rerun.
+
+Matched real Blender Cycles CPU detail panels, 16 samples, 320×210 per room, combined 960×238 labeled pair: [Before](before.png) SHA `ae120e058bba84ac620701cc0ecbc70d318fda173cd85113e54050bb1b5c7941`, [After](after.png) SHA `f314b188bca86d10b9088659e71b5d6cb8e397be9f59dea064810a27b4174fb0`. Same camera, lighting, resolution and material per matched panel; render-only cutaway isolates actual beds and their actual floor positions, hiding unrelated geometry identically. Shows visible support on each bed; not an overall room visual-quality verdict.
+
+No structural claim, full-building approval, timing, additional LOD, old route replay, Unity integration claim.
+
+## Reproduce the bounded native fixture
+
+In a scratch Godot 4.8 project with `project.godot` and `bed-proof.gd` from this folder, copy the unchanged exterior GLB as `exterior.glb`, the original interiors from pinned commit `0fd2a7c189fd567d172e1812a11a711775a6f179` as `original-kit.glb`, and the updated interiors as `candidate-kit.glb`. Import all three files. Run `godot --headless --path . --script res://bed-proof.gd -- original`, then `candidate` and `removed`. The latter disables only the new support colliders. The three expected result logs and the exact shared standing mask are included. The initial coplanar-floor tie diagnostic is historical and is not a failing final control.
+
+## Final editable-file path hygiene
+
+The four packed-image descriptor paths were normalized to their existing relative image paths. No new source or asset was included. The image bytes, decoded RGBA pixels, all 288 objects (including the twelve added feet), 20 material graphs, eight actions, and the selected-only foot export remain identical to the reviewed geometry revision. This descriptor-only cleanup did not change the optional GLB, exterior, geometry or renders.

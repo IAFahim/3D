@@ -30,3 +30,13 @@ The south work-court storage vessel intersected the existing solid potting bed. 
 Native Godot 4.8: 22/22 local import, ray, and moving-capsule checks passed. Actual geometry: 12 intersecting vessel triangles → 0, 20 mm gap, 12/12 floor support points; 251 protected exterior mesh owners and entire original GLB binary chunk identical. Editable Blender source reopened exactly; 275 other object transforms, all 266 meshes, 20 material graphs, 8 actions and 4 packed image bytes are unchanged. The 25 mm local footprint audit removed 304 previously reachable samples but created no disconnected open ground; this is an intended occupied-footprint tradeoff, not a claim that every original walking point stays clear. [Localized verification](Vessel-repair-checks.json).
 
 **Draft only.** The earlier 625-position full-compound sample was on the original draft and was not rerun. No approval, whole-compound controller behavior, LOD or benchmark claim.
+
+## December 28 optional interior bed-support repair
+
+The three existing beds floated 175 mm above their finished floors. Four matching dark sal timber feet per bed now connect each frame to its floor, without changing the exterior, existing kit meshes, bedding, materials or animation.
+
+| Before | After |
+| --- | --- |
+| ![Before, matched cutaway](../bed-support/before.png) | ![After, matched cutaway](../bed-support/after.png) |
+
+Native Godot 4.8 verified the twelve supports with 60 top and 60 bottom contacts. All 5,384 sampled standing positions and 169 supported swept-capsule increments per arm are unchanged. Removing the new support colliders restores the original missing contacts. The original 625-position full-compound fixture was not replayed. [Scoped repair and native fixture](../bed-support/README.md). This is a draft, not structural certification or whole-building approval.
