@@ -16,9 +16,9 @@
   },
   "public_files": {
     "README.md": {
-      "bytes": 12537,
-      "sha256": "2f2ba82e071ba7a03b6ff770d4ed88772c827182c89d9ef3e35691a5880e0e4e",
-      "git_blob": "312555f1b8f7cc0cde1d68e4d28fedc501f601fb"
+      "bytes": 13141,
+      "sha256": "201540e3c6377c1151c5e3d78922f1d14583191cf004986f00c1c1316f5f5c55",
+      "git_blob": "1ac57100591ce47891acb810f8af9b0b9db502d0"
     },
     "Turncourt-Preview.jpg": {
       "bytes": 141362,
@@ -199,6 +199,21 @@
       "bytes": 5684,
       "sha256": "dbc7077e6094aa3eddf43b8320e38a33f2711af38f04b4b5dc57cc442a8971b3",
       "git_blob": "b1a28acd363310f773b636eb6258a7e4cea7031c"
+    },
+    "model/boarding-signs.gd": {
+      "bytes": 4857,
+      "sha256": "038c99f46a7c99ab8789791e1705e6fec68e78061e99883d475211bfea6b6218",
+      "git_blob": "619724bc653246303d1823662763a53f0e5de8ef"
+    },
+    "model/boarding-project.godot": {
+      "bytes": 187,
+      "sha256": "e16c50ff4aed547659deb8b58481b7130cb872629584d5c8a5f4d5c6630c6210",
+      "git_blob": "5b78809d351de42ab7c8884d0c084830a9bf823d"
+    },
+    "model/boarding-signs-native-results.md": {
+      "bytes": 5970,
+      "sha256": "8144d4d1f3c5cd7e050d4fce479837fa664e0accbf0902dce211f807838f2232",
+      "git_blob": "4d335597734bce3bb61597f1dd86b96b0591dc60"
     }
   },
   "cold_open": [
@@ -455,7 +470,7 @@
     "native_godot_matched_rays": 6405,
     "visible_carrier_before": 2285,
     "visible_carrier_after": 0,
-    "max_underside_difference_m": 9.536743199589637e-7,
+    "max_underside_difference_m": 9.536743199589637e-07,
     "prior_seating_occupancy_byte_identical": true,
     "historical628Replay": false,
     "independent_localized_reviews_passed": 3,
@@ -486,5 +501,15 @@
     "model_changed": false,
     "proof": "hinge-repair/restroom-dynamic-results.md",
     "limitations": "Sampled native occupant guard, not continuous all-scene sweep, authored animation, production controller, structural or building approval."
+  },
+  "boarding_number_native": {
+    "positive_ticks": 966,
+    "control_ticks": 966,
+    "glyph_hits": 156,
+    "panel_hits": 156,
+    "omitted_colliders_per_control": 26,
+    "independent_scoped_reviews_passed": 3,
+    "proof": "model/boarding-signs-native-results.md",
+    "limits": "Sampled geometric visibility and local approach only; no readability, boarding or whole-building approval."
   }
 }

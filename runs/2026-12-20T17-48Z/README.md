@@ -74,3 +74,7 @@ Godot 4.8 imported both actual exteriors. Attachment rays improved from 0 to 36/
 ## Native restroom door lifecycle fixture
 
 The existing hinged door meshes now have a separate native scripted interaction test using their exact geometry and pivots, not model-authored dynamic animation. Four west/east and core/kit configurations each complete an occupied-door hold, inward clearance to the original basin, close, reopen and return. All 1,248 sampled poses, 120 hold ticks and 2,520 floor-support checks pass. Six closed-block, unguarded overlap-query and stale-visual controls pass; three independent scoped reviews accepted the exact fixture. [Reproducible native proof](hinge-repair/restroom-dynamic-results.md) · [Test script](hinge-repair/restroom-dynamic.gd). Model bytes unchanged. **Draft · not approved.** The sampled occupant guard is not a continuous whole-scene sweep, production controller, physical injury prevention, structural or full-building approval.
+
+## Native numbered boarding-bay wayfinding
+
+Three local 1.6 m round trips per arm verify sampled sign visibility in core and furnished configurations. 1,932 supported native checks, 156 exact glyph first hits and 156 expected backing-panel first hits after omitting only the 26 selected numeral colliders. Three independent scoped reviews passed. [Results](model/boarding-signs-native-results.md) · [Controller](model/boarding-signs.gd) · [Project](model/boarding-project.godot). **Draft · not approved.** Geometry unchanged. No sign legibility, interlane route, boarding or whole-building approval.
