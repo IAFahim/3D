@@ -17,3 +17,7 @@ Thirteen material roles use real texels from the repository’s [Imphenzia PixPa
 ## Native switchback ramps to drying veranda
 
 [Exact fixed route and four controls](native-switchback/switchback-results.md). The actual model passes a same-body round trip through both 1:12 ramps, turn and transfer landings, and raised veranda: 5,850 native movement calls, 5,851 support observations, two omission checks, actual lower side rail block, and omitted-grade spawn control. Three scoped reviews passed. Existing model/source unchanged; external test grade is not packaged. No production controller, stair/door/structural or whole-building approval.
+
+
+### Modeled gable board closure
+Each of 60 existing upper/full board tops now follows the true roof underside; the eight intentional ventilation gaps remain open. Native 180/180 original slit openings → intended board hits, all omission and lower controls passed. All five earlier switchback logs are exact. Matched east/west actual renders close the visually repeated wedges while retaining the vents. Three independent scoped reviewers passed. [Matched views, exact source and native proof](../gable-closure-repair/README.md). [Current overview](../render/current-draft.png). Draft, not approved; no weatherproofing, structural, ventilation-engineering or whole-model claim.

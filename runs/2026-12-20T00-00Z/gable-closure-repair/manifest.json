@@ -1,0 +1,157 @@
+{
+  "scope": "modeled gable board closure; draft not approved",
+  "base_commit": "10d71038976d0f24a113292a23a7148eb85cdcf5",
+  "files": [
+    {
+      "path": "model/Kakra-Creek-Drying-House.blend",
+      "git_blob": "96e48a87e5108225feeed0fcfa7deeb7fd9560e7",
+      "sha256": "748df460bd459c2ad7f3e27ca5fa6fedcd91049571da5546eac8c486b0378c1a",
+      "size": 1173387
+    },
+    {
+      "path": "model/Kakra-Creek-Drying-House.glb",
+      "git_blob": "cc1e62c3a816cb140bb32d78432df592ad7d8659",
+      "sha256": "fb4c93854c8d8ac94c4a31caf4d475b0842da9cb9471e811f8cfcedca8b2e3e5",
+      "size": 1913844
+    },
+    {
+      "path": "render/current-draft.png",
+      "git_blob": "2f8ebecab1d65ee765a0bfb2bf5f3af260b677cf",
+      "sha256": "a5d440973f88264358d2a99c670d71e5fa5373e358b41e12c16623abb3eb97db",
+      "size": 321888
+    },
+    {
+      "path": "gable-closure-repair/before-overview.png",
+      "git_blob": "1043aa00c9f9b38afdf7663ea7ba9f335b9e0811",
+      "sha256": "86566ef9173e8bba1f2398565e9fdcedef45c3b7bfb78e7dfad4d71cdd4b407d",
+      "size": 321884
+    },
+    {
+      "path": "gable-closure-repair/west-before.png",
+      "git_blob": "685a5bca31d1ea0a414a765f7a0e055e38e9c42c",
+      "sha256": "19b914f6e15acc20709a89956e30c190f2ed4000c831a0aff100b377a9582de1",
+      "size": 340408
+    },
+    {
+      "path": "gable-closure-repair/west-after.png",
+      "git_blob": "29a6ac5ca4ff48a66a4c2fb863a048a6758d4de7",
+      "sha256": "3901cb05cdb2d77f2b117e423ae10163de4ef4647a85bb19a6706ddfff044dbd",
+      "size": 341226
+    },
+    {
+      "path": "gable-closure-repair/east-before.png",
+      "git_blob": "4ba3f578aa4647f5afc9573977adc63e473dcb66",
+      "sha256": "c5f98b3bdbfdb58f0a13b081bc82d3b0646191fb61b9f3a403d7b05109b74741",
+      "size": 349964
+    },
+    {
+      "path": "gable-closure-repair/east-after.png",
+      "git_blob": "7f7073fc5ef5e38e2eb15f629d24c68ddf124782",
+      "sha256": "146e5e56caf390fcfa8ec8ff8d8612ed64b9cc0c75f507406a81a80a7cc1bd69",
+      "size": 351748
+    },
+    {
+      "path": "gable-closure-repair/visual-comparison.json",
+      "git_blob": "a6b9ad6cc3145181bc1d8b6e5ebe724dda85d159",
+      "sha256": "fc69cbc8349bfaf2167c3fcb40a90480db25f4d9e99ad520df149c5e75c3bdb2",
+      "size": 83146
+    },
+    {
+      "path": "gable-closure-repair/native/gable-original.log",
+      "git_blob": "181cdb0f779c2524bb0c58a26095fde3ba12d4e5",
+      "sha256": "5abd625a7675c8fdac0f9da4eb3ce5156e2d059fe8224f601016ed7c73ae25cd",
+      "size": 224
+    },
+    {
+      "path": "gable-closure-repair/native/gable-candidate.log",
+      "git_blob": "666e7e06a46c807b58261dd46ca6cc828f92a00e",
+      "sha256": "143e61e7b19f804310b00b2d3efd5cd6f39f3240bfef7f598e4a66be8d700ad3",
+      "size": 229
+    },
+    {
+      "path": "gable-closure-repair/native/gable-original-first.log",
+      "git_blob": "53c955e71273f6bfabccf618b8caecbc7a7b423d",
+      "sha256": "9a7c3c4f0ac092ec1108d9f0c30807e7ce9d4e493e2803839ae84b44b81004c5",
+      "size": 131
+    },
+    {
+      "path": "gable-closure-repair/native/gable-original-second.log",
+      "git_blob": "53c955e71273f6bfabccf618b8caecbc7a7b423d",
+      "sha256": "9a7c3c4f0ac092ec1108d9f0c30807e7ce9d4e493e2803839ae84b44b81004c5",
+      "size": 131
+    },
+    {
+      "path": "gable-closure-repair/native/gable.gd",
+      "git_blob": "7504fe87685440ea7e166da9c309a2583c4c4f32",
+      "sha256": "078719f3c7f222268e60a58a69f2af4f1e4da28bf308a7640a614cf9c74633fa",
+      "size": 3657
+    },
+    {
+      "path": "gable-closure-repair/native/targets.json",
+      "git_blob": "9445b0a96361f151b718b810441fd2559d02e6d5",
+      "sha256": "7d2e8d64cf49af14c773b83b03f04b2d70f6713af9b84bfe17d1c964b795064a",
+      "size": 13698
+    },
+    {
+      "path": "gable-closure-repair/native/project.godot",
+      "git_blob": "43df8a8931e73008793f7585b4261d1b35d3f180",
+      "sha256": "ac12bde331d6d8ca5c4e37d78282999706df4ea93c229957d8f66c6674a479c9",
+      "size": 184
+    },
+    {
+      "path": "gable-closure-repair/repair.py",
+      "git_blob": "38f3c872d5ec797687b530a5e33d05784159d4a3",
+      "sha256": "bd25d890c165b873a9851ba4ddb41ac12f5d6628525ff1e5859ee9a928f5f647",
+      "size": 4402
+    },
+    {
+      "path": "gable-closure-repair/patch-glb.py",
+      "git_blob": "f7b9994036673e1a7532e1f537a61f5b4c3ee5a2",
+      "sha256": "1d92186ff5e53d153b64a69ffbb40679bb4834f721526d1c637d7066c1529f91",
+      "size": 4790
+    },
+    {
+      "path": "gable-closure-repair/manifold-proof.py",
+      "git_blob": "d04776e889151e75e4dcdc6785642336fe1894ad",
+      "sha256": "fb623f3c501c695aafbaa734c5a389b742d53f5a0b2d9853b18605330d789c98",
+      "size": 1649
+    },
+    {
+      "path": "gable-closure-repair/manifold-proof.log",
+      "git_blob": "6eba3299f0401f2f51fff96e77ec804fe2363f2b",
+      "sha256": "aeabb70b892447140aceca09241abac3b9187b97ed9599c0ca52215d5a3065e8",
+      "size": 189
+    },
+    {
+      "path": "gable-closure-repair/render.py",
+      "git_blob": "cf879845e2cf55b436881b3a702f2e9636260eb2",
+      "sha256": "6d28f6fd04b874972f0e86f7400ab3e2a330336b28089448dcb07b2c4be42b28",
+      "size": 1744
+    },
+    {
+      "path": "gable-closure-repair/compare-visual.py",
+      "git_blob": "e635a94ed26a221232cfef531381bbe7d4e9ad5d",
+      "sha256": "731d3667f4c71bf84c01820bfc27537b85ce9ef00f01d5cc577e866abb4589fb",
+      "size": 2707
+    },
+    {
+      "path": "gable-closure-repair/README.md",
+      "git_blob": "8870923909015dd77fc81e4c448551a850407c08",
+      "sha256": "f07139f1adad8fac1520849b5ae951e054d3559c6860bc77cd0fccc01758f598",
+      "size": 2158
+    }
+  ],
+  "checks": {
+    "boards": 60,
+    "source_top_vertices": 240,
+    "protected_glb_owners": 224,
+    "protected_blender_records": 234,
+    "original_slit_rays": 180,
+    "candidate_board_hits": 180,
+    "omission_per_arm": 180,
+    "true_vents_preserved": 8,
+    "lower_control_per_arm": 188,
+    "previous_route_log_pairs_exact": 5,
+    "review": "3 independent scoped PASS; full approval pending"
+  }
+}

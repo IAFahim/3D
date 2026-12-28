@@ -1,0 +1,10 @@
+# Kakra Creek Drying House — modeled gable closures
+**Draft, not approved.** Exact base published draft 10d71038976d0f24a113292a23a7148eb85cdcf5.
+
+Sixty existing upper/full gable boards had horizontal tops beneath sloping timber roof faces, leaving a repeating stepped daylight gap (actual native sampled gap 18.545–62.173 mm). Only the four top source vertices per board were moved upward to the roof underside plus nominal 1 mm modeled overlap. The eight true lower vent owners, existing openings, board bottoms, all materials/UV/index data and unrelated geometry remain protected. The original 224 non-target GLB owners and all 234 non-target Blender object records are exact; only target positions/normals/tangents were corrected, with 6,192 changed binary bytes and 60 position accessor maximum-Y fields. All 60 boards remain closed.
+
+Native imported Godot 4.8: 180 unintended slit rays now hit the corresponding board instead of open air. 180 owner-omission cases per arm, eight deliberate open vent probes and 188 original lower/bottom controls each arm pass. Measured overlap .951–1.042 mm. The original very strict native ray tolerance failed twice; the final 0.2 mm query bound separates physical numerical error from exact source arithmetic (~234 nm). All five previous switchback and negative control logs are byte-identical to [the already published route evidence](../model/native-switchback/).
+
+[West before](west-before.png) · [West after](west-after.png) · [East before](east-before.png) · [East after](east-after.png) · [Current overview](../render/current-draft.png). Actual matched Blender Cycles CPU views: all 180 sampled gray slit pixels become timber, all eight intentional vent center pixels remain exactly unchanged, overview 303,695/307,200 RGB pixels exact with no channel change over 20. Alpha exact across all pairs.
+
+Three independent scoped reviewers passed the actual edited source, GLB and local render/native evidence. This is modeled visual closure only, not waterproofing, ventilation engineering, structural, general gameplay or whole-building approval. Earlier reference and LOD/benchmark review remain open.
