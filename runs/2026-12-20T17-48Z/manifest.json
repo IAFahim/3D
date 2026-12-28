@@ -16,9 +16,9 @@
   },
   "public_files": {
     "README.md": {
-      "bytes": 9761,
-      "sha256": "4a18f65969a13075a5b67707a2dfd594b256a2c55598c0a6024c4099710507b0",
-      "git_blob": "b07e4d77e9e7f586b3fa42cb472e9a73c6c2f522"
+      "bytes": 11646,
+      "sha256": "ae848954cdfce6ca7d023ff10cc28b55396007260d9bd10ac21e0d93a711da65",
+      "git_blob": "dd07441fff034d19945a8f3bfe6fbe371c15e96b"
     },
     "Turncourt-Preview.jpg": {
       "bytes": 141362,
@@ -26,14 +26,14 @@
       "sha256": "00fa4944799adfad1ef4529f800342ed8fde166310320f4fc43b4f88a32a61d4"
     },
     "model/Turncourt-Exterior.glb": {
-      "bytes": 1287388,
-      "sha256": "0736a8add9c752d4d18ba854dd5b56e707d23b1496c59f3fb2264b501652022b",
-      "git_blob": "b479f42c3bb776f5068ce5ac7a948f2a987def0a"
+      "bytes": 1309272,
+      "sha256": "ff532d595f9e65e3030b1c076c57ee70eb9b7ca2895f018cb77b73c38808752f",
+      "git_blob": "a1483a4c33c046240b7546828e947bc8383631d2"
     },
     "model/Dhaka-Turncourt-Concourse.blend": {
-      "bytes": 320159,
-      "sha256": "d037b2fa17d4cdcdcbd057ac755a90d09b174bf31e6ab5a42a8b43b4635b0268",
-      "git_blob": "f93ea81e55942f07cde78099a2d0036b31043c92"
+      "bytes": 322919,
+      "sha256": "f5bb2be68e8fe26da7e0da52285fe581d21a27a3fa003adc8c860aa23bedd6b9",
+      "git_blob": "7a092af677ab0b773fbb4010e9baf5fd3c2c22d4"
     },
     "interior/Turncourt-Optional-Fittings.glb": {
       "bytes": 217172,
@@ -129,6 +129,66 @@
       "bytes": 1655,
       "sha256": "dc0f06d837ea948ef55d567f44253bf1ed393d9eb7ce6c6cbdb29192bb329eb7",
       "git_blob": "d543b9ca54934f32c17e698d9c494984e45977ee"
+    },
+    "hinge-repair/add-hinges.py": {
+      "bytes": 2105,
+      "sha256": "4f4c02542a93e8dd10c1314befe9af9854e1f2b438fcb1885842c1a24948f6b0",
+      "git_blob": "66d9fca3b421fa8f7e2e1855bf6da01eb28184bd"
+    },
+    "hinge-repair/basin-regression.gd": {
+      "bytes": 3844,
+      "sha256": "4a3521d84b7c9ee523867cc2d9acec49e6cbf09d17ec6fa4ac970b623dbca334",
+      "git_blob": "fb30b4345c489028b3326b0d7a31d10076c71786"
+    },
+    "hinge-repair/detail-after.jpg": {
+      "bytes": 82980,
+      "sha256": "cd849ec383766e95bf6bf3512e8665c14617480eb51fec0b9676a580529d2b11",
+      "git_blob": "f982788ca8dd9739be3e02624ecdab6c2ca81aa8"
+    },
+    "hinge-repair/detail-before.jpg": {
+      "bytes": 82428,
+      "sha256": "9d926392d185db7153db9b951d23eca7b78c86ba79558d04c88aa25e4fbacde7",
+      "git_blob": "1fdde63c220b63859558e0657d71fb5cd7e0cf17"
+    },
+    "hinge-repair/graft.py": {
+      "bytes": 2709,
+      "sha256": "b6211aba471c31c650841d885074b92db291675639a078fb3e394debf0dc4e9b",
+      "git_blob": "5df20d461ab5bbad1976783fcade1add4dd501b0"
+    },
+    "hinge-repair/hinge-proof.gd": {
+      "bytes": 4344,
+      "sha256": "e135635d92784db9bf7c04c8fce79d2e14127e7e18d34e9a2b836b5693777198",
+      "git_blob": "9df98383c01b4b66cf9c683688831407120264e2"
+    },
+    "hinge-repair/native-results.txt": {
+      "bytes": 4555,
+      "sha256": "2162efe3be3f8cedc1d07faf715ff42f6925073f9cd0053fad411d63079db087",
+      "git_blob": "26d23233c3f13ec25cbd788e29c35f8028149d16"
+    },
+    "hinge-repair/project.godot": {
+      "bytes": 187,
+      "sha256": "e16c50ff4aed547659deb8b58481b7130cb872629584d5c8a5f4d5c6630c6210",
+      "git_blob": "5b78809d351de42ab7c8884d0c084830a9bf823d"
+    },
+    "hinge-repair/proof.json": {
+      "bytes": 2325,
+      "sha256": "cbb2dacbe18f5aa12f461e53ffcc01df6c846da7c79e243ea8bc0512e9650058",
+      "git_blob": "da2c9c328688890b24f08b5268aece07dc0a4ffc"
+    },
+    "hinge-repair/render-high.py": {
+      "bytes": 1185,
+      "sha256": "ed7893442cad9c7f92501d693ee68f1ef5fee49ef79eb27e25c6068113352002",
+      "git_blob": "6328f4362cd60ff54681cc936c5eaa1a9ad223ba"
+    },
+    "model/ticket-focus-results.md": {
+      "bytes": 2151,
+      "sha256": "0aa8bd64b52aec74eb15abc65356b2c964d62613a4d9ed20dd8dbb20aafa4de0",
+      "git_blob": "ba54ddba02011229608cdc0a69e335e321e10ab6"
+    },
+    "model/ticket-focus.gd": {
+      "bytes": 4697,
+      "sha256": "2968c251b38845c5b4f661da05c5b1363ddeac13a77043ad8428f2bc3373d0bf",
+      "git_blob": "993669289d82a51cfeb420f1b61107f2140933cf"
     }
   },
   "cold_open": [
