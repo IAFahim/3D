@@ -15,3 +15,11 @@ The Blender source opened in a clean process; both GLBs independently imported i
 The [compact orthographic contact sheet](orthos.webp) shows generated references above model renders, in front/right/top order. On this revision the palette no longer bleeds across UVs and duplicate purlins no longer poke through the corrugated roof. This is a visual check, not a passed reference or performance gate. The ramp extends beyond the generated right and top silhouettes; clearance and grade still need review.
 
 Still needed: complete camera-matched reference and render checks, playable human-proxy/collision test, LOD1/LOD2 and billboard, orbit and LOD GIFs, the full 1,024-instance performance gate, and independent review. This first checkpoint is for inspecting the actual model while those checks remain open.
+
+## Localized ramp-crest repair — newer draft candidate
+
+The original model and orthographic sheet above remain the dated baseline. A separate [refined ramp-crest draft](repairs/ramp-crest-refined/README.md) removes the raised ramp-to-deck lip by a local deck notch and trimming the last 6.6 mm of the ramp head. Three independent scoped reviews passed. The original steep 1:4.4 grade, toe, surrounding model and separate trading fixtures remain unchanged.
+
+[Repaired GLB](repairs/ramp-crest-refined/Haat-Pavilion.glb) · [Editable source](repairs/ramp-crest-refined/Haat-Pavilion.blend) · [Before](repairs/ramp-crest-refined/render/ramp-before.png) / [after](repairs/ramp-crest-refined/render/ramp-after.png) · [Native results](repairs/ramp-crest-refined/native/results.md) · [Repair manifest](repairs/ramp-crest-refined/manifest.json).
+
+The same actual native capsule completed two 10.6 m round trips (core and trading kit), each 1,070 movement updates / 1,071 support samples. This is a bounded geometric and native traversal correction, not a new accessibility, performance, reference-round, structural or whole-building approval. The first flat-cap alternative failed descending and was not adopted; the original baseline is retained.

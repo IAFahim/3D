@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="Haat Pavilion ramp route proof"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+
+[physics]
+common/physics_ticks_per_second=120

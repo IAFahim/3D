@@ -1,0 +1,96 @@
+{
+  "title": "Haat Pavilion \u00b7 refined ramp-crest repair",
+  "status": "Draft \u00b7 not approved",
+  "slot_utc": "2026-12-17T18:36:00Z",
+  "lane": "rural-infrastructure",
+  "base_draft": "a2627d3ab9ad969471b9677fddd513e4622392fd",
+  "base_main": "b6f499a8fb0767894078f9ccf6e0a10c236267bd",
+  "units": "m",
+  "game_asset_only": true,
+  "scope": "Localized ramp/deck crest geometry and sampled native route; three independent scoped reviews passed; not structural, accessibility, performance or whole-model approval.",
+  "inventory_scope": "Repair-folder payload only, excludes this manifest itself. Original run assets preserved; run README separately updated as index.",
+  "base_run_files": {
+    "README.md": {
+      "bytes": 2126,
+      "sha256": "676af9542bf8dabd778bd02e5dea222110e67ed733d55d154f6f990b5c5ef643",
+      "git_blob": "90455569b2dc7e8e9a208f6161d2da5a0480d1d6"
+    },
+    "orthos.webp": {
+      "bytes": 50890,
+      "sha256": "4ed64403128756c6974000b658beacac6da3749a532f452fdc114e4ea1a93089",
+      "git_blob": "8689c6f218c3f24abe23cb10a22892554aa76d98"
+    },
+    "model/Haat-Pavilion.blend": {
+      "bytes": 138699,
+      "sha256": "ce6f9610c639da78aaa3647a55436ce9ae5baf2b1cdb1c54e38c497c3ae788bd",
+      "git_blob": "8545e60e32c19faa5f45666125db9c1fdb8cfa26"
+    },
+    "model/Haat-Pavilion.glb": {
+      "bytes": 241372,
+      "sha256": "4306eba8f96bb3e62969867877c7fb57891ef789422d3fd3a08a6c42a165df2c",
+      "git_blob": "ee4312d29592c0e2c396b7bb020681e8c7d12a53"
+    },
+    "model/Trading-Fixtures.glb": {
+      "bytes": 29748,
+      "sha256": "72b0050ea9816ed3c1fb5296ded62723cbba20a6eb2f2221d2e8d2b5402c2505",
+      "git_blob": "ec12e366f1231667ae3b608c372b009b8316941e"
+    }
+  },
+  "public_files": {
+    "Haat-Pavilion.blend": {
+      "bytes": 143094,
+      "sha256": "6e04925afef2136a7d79d8822ae7ffabfdea519c619e1692f041cd569a599307",
+      "git_blob": "bdeb3d6f4b564a33b321f6f447c207ac290ca327"
+    },
+    "Haat-Pavilion.glb": {
+      "bytes": 429668,
+      "sha256": "b6a796ac4e24c4c2ff5fb3cf51e4497e4c94e642b7f22d90626fa5b72ddead6a",
+      "git_blob": "fcd2e5a72f8cf97d4af297e890c76a6318c83365"
+    },
+    "README.md": {
+      "bytes": 4465,
+      "sha256": "dbefdcb73c28949100b192a049fc651611613e907daaf329e30b4a4e816fff24",
+      "git_blob": "54af92697e1ef9cd3e57260ccc5186f0f3ff0a36"
+    },
+    "native/natural-route.gd": {
+      "bytes": 8131,
+      "sha256": "9496a7cf26b0d6738c207c72eb732614ec1972fe9e3ce5c3577e42b8ab3a3ec5",
+      "git_blob": "abf66313a4ffbbc27522bebb7a23b33152926d35"
+    },
+    "native/project.godot": {
+      "bytes": 180,
+      "sha256": "79298192dc2eb9979aaee37b5fdec2974247049149c4450174c0892a3afafec5",
+      "git_blob": "82e0aa4bfe5e5cf468f10f8672399f9185f628a2"
+    },
+    "native/results.md": {
+      "bytes": 5571,
+      "sha256": "dea4d9a238761e9a7b232b22129cf2b9fb6e8034d5081b64eb514a458b7f96dc",
+      "git_blob": "527ab3c6609c22e5f822435e3f64a593a1ec5df1"
+    },
+    "render/overview-after.png": {
+      "bytes": 201846,
+      "sha256": "dfeaa7e64cb469d0bef805ae3f84b718572d9ad03728fa4a668dbcec88809d5e",
+      "git_blob": "bce209a1324091b7058ebc48e7ffe13ffcc3376e"
+    },
+    "render/overview-before.png": {
+      "bytes": 201793,
+      "sha256": "3a47196419e115c883726422736a80cb4f94813379f7e3749e80705230396886",
+      "git_blob": "5295a7555b7574a8d2c34244923e21e7fd9b0cde"
+    },
+    "render/ramp-after.png": {
+      "bytes": 193321,
+      "sha256": "9eeba43a994a1ee2d8a44ee1ae10ef81c50a594a4c66d1a36bda6013429af67d",
+      "git_blob": "9989198e1c4a4c15ed5e6c208cca3e792e0e75e6"
+    },
+    "render/ramp-before.png": {
+      "bytes": 194006,
+      "sha256": "95a914c9ae47ffac357489ba97fd069a4bbb0568b350b611ea3a1ff8981784ad",
+      "git_blob": "90b92d740369b8b65136d6f3087b5754a0791488"
+    },
+    "render/visual-comparison.json": {
+      "bytes": 1855,
+      "sha256": "01d24f755fb90ecc3f7bd880580061ed82a83f598ae7a36d560f02a753a5d0f1",
+      "git_blob": "bb9ea590feecbc41dd76d0107b9e4eab1dd140e6"
+    }
+  }
+}
