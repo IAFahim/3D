@@ -1,0 +1,1 @@
+PASS exact grid partition 11+1=12 cells; 4 matching opposed internal boundary faces removed algebraically, combined exterior 32 grid faces unchanged; all actual 68 candidate triangles map exactly to expected 34 quads, all paired diagonals verified

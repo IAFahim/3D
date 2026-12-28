@@ -59,3 +59,7 @@ To replay, copy [the project configuration](return-project.godot) as `project.go
 
 ### Lower front stair shade-fin attachment
 Three existing fin lower ends now reach the original landing with a 1 mm modeled embed (0→27 native sampled contacts). All 9 paired native route/control logs and four 2,405-position standing masks match exactly. Three scoped reviewers passed. [Matched full and isolated renders, native proof and reproducible sources](../shade-fin-repair/README.md). [Current draft overview](../render/current-draft.png). The coincident lobby floor artifact and upper attachment gaps are unchanged. Draft, not approved; no structural or whole-building claim.
+
+
+### Lobby landing coplanar surface correction
+The intended beige front landing is now visible instead of the original overlapping black surface. Only lobby support owner 283 is recessed around unchanged landing 288. All 608 other objects, the combined outer geometry, original palette/BIN prefix and prior fin/route/standing masks are protected. Native duplicate rays 117→0 top and 52→0 rear, four additional core/kit 3.6 m roundtrips pass. Three independent scoped reviewers passed. [Actual matched render, geometry and native evidence](../lobby-recess-repair/README.md). [Current overview](../render/current-draft.png). Separate owner000 seam still unchanged. Draft, not approved.
