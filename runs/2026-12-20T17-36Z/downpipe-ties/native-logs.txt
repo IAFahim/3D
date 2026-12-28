@@ -1,0 +1,66 @@
+### ties-candidate.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS contact arm=candidate original_surfaces=54 clear_gap_samples=27 tie_ends=54 absence_controls=54 max_error=0.00000020980835
+MASK floor=0 count=775 blocked=260 sha=c926697e4e72a57301dc8cfd64599a560e25e5449be64d992adb7c4c7cd3a1a3
+MASK floor=1 count=775 blocked=375 sha=df6fd970dad275e9c0b41c6173302baf7feb9766d6e37068bf40e1af7cbf04be
+
+
+### ties-original.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS contact arm=original original_surfaces=54 clear_gap_samples=27 tie_ends=0 absence_controls=54 max_error=0.0
+MASK floor=0 count=775 blocked=260 sha=c926697e4e72a57301dc8cfd64599a560e25e5449be64d992adb7c4c7cd3a1a3
+MASK floor=1 count=775 blocked=375 sha=df6fd970dad275e9c0b41c6173302baf7feb9766d6e37068bf40e1af7cbf04be
+
+
+### gutter-candidate.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TARGET NAME Drip gutter and insulated fascia
+TARGET NAME Drip gutter and insulated fascia_001
+TARGET NAME Working rainwater visual downpipe
+TARGET NAME Working rainwater visual downpipe_001
+TARGET NAME North gutter visual connector
+TARGET NAME North downpipe visual wall tie 1
+TARGET NAME North downpipe visual wall tie 2
+TARGET NAME North downpipe visual wall tie 3
+PASS arm=candidate meshes=715 north=9 samples gap 0.04049968719482..0.04049968719482 embed=0.00594997406006..0.00595092773438 south=9 samples gap 0.08049988746643..0.08049988746643
+
+
+### gutter-original.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TARGET NAME Drip gutter and insulated fascia
+TARGET NAME Drip gutter and insulated fascia_001
+TARGET NAME Working rainwater visual downpipe
+TARGET NAME Working rainwater visual downpipe_001
+TARGET NAME North gutter visual connector
+PASS arm=original meshes=712 north=9 samples gap 0.04049968719482..0.04049968719482 embed=0.00594997406006..0.00595092773438 south=9 samples gap 0.08049988746643..0.08049988746643
+
+
+### chalk-core-closed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK actual closed Room2 leaf kit=false checks=77 pos=(6.1375, 3.655405, 0.13779)
+
+
+### chalk-core-open.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE kit=false actual eye=(8.277499, 4.310409, -5.6) own board checks=81 wrong room blockers=18
+PASS roundtrip kit=false checks=1728 path=17.279995393008 max_foot=0.004534034729 end=(6.1375, 3.655424, 0.899997) focus=81 wrong=18
+
+
+### chalk-kit-closed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK actual closed Room2 leaf kit=true checks=77 pos=(6.1375, 3.655405, 0.13779)
+
+
+### chalk-kit-open.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE kit=true actual eye=(8.277499, 4.310409, -5.6) own board checks=81 wrong room blockers=18
+PASS roundtrip kit=true checks=1728 path=17.279995393008 max_foot=0.004534034729 end=(6.1375, 3.655424, 0.899997) focus=81 wrong=18
+

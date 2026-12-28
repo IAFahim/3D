@@ -93,3 +93,13 @@ The previously private north gutter gap is now corrected in the published editab
 ## Native Room 2 chalkboard focus and access
 
 Both core and furnished fixed 17.28 m round trips passed 1,728 native supported progression checks each. At the actual stopped stance, 81 furnished rays hit the chalkboard, all corresponding core-only rays were empty, and 18 adjacent-room rays per arm hit the named partitions. Both closed static leaf controls physically block the capsule. Three independent scoped reviews passed. [Exact results](model/chalkboard-native-results.md) · [Controller](model/chalkboard-route.gd) · [Project](model/chalkboard-project.godot). Geometry unchanged; draft, not approved. No actual chalkboard writing, dynamic door motion or whole-building claim.
+
+## North downpipe visual wall ties
+
+The north downpipe already contacted its gutter at the top, but had unsupported visual gaps of 104.5 mm at the lower pier and 34.5 mm at the two upper masonry bands. Three matching rooflight-material visual wall ties now bridge those gaps, with 5 mm modeled contact embed at each end; all original 712 exterior mesh owners and the classroom kit are unchanged.
+
+| Lower tie before | Lower tie after |
+| --- | --- |
+| ![](downpipe-ties/lower-before.png) | ![](downpipe-ties/lower-after.png) |
+
+Native Godot: 0→54 tie-end first hits; 54 omitted-attachment controls per arm; unchanged 775 fixed-position capsule overlap samples per floor/arm (3,100 total); north roof-gutter and south gap regression checks unchanged. Candidate reruns both exact earlier Room 2 native routes and closed-door controls without differences. Three independent scoped reviews passed. [Actual lower and upper detail, native proof and replay](downpipe-ties/README.md). Draft, not approved. This is modeled visual attachment only, not functional drainage, physical clamp engineering, structural or whole-building approval.

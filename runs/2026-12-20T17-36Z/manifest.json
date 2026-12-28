@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 17134,
-      "sha256": "78d920aa4527a0594ed771935e166e86e42996e5e40389314f6b5fed6a5024b6",
-      "git_blob": "af030a8f2acc5f6df92ed09d2687abf2b3bce68d"
+      "bytes": 18267,
+      "sha256": "74e190b5feac9c4784b39073ab0d7be25bc71394f378a7656c853d50af910423",
+      "git_blob": "64ff73c711f4ae8dd06681d5c2623a8f29583022"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -18,14 +18,14 @@
       "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
     },
     "model/Chars-Exterior.glb": {
-      "bytes": 1083696,
-      "sha256": "302c6ddd43c1f4746c9c0db3f2b5c746fa347adc6f9317f0aa0cf3c95e6a5e36",
-      "git_blob": "f261cfc3e0800c9594cd127a60d9915020bd60a3"
+      "bytes": 1088408,
+      "sha256": "c42b03e4d6f0ca34f517c98ac3ca504675fb26dfab5bd21af3fbf9c87bda5a18",
+      "git_blob": "7e33e73adbee2c398a94134b9841d38fe34d3d13"
     },
     "model/Chars-Gallery-Shelter.blend": {
-      "bytes": 315088,
-      "sha256": "de47cf39ac450960590a70553a519f16b0d65d1ed9cee2299865c9ea9ebd99ed",
-      "git_blob": "1bed0728a144e12ccd727a978f6c9ae4ae5d1c54"
+      "bytes": 312633,
+      "sha256": "00b5876527431984e15427b58a855570a89658fa718a1f48480ce8a91619eeb8",
+      "git_blob": "c0cfe6644bdcd929227f90ee5d98ab136b8cc27f"
     },
     "interior/Chars-Optional-Classroom.glb": {
       "bytes": 137764,
@@ -321,6 +321,76 @@
       "bytes": 2877,
       "sha256": "ee06322c114024998819e5a3c4cbcc994dcdab8399d7d41411a8101a71aa637c",
       "git_blob": "4f8f334d6b0d93dc6210f87361d748d87febd45c"
+    },
+    "downpipe-ties/README.md": {
+      "bytes": 3529,
+      "sha256": "9265cd5012b138186caff83661e455df02299f49dabad9567a6317b9090bd02c",
+      "git_blob": "91427eeca60ede0b364c1c178eb5a67fd0b271d1"
+    },
+    "downpipe-ties/chalkboard-regression.gd": {
+      "bytes": 4762,
+      "sha256": "19a4709b103832cdce203287c321ecc3b53b3b291a067f2c3ca8f7e97c30c5d3",
+      "git_blob": "be4f6a98b6a776ce62f3f289a3f2aff626418768"
+    },
+    "downpipe-ties/downpipe-ties.gd": {
+      "bytes": 4272,
+      "sha256": "1c63431573b55ccc03e261cf9f28ed07b6dd055c5935bac3a220fa98c556095f",
+      "git_blob": "680ce25d09a90bd037bbdae383a81323c50667fb"
+    },
+    "downpipe-ties/graft.py": {
+      "bytes": 2396,
+      "sha256": "d858d3c8b617735dfd72f2b7f662fd8d2e9167246c104be72503fee792ec796a",
+      "git_blob": "05ed07c232eae20489ab47ad1c7a956a6299cd1d"
+    },
+    "downpipe-ties/gutter-regression.gd": {
+      "bytes": 3352,
+      "sha256": "4e54f160fcbb7045e4b78b077fc433933546c1cd950261895ed58eac6c9006e0",
+      "git_blob": "b9b608280b5a96730d41f9afe3a3f55ee0b13d00"
+    },
+    "downpipe-ties/lower-after.png": {
+      "bytes": 251205,
+      "sha256": "fe2c4b57d2f0116e70ca8a4baed5719db80e7b66d7a3dbdd9fdea84580268036",
+      "git_blob": "11e448baf61af162ec23a9c06b44269c25737eeb"
+    },
+    "downpipe-ties/lower-before.png": {
+      "bytes": 245329,
+      "sha256": "26d67d226e96d8ff900714c70588fdf4c401f98f4f2e22f9989fbe6359b5d04c",
+      "git_blob": "069ce3516b42b5fc2a3293681c3fbf4e1200254e"
+    },
+    "downpipe-ties/native-logs.txt": {
+      "bytes": 3017,
+      "sha256": "fc216b12f8d0da42740b9ac01dee1d39c320cf14c3000f1abc0d4de0635aef78",
+      "git_blob": "06070e72cdd6f451ba85c664df8967aa6c57df62"
+    },
+    "downpipe-ties/project.godot": {
+      "bytes": 185,
+      "sha256": "b3c34bcb5fd4f98b4a92ea3018a8f960908643b86a5a0cc18289d6d94aace1fb",
+      "git_blob": "add70e2f9dd68774999d6286fd4b3c27d988e22e"
+    },
+    "downpipe-ties/render.py": {
+      "bytes": 1417,
+      "sha256": "9e811488315dd63f5d1c3ffdab3c182732a5802136e2f662dc0705746ac20ca7",
+      "git_blob": "8b6bbcdf47333b0045d26307062a10e29f829c51"
+    },
+    "downpipe-ties/reopen.py": {
+      "bytes": 1698,
+      "sha256": "048e2d1c6a799720064030bf4287d14aad6a74a5ec6f6883dc59ec23c3decc77",
+      "git_blob": "97edf3eaa0c673669d36ccbfe51ebf8cab4a2bfb"
+    },
+    "downpipe-ties/repair-source.py": {
+      "bytes": 2371,
+      "sha256": "138be60df142d3a478e2fe13f17a15bf42c9e1b921a48cc9b907ba1c70451d89",
+      "git_blob": "3642cfff320922c7b0b9e9ee24a92442d3a0f144"
+    },
+    "downpipe-ties/upper-after.png": {
+      "bytes": 278213,
+      "sha256": "d49854effca018e1799f3307c0a0045c7fc6f69ff5003bc811bdca1a42c02ea9",
+      "git_blob": "b82634a254425c417970aebf9bd520da057caf6c"
+    },
+    "downpipe-ties/upper-before.png": {
+      "bytes": 284385,
+      "sha256": "be04560a7bc83734ed63908a0fc86d02e55809c58d886e29160b63a2993fb777",
+      "git_blob": "3878dea453926ddddf034bd841b71737a50924e6"
     }
   },
   "typology": [
@@ -823,5 +893,17 @@
     "independent_scoped_reviews_passed": 3,
     "proof": "model/chalkboard-native-results.md",
     "limits": "Fixed sampled access and focus only; no dynamic leaf motion, actual chalkboard writing or whole-building approval."
+  },
+  "north_downpipe_ties": {
+    "added_visual_ties": 3,
+    "original_surface_hits_per_arm": 54,
+    "candidate_end_hits": 54,
+    "absence_controls_per_arm": 54,
+    "standing_overlap_samples_total": 3100,
+    "gutter_north_south_samples_per_arm": 18,
+    "room2_native_regression": "exact prior core and kit open/closed outputs",
+    "independent_scoped_reviews_passed": 3,
+    "proof": "downpipe-ties/README.md",
+    "limits": "Visual attachment only, no structural or hydraulic approval."
   }
 }
