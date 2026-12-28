@@ -1,0 +1,19 @@
+front alpha_changed 694 rgba_changed 698 rgb_gt_2 576 rgb_gt_8 514 mae 0.057559865388724395
+2 (588, 319, 591, 493)
+8 (589, 319, 591, 493)
+25 (589, 320, 591, 493)
+outside_strip 4 2
+right alpha_changed 0 rgba_changed 9493 rgb_gt_2 5560 rgb_gt_8 4004 mae 0.4179111596105125
+2 (209, 216, 489, 498)
+8 (347, 217, 368, 497)
+25 (350, 217, 362, 493)
+230 post_strong_darker_pixels [351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361] center_before 105.48148148148147 center_after 23.11111111111111
+275 post_strong_darker_pixels [351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361] center_before 129.07407407407408 center_after 30.296296296296298
+350 post_strong_darker_pixels [351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361] center_before 124.44444444444444 center_after 29.962962962962965
+425 post_strong_darker_pixels [351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361] center_before 130.5185185185185 center_after 31.296296296296298
+480 post_strong_darker_pixels [351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361] center_before 124.62962962962963 center_after 30.851851851851855
+top alpha_changed 0 rgba_changed 1 rgb_gt_2 0 rgb_gt_8 0 mae 2.861634260248466e-06
+2 empty
+8 empty
+25 empty
+PASS bounded visual comparison
