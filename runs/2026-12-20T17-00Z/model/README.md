@@ -40,3 +40,15 @@ The three existing beds floated 175 mm above their finished floors. Four matchin
 | ![Before, matched cutaway](../bed-support/before.png) | ![After, matched cutaway](../bed-support/after.png) |
 
 Native Godot 4.8 verified the twelve supports with 60 top and 60 bottom contacts. All 5,384 sampled standing positions and 169 supported swept-capsule increments per arm are unchanged. Removing the new support colliders restores the original missing contacts. The original 625-position full-compound fixture was not replayed. [Scoped repair and native fixture](../bed-support/README.md). This is a draft, not structural certification or whole-building approval.
+
+## Localized three-plinth threshold surface correction
+
+The three brick plinths and finished threshold floors had overlapping top faces at the same 0.24 m elevation, causing a black surface artifact in the isolated native model render. Each plinth now has a recessed center beneath its unchanged finished cap. The exposed walking height and outer ring remain exactly the same; all existing unrelated geometry, animations and the optional furnished interiors are unchanged.
+
+Native Godot: 48 separate-owner duplicate top samples → 0, all 24 ring samples and 2,883 combined exposed top samples per model retain the 0.24 m height. Three independent scoped reviews passed.
+
+| Actual isolated plinth/cap before | Actual isolated plinth/cap after |
+| --- | --- |
+| ![Original cutaway](../threshold-repair/before.png) | ![Corrected cutaway](../threshold-repair/after.png) |
+
+[Native proof, source identities and replay](../threshold-repair/README.md). Draft, not approved. No historic 625-position replay, whole-building movement, timed renderer or structural claim.
