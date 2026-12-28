@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BENCH block seated_ray=Native_Public slat bench seat above=clear
+PASS bench actual blocker mode=block owner=Native_Public slat bench seat pos=(2.3, 0.895423, -0.963873) moves=12 support=12

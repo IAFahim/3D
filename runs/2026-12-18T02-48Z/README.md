@@ -21,3 +21,7 @@ The three images are unrescaled crops of one generated transparent reference she
 Matched model renders, orbit and LOD transition GIFs, LOD meshes, the billboard, the 1,024-instance benchmark and independent approval are still pending. Files stay on this dated branch.
 
 Typology: [JPZ Engineering, DSCC transit studies, p. 51](https://www.jpzbd.com/JPZ-Brochure_Bangladesh_Updated_16-11-2021.pdf#page=51). No original illustration or branding is distributed. Textures: [Imphenzia PixPal, CC0](https://imphenzia.com/imphenzia-pixpal).
+
+## Native public customer circulation and service sightlines
+
+[Fixed external-grade route, five actual logs and scoped reviews](customer-route/customer-route-results.md). Exterior and optional interior configurations complete the same bench-to-ticket-window round trip, 1,508 native movement calls and 1,510 supported observations total, actual finite service-aperture/pane rays, and bench-present, bench-collider-excluded, and missing-grade controls. Three independent scoped reviews passed. Original assets unchanged; temporary test ground only, no production ticket control/transaction, seat animation or whole-building approval.

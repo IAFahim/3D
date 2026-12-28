@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BENCH kit seated_ray=Native_Public slat bench seat above=clear
+FOCUS kit service=clear pane1=Native_Ticket frosted removable panel 1 pane2=Native_Ticket frosted removable panel 2
+PASS kit moves=754 support=755 max_y=0.00042746543884 end=(2.3, 0.895415, -0.85)
