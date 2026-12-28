@@ -1,0 +1,82 @@
+### sides-candidate.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS side variant=candidate overlap_samples=54 duplicate_samples=0 adjacent_controls=36
+
+
+### sides-original.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS side variant=original overlap_samples=54 duplicate_samples=54 adjacent_controls=36
+
+
+### tops-candidate-core.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS tops variant=candidate kit=false supported_samples=605 max_y_error=0.00000001311302
+
+
+### tops-candidate-kit.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS tops variant=candidate kit=true supported_samples=605 max_y_error=0.00000001311302
+
+
+### tops-original-core.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS tops variant=original kit=false supported_samples=605 max_y_error=0.00000001311302
+
+
+### tops-original-kit.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS tops variant=original kit=true supported_samples=605 max_y_error=0.00000001311302
+
+
+### route-candidate-core.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STEP 1 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 2 rise=0.12168401479721 origin=(-3.45, 0.335055, 7.681558) end=(-3.45, 0.456739, 7.561558)
+STEP 2 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 3 rise=0.05775246024132 origin=(-3.45, 0.456172, 7.560584) end=(-3.45, 0.513925, 7.440584)
+STEP 3 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 3 rise=0.09073030948639 origin=(-3.45, 0.513355, 7.440646) end=(-3.45, 0.604086, 7.320646)
+STEP 4 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 4 rise=0.07686930894852 origin=(-3.45, 0.603991, 7.319254) end=(-3.45, 0.680861, 7.199254)
+ERROR step landing 4 pos=(-3.45, 0.799595, 7.07912) owner=Native_Floodplain mound · fired brick facing
+
+
+### route-candidate-kit.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STEP 1 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 2 rise=0.1216516494751 origin=(-3.45, 0.335055, 7.681558) end=(-3.45, 0.456706, 7.561558)
+STEP 2 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 3 rise=0.05779621005058 origin=(-3.45, 0.45614, 7.560536) end=(-3.45, 0.513936, 7.440536)
+STEP 3 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 3 rise=0.09072148799896 origin=(-3.45, 0.513385, 7.440645) end=(-3.45, 0.604107, 7.320645)
+STEP 4 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 4 rise=0.0768506526947 origin=(-3.45, 0.603994, 7.319311) end=(-3.45, 0.680845, 7.199311)
+ERROR step landing 4 pos=(-3.45, 0.799564, 7.079137) owner=Native_Floodplain mound · fired brick facing
+
+
+### route-original-core-first.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STEP 1 owner=Native_Arrival stair · tread 2 rise=0.12050983309746 origin=(-3.45, 0.336, 7.681328) end=(-3.45, 0.45651, 7.561328)
+ERROR step landing 2 pos=(-3.45, 0.514627, 7.440309) owner=Native_Arrival stair · tread 3
+
+
+### route-original-core.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STEP 1 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 2 rise=0.12167769670486 origin=(-3.45, 0.335063, 7.681558) end=(-3.45, 0.45674, 7.561558)
+STEP 2 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 3 rise=0.05775126814842 origin=(-3.45, 0.456174, 7.560583) end=(-3.45, 0.513925, 7.440583)
+STEP 3 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 3 rise=0.09071016311646 origin=(-3.45, 0.513568, 7.440548) end=(-3.45, 0.604278, 7.320548)
+STEP 4 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 4 rise=0.07680577039719 origin=(-3.45, 0.60404, 7.319325) end=(-3.45, 0.680846, 7.199325)
+ERROR step landing 4 pos=(-3.45, 0.799557, 7.079146) owner=Native_Floodplain mound · fired brick facing
+
+
+### route-original-kit.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STEP 1 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 2 rise=0.12164449691772 origin=(-3.45, 0.335063, 7.681558) end=(-3.45, 0.456707, 7.561558)
+STEP 2 owner=Native_Arrival stair · tread 2 landing=Native_Arrival stair · tread 3 rise=0.0584103167057 origin=(-3.45, 0.456141, 7.560477) end=(-3.45, 0.514551, 7.440477)
+STEP 3 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 3 rise=0.0900850892067 origin=(-3.45, 0.514045, 7.440296) end=(-3.45, 0.60413, 7.320296)
+STEP 4 owner=Native_Arrival stair · tread 3 landing=Native_Arrival stair · tread 4 rise=0.07751786708832 origin=(-3.45, 0.604096, 7.318729) end=(-3.45, 0.681614, 7.19873)
+ERROR step landing 4 pos=(-3.45, 0.800272, 7.078487) owner=Native_Floodplain mound · fired brick facing
+

@@ -52,3 +52,13 @@ Native Godot: 48 separate-owner duplicate top samples → 0, all 24 ring samples
 | ![Original cutaway](../threshold-repair/before.png) | ![Corrected cutaway](../threshold-repair/after.png) |
 
 [Native proof, source identities and replay](../threshold-repair/README.md). Draft, not approved. No historic 625-position replay, whole-building movement, timed renderer or structural claim.
+
+## December 28 arrival-stair side surface repair
+
+Three adjacent tread pairs overlapped by 20 mm, duplicating coplanar external side strips. Trimmed only those concealed faces of the lower three treads; the exterior GLB and editable Blender source now agree on the exact three altered meshes. The stair union and exposed tread elevations remain unchanged. Actual isolated renders show the three black side streaks removed.
+
+| Before | After |
+| --- | --- |
+| ![Three black side strips](../arrival-stair-repair/before.png) | ![Corrected side surfaces](../arrival-stair-repair/after.png) |
+
+Native Godot: 54 duplicate side-owner samples → 0; 36 adjacent controls per variant, 2,420 unchanged static support samples across original/corrected and core/furnished scenes. Four exploratory walking runs still stop on the existing mound facing after four step events; no complete stair traversal or accessibility claim. Three independent scoped repair reviews passed. [Exact repair, receipts and replay](../arrival-stair-repair/README.md). Draft, not approved; no structural or whole-building claim.
