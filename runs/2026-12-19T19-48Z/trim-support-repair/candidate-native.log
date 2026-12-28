@@ -1,0 +1,10 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+OWNER level 0 south matched ring slab
+OWNER level 0 west matched ring slab
+OWNER level 0 east matched ring slab
+OWNER level 0 rear matched ring slab
+OWNER reading court safety edge 13_32_12_0
+OWNER reading court safety edge 20_7_12
+OWNER reading court safety edge 13_65_11_55
+PASS candidate 9 posts candidate=true contacts=45 omissions=45 off=9 min_embed=0.00199982523918 full_mask_count=2601 full_blocked=2022 full_sha=7ca8abcbc0b93d384298dd5515d9c5bcdfbe36a72622e8da2e5297c5741baef5 rail_blocked=2009 rail_sha=78214ae31e47f575542092e29df9a35a23f6be22d9ef73df03a90cbc6f91be62

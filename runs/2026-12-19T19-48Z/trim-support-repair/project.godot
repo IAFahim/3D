@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Ward Library modeled trim supports"
+[rendering]
+renderer/rendering_method="gl_compatibility"

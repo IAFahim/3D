@@ -1,0 +1,133 @@
+{
+  "scope": "nine visual modeled trim supports, draft not approved",
+  "base_commit": "7ac3dd8481ba73c2d2e62478184822c5e8b291c1",
+  "base_source_sha256": "92a6227ac63fa1a5a1107653d28798eef50096202328ff75b2b9e61a0d357936",
+  "base_glb_sha256": "fd5983eba2eca1260d5da22bf018af754962736dc459f2c8324d3a2264e5172c",
+  "files": [
+    {
+      "path": "model/Ward-Library-Source.blend",
+      "sha256": "8f7f03974c0e4a4276194edba1a827d38f52ea6b58d855e6a4ad223dba674c19",
+      "git_blob": "853ce7d7aa803a40e8717af3992c46365ede1ec8",
+      "size": 203504
+    },
+    {
+      "path": "model/Ward-Library-LOD0.glb",
+      "sha256": "a53c59eacaef5a2e2875ee38b2cc07dacd4f9bfde0a01489e7a785f7b4aeaa2d",
+      "git_blob": "ecc486b475212af7589d9e9df366365c3006ac31",
+      "size": 727192
+    },
+    {
+      "path": "trim-support-repair/before-detail.png",
+      "sha256": "9af4b377986e5467781f035b46d1a6d6c2c4fb481bc727da2a156122b469c4d6",
+      "git_blob": "5709d29bb21fdde8e3242cd46bd28d6c9c043e9d",
+      "size": 560000
+    },
+    {
+      "path": "trim-support-repair/after-detail.png",
+      "sha256": "8fa0f862daaf98975cbe9317c4c4342b9a204a185012479a9c308b5c25fdd9b8",
+      "git_blob": "b4628959a3e58b6ebfbd693bd255ced8eab1dc84",
+      "size": 561783
+    },
+    {
+      "path": "trim-support-repair/before-isolated.png",
+      "sha256": "0051b35cc28e458ece75ab6fcb7e067e915096a05f81e97129aa5010d78653ea",
+      "git_blob": "f681b45c110cf10081079f1ac60c1c9206ddf6d9",
+      "size": 324075
+    },
+    {
+      "path": "trim-support-repair/after-isolated.png",
+      "sha256": "c1276e0a8777fe8ca87242efd9984ca344ca31b6606683ecd9d9b0d2f340903b",
+      "git_blob": "01a63b803b7de524b78203bc6c610aae12fc83ab",
+      "size": 326846
+    },
+    {
+      "path": "trim-support-repair/base-native.log",
+      "sha256": "db991c8fdb742765dec7e5bdbca7a57ead9d4a55925032aa6720c5d3d69fe35a",
+      "git_blob": "4b60a64c31dd91209b9ecf9bd60347bd018a8547",
+      "size": 627
+    },
+    {
+      "path": "trim-support-repair/candidate-native.log",
+      "sha256": "7abd540137cb45ab136a551904b8273742324257111d1ea8c5bfde224ea47259",
+      "git_blob": "c3a0e5272240c2bb487c6cd64fe372d61a0bb5a3",
+      "size": 648
+    },
+    {
+      "path": "trim-support-repair/base-native-first.log",
+      "sha256": "b5217f8c0f757e1dfea64cabbab5000b7a7e465cdd2a734037f02bfac4f6b801",
+      "git_blob": "0ca784f0d641e72c83c0bca1f02be15b88650c60",
+      "size": 108
+    },
+    {
+      "path": "trim-support-repair/candidate-native-first.log",
+      "sha256": "0a0562d35282488ae9c03c727aa834f1bd6c4853c39c2abd121e04181896454d",
+      "git_blob": "5c665d57f1306237dff9353322e6ffd610b67fe2",
+      "size": 113
+    },
+    {
+      "path": "trim-support-repair/base-native-second.log",
+      "sha256": "b3ad0bf0186afe72310da5494e757d490a90b5a2d3607867c083c3e6ed458127",
+      "git_blob": "87d171ddb646c3bd8ae21f24a81da0620bc635a3",
+      "size": 384
+    },
+    {
+      "path": "trim-support-repair/candidate-native-second.log",
+      "sha256": "9a07e1b4711b965cf61b72c5f04a8e6e37158f01f4af0d49508bbcff36a8a3da",
+      "git_blob": "83dc2a8712d9b525781fed84b4c556fdc125e44d",
+      "size": 389
+    },
+    {
+      "path": "trim-support-repair/build.py",
+      "sha256": "b5b26ff4d66ea52e30eac49a033764585fdff27c7f8493383bffbd058071d1c4",
+      "git_blob": "1446e9d8d0c637ba22aeb186c6af453325390b44",
+      "size": 2363
+    },
+    {
+      "path": "trim-support-repair/append.py",
+      "sha256": "43157b67a9f92539b381cffb04c43d4c636b847f6b964db3facad78273f45bd1",
+      "git_blob": "70ccb44254dd4b1c6e1d189fb424cc7dcbd41436",
+      "size": 2449
+    },
+    {
+      "path": "trim-support-repair/reopen.py",
+      "sha256": "545a8ca1a022f11f8573ec022372c27b2075dbca93d841d476a225a79405267c",
+      "git_blob": "2fefc65c6ce92a703c1aefe1e163fb0a35439ce3",
+      "size": 1871
+    },
+    {
+      "path": "trim-support-repair/contact.gd",
+      "sha256": "0e17e18e5828611105d80ac75a48a28cf976884f8d53081433ab62d3fc672d20",
+      "git_blob": "68ef3bef2b2bf714cec9a5a4caf55a90dfbe74a5",
+      "size": 4870
+    },
+    {
+      "path": "trim-support-repair/render.py",
+      "sha256": "f17236eace1e9e2b8dded4104ef7a6e51c2c7fb74c0fb9fcb9420bd122163df4",
+      "git_blob": "c90c38a864c56cde0c09c5cf7fcc5a4a94d49fa5",
+      "size": 1611
+    },
+    {
+      "path": "trim-support-repair/project.godot",
+      "sha256": "626339c03f1e7ec7e66afc84bd8a5115c12db5fed70cf6200c2b1b80e128eaa2",
+      "git_blob": "915c086e8d9264348a6966d13ed99dc36e9fd0ed",
+      "size": 137
+    },
+    {
+      "path": "trim-support-repair/README.md",
+      "sha256": "e6a7c7e3ebb9580e29c9ef542324fbccbaca3f807698a71daea0e9ba65c58ea0",
+      "git_blob": "655e8ba0e18a87cb2f8bfc1e3975c8017f0b53ae",
+      "size": 1465
+    }
+  ],
+  "checks": {
+    "preserved_owners": 474,
+    "new_posts": 9,
+    "native_contacts": 45,
+    "omissions": 45,
+    "offpost_controls": 9,
+    "standing_positions": 2601,
+    "full_mask_blocked": 2022,
+    "rail_mask_blocked": 2009,
+    "review": "3 scoped independent PASS, front three visual, side six native, full review pending"
+  }
+}
