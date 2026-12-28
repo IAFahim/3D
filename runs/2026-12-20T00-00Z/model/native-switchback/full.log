@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS full moves=5850 support=5851 max_gap=0.0015679192543 visited=["External_Ground", "N_S00", "N_B004", "N_S01", "N_B005", "N_B002", "N_B005", "N_S01", "N_B004", "N_S00", "External_Ground"] end=(13.855, 0.89542, 1.3)

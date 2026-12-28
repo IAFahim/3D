@@ -12,3 +12,8 @@ The 10.8 × 7.2 m raised deck has two rooms, a covered drying veranda, two conne
 Thirteen material roles use real texels from the repository’s [Imphenzia PixPal palette](https://imphenzia.com/imphenzia-pixpal) (CC0). BaseColor and selected non-glowing Emission are embedded in the GLB, alongside original tangent-normal detail. The editable file also packs Attributes for authoring; the portable materials retain static roughness and metallic values. No external files are needed to see the GLB materials.
 
 **Still open:** independently generated matched references, corresponding renders and GIFs, shipping collision and interaction, LODs and billboard, 1,024-instance benchmark and independent review. The GLB has no runtime controller or collision; prior private tests are not part of this delivery.
+
+
+## Native switchback ramps to drying veranda
+
+[Exact fixed route and four controls](native-switchback/switchback-results.md). The actual model passes a same-body round trip through both 1:12 ramps, turn and transfer landings, and raised veranda: 5,850 native movement calls, 5,851 support observations, two omission checks, actual lower side rail block, and omitted-grade spawn control. Three scoped reviews passed. Existing model/source unchanged; external test grade is not packaged. No production controller, stair/door/structural or whole-building approval.
