@@ -1,0 +1,36 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+TREAD 0 link 1 lower tread 01
+TREAD 1 link 1 lower tread 02
+TREAD 2 link 1 lower tread 03
+TREAD 3 link 1 lower tread 04
+TREAD 4 link 1 lower tread 05
+TREAD 5 link 1 lower tread 06
+TREAD 6 link 1 lower tread 07
+TREAD 7 link 1 lower tread 08
+TREAD 8 link 1 lower tread 09
+TREAD 9 link 1 lower tread 10
+TREAD 10 link 1 lower tread 11
+GUARD 0 link 1 lower guard 0_4_33
+GUARD 1 link 1 lower guard 0_5_81
+GUARD 2 link 1 lower guard 1_4_33
+GUARD 3 link 1 lower guard 1_5_81
+GUARD 4 link 1 lower guard 2_4_33
+GUARD 5 link 1 lower guard 2_5_81
+GUARD 6 link 1 lower guard 3_4_33
+GUARD 7 link 1 lower guard 3_5_81
+GUARD 8 link 1 lower guard 4_4_33
+GUARD 9 link 1 lower guard 4_5_81
+GUARD 10 link 1 lower guard 5_4_33
+GUARD 11 link 1 lower guard 5_5_81
+GUARD 12 link 1 lower guard 6_4_33
+GUARD 13 link 1 lower guard 6_5_81
+GUARD 14 link 1 lower guard 7_4_33
+GUARD 15 link 1 lower guard 7_5_81
+GUARD 16 link 1 lower guard 8_4_33
+GUARD 17 link 1 lower guard 8_5_81
+GUARD 18 link 1 lower guard 9_4_33
+GUARD 19 link 1 lower guard 9_5_81
+GUARD 20 link 1 lower guard 10_4_33
+GUARD 21 link 1 lower guard 10_5_81
+PASS base contacts=0 paired_omissions=0 remote_floor=33 min_embed=0 mask_count=1155 mask_blocked=870 mask_sha=62a2cfbfc5c1c4bdda4c2664c68164959616d17e8a6a501e0e65a5f51e6738f5 approach_moves=228 approach_support=229 max_gap=0.0004228758812 endpoint=(5.07, 1.345379, -10.2)

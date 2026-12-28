@@ -1,0 +1,81 @@
+{
+  "base": "5b2451a96ea548f4b622b7951179527935c160ab",
+  "status": "Draft · not approved",
+  "scope": "first lower flight static modeled attachments only",
+  "reviews": [
+    "Independent scoped source/native/visual review: PASS",
+    "Independent scoped source/native/visual review: PASS",
+    "Independent scoped source/native/visual review: PASS"
+  ],
+  "files": {
+    "model/Ward-Library-Source.blend": {
+      "sha256": "46c3caba699372cd14dc1045a8c79219e19a36cd467c88fc0fc7b09f211869cd",
+      "git": "d7b1a4093357cb44fc901ff0115f4c0273bde510",
+      "bytes": 209078
+    },
+    "model/Ward-Library-LOD0.glb": {
+      "sha256": "f090c156d9813ba96021f39cef0ef68775c472cfddeb21380fb430bb855747fa",
+      "git": "72b73754f420cb8f7cd096c3a07930ef7e1eade7",
+      "bytes": 764980
+    },
+    "first-lower-flight-repair/before-detail.png": {
+      "sha256": "917bff983dbd75decaeacd673ccb90b46205170f9568c05515f7ef6e1fe9a396",
+      "git": "674883dc91f9e6d0d3c432cff4fa1e0c378fe974",
+      "bytes": 307224
+    },
+    "first-lower-flight-repair/after-detail.png": {
+      "sha256": "8ccd0ab7cf898b8db3760ab417d25f493e4cbbefae43feae765e85d60954863f",
+      "git": "4a8930014a416f060345c8af15215ddef400d0d7",
+      "bytes": 305835
+    },
+    "first-lower-flight-repair/flight.gd": {
+      "sha256": "1a5d5387b9d9fae7faccfe0c8ac82bbc1953d5e8989fa88b9ba806ca2619251e",
+      "git": "36790a656df127778db3ee98fe43ac8171b7bf71",
+      "bytes": 6551
+    },
+    "first-lower-flight-repair/project.godot": {
+      "sha256": "924d87245fd76e3912dd5655810d5264d2c29b7f4223e35b9abe557c97e3fc94",
+      "git": "cd6ec81014aaec0d586fd717e60cb267b2e2f925",
+      "bytes": 183
+    },
+    "first-lower-flight-repair/append.py": {
+      "sha256": "d4e1c1488f315dbd376aa1b8fb47c74d01adf1f31f7863759dd0ab9466827301",
+      "git": "e40c146c8f847772447ae27558d444ac4be312f5",
+      "bytes": 2456
+    },
+    "first-lower-flight-repair/build.py": {
+      "sha256": "a601e83799ae8790547730b286e2e5210eefdeb8bcb2a82fc7b7b87362ef9c51",
+      "git": "cdd12392e1f9d8e55972a0bb799e3e8fe6f58374",
+      "bytes": 2527
+    },
+    "first-lower-flight-repair/reopen.py": {
+      "sha256": "82d0cbdf81dd76dd6bd91498afbc2fb76e3143fd18e52f57150e0609574ba651",
+      "git": "47b4ac0110f76a040234f954c15c49744b1374e2",
+      "bytes": 1877
+    },
+    "first-lower-flight-repair/render.py": {
+      "sha256": "c168341c367c694b7925fa1ba84ca1ee0e27ed767f246853eddcc5921316401f",
+      "git": "561a1e35812adafc43f64241214a98e2aa29fd38",
+      "bytes": 1259
+    },
+    "first-lower-flight-repair/visual.py": {
+      "sha256": "6d06e5b2c89aed172824071f01b1239aba7513f859b6f2170e5ace708ba2971d",
+      "git": "7612b7a2dfc13fe3af140c541ab005386b0794bc",
+      "bytes": 1086
+    },
+    "first-lower-flight-repair/base-native.log": {
+      "sha256": "4950060152d40c7463faefdcd9754f5e0091944790c903162bd78fc6e9267f77",
+      "git": "6d2052c790eeb5773a612e2ef95d8b0737021f8e",
+      "bytes": 1436
+    },
+    "first-lower-flight-repair/candidate-native.log": {
+      "sha256": "a11871f780e3983ba795460bbdc37661d4dfe1e31e104c9e6d08b4b488abf410",
+      "git": "71cace3e3113c37516a2cf5d9c5598b045809fa0",
+      "bytes": 2526
+    }
+  },
+  "base_assets": {
+    "blend_sha256": "8f7f03974c0e4a4276194edba1a827d38f52ea6b58d855e6a4ad223dba674c19",
+    "glb_sha256": "a53c59eacaef5a2e2875ee38b2cc07dacd4f9bfde0a01489e7a785f7b4aeaa2d"
+  }
+}
