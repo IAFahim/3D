@@ -29,3 +29,8 @@ The footprint is 7.75 × 4.10 m. Clear rooms are 3.20 m square and ground-level 
 Source and GLB independently reopened. The common-scale camera directions and retained placement targets are in the source. Orbit and LOD GIFs, additional LODs, billboard, dedicated collision, 1,024-instance benchmark, and independent review rounds are not yet delivered. The asset stays on its dated branch.
 
 Typology: [ICOMOS plan of the Paharpur monastery](https://whc.unesco.org/document/153192#page=3) and [UNESCO site description](https://whc.unesco.org/en/list/322/). No source illustration is included. Textures: [Imphenzia PixPal, CC0](https://imphenzia.com/imphenzia-pixpal).
+
+
+## Native dual-cell courtyard crossings
+
+[Verified LOD0 and LOD1 fixture, controls and first-attempt receipts](dual-cell-route/dual-cell-results.md). Both exact models complete the fixed west/east cell route: 4,136 native movement steps, 4,138 accepted support observations, with six pier, partition and omitted-ground controls. Three scoped reviews passed. Existing model bytes unchanged; temporary test terrain is not included. Different floor-owner sample counts mean this is not full LOD equivalence, an artistic approval, or a whole-building or performance result.
