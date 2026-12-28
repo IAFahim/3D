@@ -1,0 +1,77 @@
+### supports-candidate.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS contacts arm=candidate floor_sofa=80 support_ends=80 absent_controls=80 max_error=0.0000002822876
+MASK floor=1 count=2691 blocked=2035 sha=c36246e73fe2a4e600f6cec9a0ca998cc83a881fd4098a24fd45f3f0a98adf7c
+MASK floor=2 count=2691 blocked=2035 sha=c36246e73fe2a4e600f6cec9a0ca998cc83a881fd4098a24fd45f3f0a98adf7c
+
+
+### supports-original.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS contacts arm=original floor_sofa=80 support_ends=0 absent_controls=80 max_error=0.0
+MASK floor=1 count=2691 blocked=2035 sha=c36246e73fe2a4e600f6cec9a0ca998cc83a881fd4098a24fd45f3f0a98adf7c
+MASK floor=2 count=2691 blocked=2035 sha=c36246e73fe2a4e600f6cec9a0ca998cc83a881fd4098a24fd45f3f0a98adf7c
+
+
+### route-candidate-1-closed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK actual closed door Native_Balcony 1 privacy and rain door · removable leaf floor=1 pos=(-3.970009, 4.247419, 6.061779) checks=754
+
+
+### route-candidate-1-open.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS roundtrip floor=1 samples=1687 path=16.8599783238024 max_foot=0.01241419792175 end=(-1.1, 4.247427, 1.4) owners=["Native_Lounge parquet finish_001", "Native_Apartment bearing slab 1", "Native_Inset balcony deck", "Native_Apartment bearing slab 1", "Native_Lounge parquet finish_001"]
+
+
+### route-candidate-2-closed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK actual closed door Native_Balcony 2 privacy and rain door · removable leaf floor=2 pos=(-3.970008, 7.367419, 6.061572) checks=754
+
+
+### route-candidate-2-open.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS roundtrip floor=2 samples=1687 path=16.8599935984239 max_foot=0.01241729736328 end=(-1.1, 7.367427, 1.4) owners=["Native_Lounge parquet finish_002", "Native_Apartment bearing slab 2", "Native_Inset balcony deck_001", "Native_Apartment bearing slab 2", "Native_Lounge parquet finish_002"]
+
+
+### route-original-1-closed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK actual closed door Native_Balcony 1 privacy and rain door · removable leaf floor=1 pos=(-3.970009, 4.247419, 6.061779) checks=754
+
+
+### route-original-1-open.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS roundtrip floor=1 samples=1687 path=16.8599783238024 max_foot=0.01241419792175 end=(-1.1, 4.247427, 1.4) owners=["Native_Lounge parquet finish_001", "Native_Apartment bearing slab 1", "Native_Inset balcony deck", "Native_Apartment bearing slab 1", "Native_Lounge parquet finish_001"]
+
+
+### route-original-2-closed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BLOCK actual closed door Native_Balcony 2 privacy and rain door · removable leaf floor=2 pos=(-3.970008, 7.367419, 6.061572) checks=754
+
+
+### route-original-2-open.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS roundtrip floor=2 samples=1687 path=16.8599935984239 max_foot=0.01241729736328 end=(-1.1, 7.367427, 1.4) owners=["Native_Lounge parquet finish_002", "Native_Apartment bearing slab 2", "Native_Inset balcony deck_001", "Native_Apartment bearing slab 2", "Native_Lounge parquet finish_002"]
+
+
+### sweep-candidate.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS arm=candidate floor=1 poses=185 any=0 leaf=0 handle=0 names=[]
+PASS arm=candidate floor=2 poses=185 any=0 leaf=0 handle=0 names=[]
+
+
+### sweep-original.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS arm=original floor=1 poses=185 any=0 leaf=0 handle=0 names=[]
+PASS arm=original floor=2 poses=185 any=0 leaf=0 handle=0 names=[]
+

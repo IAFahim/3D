@@ -77,3 +77,13 @@ The editable source and optional core now ground all three previously floating d
 On both upper floors, 20 existing optional furnishing components have been moved inward by 0.90 m (sofas) and 0.80 m (table, feet and rug), with their local geometry and all exterior meshes unchanged. Both balcony leaves now report 0 of 185 sampled furniture intersections instead of 62. Two actual 16.86 m native open-door lounge-to-balcony round trips pass, with 1,687 support-checked movements each. The original furniture and the closed-door controls block on the expected geometry. Three independent scoped reviews passed.
 
 [Actual before/after layout, exact native proof and replay](balcony-aisle/README.md). **Draft · not approved.** This does not establish continuous door sweep, furniture grounding, all-room circulation, structural, Unity or whole-building approval.
+
+## Upper lounge sofa grounding
+
+Both upstairs sofas floated 168 mm above their finished parquet floors. Four matching timber feet per sofa now bridge those gaps, with 1 mm visual contact embed at each end. All 81 prior optional mesh owners, the original kit BIN and the entire exterior remain unchanged; all 1,427 prior editable object records were preserved.
+
+| Actual isolated before | Actual isolated after |
+| --- | --- |
+| ![Floating sofa](sofa-supports/before.png) | ![Grounded sofa](sofa-supports/after.png) |
+
+Native checks: 0→80 support-end hits, 80 original absent and 80 own-foot omission controls; 5,382 furniture-only standing positions per arm byte-identical. Both original/corrected balcony route pairs match exactly (1,687 supported steps per floor/arm), closed-door controls remain blocked at 754 steps, and all 185 sampled door poses per floor/arm clear. Three independent scoped reviews passed. [Actual repair and replay](sofa-supports/README.md). **Draft · not approved.** No structural load, continuous sweep, full-room occupancy or whole-building approval.
