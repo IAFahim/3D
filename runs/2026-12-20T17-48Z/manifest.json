@@ -16,9 +16,9 @@
   },
   "public_files": {
     "README.md": {
-      "bytes": 11646,
-      "sha256": "ae848954cdfce6ca7d023ff10cc28b55396007260d9bd10ac21e0d93a711da65",
-      "git_blob": "dd07441fff034d19945a8f3bfe6fbe371c15e96b"
+      "bytes": 12537,
+      "sha256": "2f2ba82e071ba7a03b6ff770d4ed88772c827182c89d9ef3e35691a5880e0e4e",
+      "git_blob": "312555f1b8f7cc0cde1d68e4d28fedc501f601fb"
     },
     "Turncourt-Preview.jpg": {
       "bytes": 141362,
@@ -189,6 +189,16 @@
       "bytes": 4697,
       "sha256": "2968c251b38845c5b4f661da05c5b1363ddeac13a77043ad8428f2bc3373d0bf",
       "git_blob": "993669289d82a51cfeb420f1b61107f2140933cf"
+    },
+    "hinge-repair/restroom-dynamic.gd": {
+      "bytes": 8132,
+      "sha256": "7b5c26823d138fa9486f975278cfa067180df853bfd22022be1483c127cefcec",
+      "git_blob": "d22f218ad5e9894bc91bce8086d71b5f79f0d1c1"
+    },
+    "hinge-repair/restroom-dynamic-results.md": {
+      "bytes": 5684,
+      "sha256": "dbc7077e6094aa3eddf43b8320e38a33f2711af38f04b4b5dc57cc442a8971b3",
+      "git_blob": "b1a28acd363310f773b636eb6258a7e4cea7031c"
     }
   },
   "cold_open": [
@@ -462,5 +472,19 @@
     "independent_localized_reviews_passed": 3,
     "historical628Replay": false,
     "full_model_approved": false
+  },
+  "restroom_dynamic_sample_fixture": {
+    "status": "Scoped PASS; draft not approved",
+    "exact_exterior_sha256": "ff532d595f9e65e3030b1c076c57ee70eb9b7ca2895f018cb77b73c38808752f",
+    "exact_kit_sha256": "df40590f25a582d10b574b6174ea268d9371cc20df7090245c8e87f86703c110",
+    "positive_cases": 4,
+    "sampled_active_poses": 1248,
+    "hold_ticks": 120,
+    "floor_supported_checks": 2520,
+    "negative_cases": 6,
+    "independent_scoped_reviews_passed": 3,
+    "model_changed": false,
+    "proof": "hinge-repair/restroom-dynamic-results.md",
+    "limitations": "Sampled native occupant guard, not continuous all-scene sweep, authored animation, production controller, structural or building approval."
   }
 }
