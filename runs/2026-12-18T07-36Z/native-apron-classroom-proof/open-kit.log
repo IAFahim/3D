@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+POSE static angle=0.0 visual=D1 leaf | Z hinge inward proxy=COL_D1 local=[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.839, 0.0, -0.201)] world=[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.839, 0.0, -0.201)]
+POSE static angle=-95.0 visual=D1 leaf | Z hinge inward proxy=COL_D1 local=[X: (-0.087156, 0.0, 0.996195), Y: (0.0, 1.0, 0.0), Z: (-0.996195, 0.0, -0.087156), O: (3.839, 0.0, -0.201)] world=[X: (-0.087156, 0.0, 0.996195), Y: (0.0, 1.0, 0.0), Z: (-0.996195, 0.0, -0.087156), O: (3.839, 0.0, -0.201)]
+POSE static angle=0.0 visual=D1 leaf | Z hinge inward proxy=COL_D1 local=[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.839, 0.0, -0.201)] world=[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.839, 0.0, -0.201)]
+PASS open-kit moves=1841 support=1842 max_gap=0.00181796446443 visited=["SONALI_APRON_WALKABLE_GRADE", "COL_S06", "SONALI_APRON_WALKABLE_GRADE"] end=(3.27, 0.817423, 5.2)

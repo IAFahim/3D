@@ -1,0 +1,7 @@
+fixture_filename	published_path_at_febaa1e315d96b068970735ce10bd6c571d794fc
+Exterior.glb	runs/2026-12-18T07-36Z/reviews/round-02/model/LOD0/Exterior.glb
+Collision.glb	runs/2026-12-18T07-36Z/reviews/round-02/collision/Collision.glb
+Apron.glb	runs/2026-12-18T07-36Z/reviews/round-02/optional/apron/apron/SiteApron.glb
+ApronCollision.glb	runs/2026-12-18T07-36Z/reviews/round-02/optional/apron/apron/SiteApronCollision.glb
+Interior.glb	runs/2026-12-18T07-36Z/reviews/round-02/optional/classroom/interior/Interior.glb
+InteriorCollision.glb	runs/2026-12-18T07-36Z/reviews/round-02/optional/classroom/interior/InteriorCollision.glb
