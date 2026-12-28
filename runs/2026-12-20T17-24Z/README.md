@@ -60,3 +60,7 @@ Both core and furnished runs pass with 1,944 support-checked progressing iterati
 ## Joined street-to-east courtyard native route
 
 The earlier separate entrance and arch fixtures now join in a fixed, same-body nominal 36.14 m street-to-east-courtyard round trip and return. Both core and optional fittings pass 3,564 supported progress iterations each (7,128 total), two native swept 100 mm rises per arm, all six ordered floor stages, and three absent-support controls. Three independent scoped reviews passed. Descent-edge center ray gaps are explicitly recorded; no arbitrary controller or full-building approval. [Exact results and replay](model/joined-street-native-results.md) · [Controller](model/joined-street-route.gd). Geometry unchanged; draft, not approved.
+
+## Native cool-room optional wash shelf
+
+Four actual native configurations (core, full fittings, omit shelf collider, omit two pier colliders) pass a short 0.5 m measured approach/return, 50 floor-supported movement checks each. At the stopped stance, 23 fixed-height horizontal first-hit or absence rays and 72 layer-separated contact probes per arm confirm the sampled shelf/piers and absence controls. Three independent scoped reviews passed. [Exact results and replay](model/wash-shelf-native-results.md) · [Controller](model/wash-shelf.gd). Geometry unchanged; draft, not approved. No actual washing, eye-level focus, structural/load or whole-building claim.
