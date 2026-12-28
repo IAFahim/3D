@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 16448,
-      "sha256": "7d1221b045e50c2d717d6670f43340289f424b575312274a5a9ad9adcbe16928",
-      "git_blob": "3b057586fd47c20f64375b3d1cb36efd2ffa5e25"
+      "bytes": 17134,
+      "sha256": "78d920aa4527a0594ed771935e166e86e42996e5e40389314f6b5fed6a5024b6",
+      "git_blob": "af030a8f2acc5f6df92ed09d2687abf2b3bce68d"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -306,6 +306,21 @@
       "bytes": 176,
       "sha256": "fd914017c2d1c9ff5fa5f69ee46177b234f1cb6e5625fef1f04208aec655b85c",
       "git_blob": "eb0f80a712a60b25127350143387735c077b1758"
+    },
+    "model/chalkboard-route.gd": {
+      "bytes": 4761,
+      "sha256": "b792dc080d992eae3e3197b401c4b6bb9dae314f5777f790284ea106a52d97b2",
+      "git_blob": "78eacacf969d0edcb9a688c4d4bb75c9ab2f9868"
+    },
+    "model/chalkboard-project.godot": {
+      "bytes": 185,
+      "sha256": "b3c34bcb5fd4f98b4a92ea3018a8f960908643b86a5a0cc18289d6d94aace1fb",
+      "git_blob": "add70e2f9dd68774999d6286fd4b3c27d988e22e"
+    },
+    "model/chalkboard-native-results.md": {
+      "bytes": 2877,
+      "sha256": "ee06322c114024998819e5a3c4cbcc994dcdab8399d7d41411a8101a71aa637c",
+      "git_blob": "4f8f334d6b0d93dc6210f87361d748d87febd45c"
     }
   },
   "typology": [
@@ -686,7 +701,7 @@
     "local_slide_reverse_steps_each": 46,
     "local_total_steps": 184,
     "max_stride_m": 0.0300000905990601,
-    "return_position_error_m": 0.00007128715515,
+    "return_position_error_m": 7.128715515e-05,
     "matching_contact_support_and_movement_records": true,
     "no_nonfloor_collisions": true,
     "local_start_near_doorway": true,
@@ -710,7 +725,7 @@
     "total_positive_movement_samples": 4028,
     "bounded_airborne_stair_samples_each": 291,
     "max_stride_m": 0.0300002098083496,
-    "return_error_m_max": 0.0000154366716742516,
+    "return_error_m_max": 1.54366716742516e-05,
     "optional_owners": 78,
     "negative_closed_static_leaf_blocked_flat_attempt": 30,
     "negative_closed_return": false,
@@ -797,5 +812,16 @@
     "render_before": "render/north-gutter-before.png",
     "render_after": "render/north-gutter-after.png",
     "limits": "Visual attachment only; no functional drainage, structural, route replay, Unity, frame timing, or whole-building approval."
+  },
+  "room2_chalkboard_native": {
+    "positive_ticks": 3456,
+    "roundtrip_m_each": 17.279995393008,
+    "kit_board_hits": 81,
+    "core_clear_rays": 81,
+    "adjacent_partition_hits": 36,
+    "closed_leaf_controls": 2,
+    "independent_scoped_reviews_passed": 3,
+    "proof": "model/chalkboard-native-results.md",
+    "limits": "Fixed sampled access and focus only; no dynamic leaf motion, actual chalkboard writing or whole-building approval."
   }
 }

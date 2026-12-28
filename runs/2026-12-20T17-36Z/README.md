@@ -89,3 +89,7 @@ The previously private north gutter gap is now corrected in the published editab
 | ![Before gap](render/north-gutter-before.png) | ![After visual connector](render/north-gutter-after.png) |
 
 [Native contact proof](model/north-gutter-proof.md), [test](model/north-gutter-contact.gd), [project](model/north-gutter-project.godot). **Draft, not approved.** This is a solid visual attachment, not a functioning drain or structural/circulation/benchmark verification. The previously verified route tests were not rerun for this high-mounted attachment.
+
+## Native Room 2 chalkboard focus and access
+
+Both core and furnished fixed 17.28 m round trips passed 1,728 native supported progression checks each. At the actual stopped stance, 81 furnished rays hit the chalkboard, all corresponding core-only rays were empty, and 18 adjacent-room rays per arm hit the named partitions. Both closed static leaf controls physically block the capsule. Three independent scoped reviews passed. [Exact results](model/chalkboard-native-results.md) · [Controller](model/chalkboard-route.gd) · [Project](model/chalkboard-project.godot). Geometry unchanged; draft, not approved. No actual chalkboard writing, dynamic door motion or whole-building claim.
