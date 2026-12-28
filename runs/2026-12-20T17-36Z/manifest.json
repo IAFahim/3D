@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 15291,
-      "sha256": "300bf5d4d2886e6c2ddee86c6b157a784ddee4e327f6c012ca6459abbc0d36f6",
-      "git_blob": "a72d688496ad6bbb24302482262864882814e6da"
+      "bytes": 16448,
+      "sha256": "7d1221b045e50c2d717d6670f43340289f424b575312274a5a9ad9adcbe16928",
+      "git_blob": "3b057586fd47c20f64375b3d1cb36efd2ffa5e25"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -18,14 +18,14 @@
       "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
     },
     "model/Chars-Exterior.glb": {
-      "bytes": 1082856,
-      "sha256": "db41ff33f38a97a6d2840e170cabf8bf00ab7319266b91031d52b73f67775aea",
-      "git_blob": "8de7b45c558e5d44991c97b7fb1fca669d7b4a16"
+      "bytes": 1083696,
+      "sha256": "302c6ddd43c1f4746c9c0db3f2b5c746fa347adc6f9317f0aa0cf3c95e6a5e36",
+      "git_blob": "f261cfc3e0800c9594cd127a60d9915020bd60a3"
     },
     "model/Chars-Gallery-Shelter.blend": {
-      "bytes": 317254,
-      "sha256": "17b7dbacd8b57457a57464d0cceaad69fb5c701fa0130e5446a1829e66fd4afd",
-      "git_blob": "07757f1bfc7118538a6ce0ea292be29940626b45"
+      "bytes": 315088,
+      "sha256": "de47cf39ac450960590a70553a519f16b0d65d1ed9cee2299865c9ea9ebd99ed",
+      "git_blob": "1bed0728a144e12ccd727a978f6c9ae4ae5d1c54"
     },
     "interior/Chars-Optional-Classroom.glb": {
       "bytes": 137764,
@@ -281,6 +281,31 @@
       "bytes": 6485,
       "sha256": "f63fc88e48d9e37730c4b86bd3132288de10f3fdb6bb47d74b2d7cafa056a5d4",
       "git_blob": "f26a5d1ade6d2a4b68db05aaa927fb717fe6d555"
+    },
+    "render/north-gutter-before.png": {
+      "bytes": 331221,
+      "sha256": "7f98ef454c95c14211551148541d5455abcf55568c966e298b2f07b83f8f13db",
+      "git_blob": "8772892d6cf90c8308e8a55c71a0688d440e999e"
+    },
+    "render/north-gutter-after.png": {
+      "bytes": 331057,
+      "sha256": "b1db13c98e006f52fd7a63d40200ecfe9be7121f56d01d2e3f2af3b798c37dc2",
+      "git_blob": "aaf4a9abc135a4f68c91df18c1f290e846012194"
+    },
+    "model/north-gutter-proof.md": {
+      "bytes": 4227,
+      "sha256": "a6080a046e7ea140c2925e909c3842f1b8b5b74cf0c32e4e7574ae935be60e16",
+      "git_blob": "1f9c35fb93a8cba35d38b6f1f23496deca1f15bc"
+    },
+    "model/north-gutter-contact.gd": {
+      "bytes": 3393,
+      "sha256": "829fa2bd1934042286f8d6760335f11ca2b8801f9d25217674c9c292ea8a64cf",
+      "git_blob": "cd79bfa76165b15044c6165c36bf37cac89e12c7"
+    },
+    "model/north-gutter-project.godot": {
+      "bytes": 176,
+      "sha256": "fd914017c2d1c9ff5fa5f69ee46177b234f1cb6e5625fef1f04208aec655b85c",
+      "git_blob": "eb0f80a712a60b25127350143387735c077b1758"
     }
   },
   "typology": [
@@ -749,5 +774,28 @@
       "render/door-travel-before.jpg",
       "render/door-travel-after.jpg"
     ]
+  },
+  "localized_north_gutter_visual_attachment": {
+    "status": "Scoped PASS; draft not approved",
+    "parent_draft": "c64bf8a4c73f01cb0c358e3d058753dd0f1b3c27",
+    "north_original_gap_mm": 40.499687,
+    "north_contact_embed_mm_range": [
+      5.949974,
+      5.950928
+    ],
+    "north_samples": 9,
+    "south_unchanged_gap_mm": 80.499887,
+    "south_samples": 9,
+    "original_exterior_owners_preserved": 711,
+    "original_editable_objects_preserved": 793,
+    "added_meshes": 1,
+    "added_triangles": 12,
+    "optional_classroom_unchanged": true,
+    "final_source_packed_paths_relative": 4,
+    "independent_scoped_reviews_passed": 3,
+    "proof": "model/north-gutter-proof.md",
+    "render_before": "render/north-gutter-before.png",
+    "render_after": "render/north-gutter-after.png",
+    "limits": "Visual attachment only; no functional drainage, structural, route replay, Unity, frame timing, or whole-building approval."
   }
 }
