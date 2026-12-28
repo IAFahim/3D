@@ -1,0 +1,267 @@
+{
+  "scope": "three modeled lower-front fin attachments; draft not approved",
+  "base_commit": "b1ea533412ced73abe34d8d1055b99a6cde54848",
+  "original_source_sha256": "10d5b65521b18e2ed3070cc3622565906d8f1e702d4a3fd6564e0d6fa9cabbf1",
+  "original_glb_sha256": "d62aa056f3fefded7b13253b33c3fc69ee938da0992aee3eb584bd4119d72a1f",
+  "files": [
+    {
+      "path": "model/Mirpur-Rail-Side-Split-Deck.blend",
+      "git_blob": "295aa82c933b63cc72c0e749678bb200ba39f4a8",
+      "sha256": "170e7253bdaa9fe3209855900c44fc8adf70463ebd916b39ec3ca6cb7bd4fab7",
+      "size": 303319
+    },
+    {
+      "path": "model/Mirpur-Rail-Side-Split-Deck.glb",
+      "git_blob": "12410e3a66f6164d9e9ed881cee880c4fdc5facd",
+      "sha256": "0755747b5519583c6514b454731627d9d8ec0ebc608c692a7b35317216fcfe55",
+      "size": 1018620
+    },
+    {
+      "path": "render/current-draft.png",
+      "git_blob": "0feeb1b1a9bb87545d92b772b55ef2d5195fd530",
+      "sha256": "16c5f234c3f305e4fcea464b952f3bb0d5dd358311a8af990638602d24cbecab",
+      "size": 464974
+    },
+    {
+      "path": "shade-fin-repair/before-overview.png",
+      "git_blob": "3934e61762e27989673f9c972167f2c567022ff9",
+      "sha256": "5cd11f3a837dd9afafa20ebe6c56d4072c0feab7e342fe38282a6b474c13d191",
+      "size": 464865
+    },
+    {
+      "path": "shade-fin-repair/before-isolated.png",
+      "git_blob": "c595b6b4f4156b2d478f70f536c18bcdffe1fd3b",
+      "sha256": "fff23b6314d89bfa5db92fa294f85079ee47af659845a255949b57b89d2369fd",
+      "size": 187998
+    },
+    {
+      "path": "shade-fin-repair/after-isolated.png",
+      "git_blob": "93f61bc981c4b80bd03d0358b55a773aa833c060",
+      "sha256": "ddcfaee785ace83c01a9a24651bc0e58c30f1409fe3a5c0af17b0f20d5a325b6",
+      "size": 190292
+    },
+    {
+      "path": "shade-fin-repair/before-detail.png",
+      "git_blob": "d7a8e0b48a593d9460c59491337b9338988d2197",
+      "sha256": "2d9bc044eabf3cddc2da93494b38c2a518f00fba7bfd6ca0c3b19dc2b074cfa9",
+      "size": 319556
+    },
+    {
+      "path": "shade-fin-repair/after-detail.png",
+      "git_blob": "525e63e6ee2ded8d0ed3dd070369cd1b48a85fe6",
+      "sha256": "ca6800c95d972cf58154145407601c38a7701068ddc35989f8436a16df1292b2",
+      "size": 333047
+    },
+    {
+      "path": "shade-fin-repair/visual-comparison.json",
+      "git_blob": "e62a278d45a91435ae411f7905964c9927a5d5ef",
+      "sha256": "0f7db3812722cb3db50bce64eaab8d8b8639da171b3fe6323088ee8193851952",
+      "size": 3027
+    },
+    {
+      "path": "shade-fin-repair/native/tips-original.log",
+      "git_blob": "a2a56d612e6d1228aea8384e6a52cf70daf22708",
+      "sha256": "231b1d0f7bbcb5c7686cb58f979bb9f2499aecd5314492674bbfe37676c31974",
+      "size": 380
+    },
+    {
+      "path": "shade-fin-repair/native/tips-candidate.log",
+      "git_blob": "fd39e510d68fe4f1da2f13b2298065cb791e9a7a",
+      "sha256": "210cb324c475c12e6683a13e68d0e6010d0a4c970295477a74df7264ece2a939",
+      "size": 382
+    },
+    {
+      "path": "shade-fin-repair/native/tips-original-first.log",
+      "git_blob": "cf47a91006c4b328d21144628ba73d5edd5d838c",
+      "sha256": "af88943f763d7f2990472f3b513c167d3d672f5822fad786686aa7dc20077b14",
+      "size": 105
+    },
+    {
+      "path": "shade-fin-repair/native/fin-contact.gd",
+      "git_blob": "fa855e3afd1b3f499af97d8b49df6424f5ad33e6",
+      "sha256": "ef9bd0981add91fb6503fcb2aad05ce3ca59618bb68366167816cf199c794fad",
+      "size": 4043
+    },
+    {
+      "path": "shade-fin-repair/native/roof_route.gd",
+      "git_blob": "46b5f0caf83f978b9ebcec51965bd10f5fe538d8",
+      "sha256": "fc853571afa22d9ef1e96c5b6fbde0861791d2b90af14fe0caed339d96d5477f",
+      "size": 4002
+    },
+    {
+      "path": "shade-fin-repair/native/return-flight.gd",
+      "git_blob": "e62d42f953e01fcdc813353b9106a1a8fb60c5c5",
+      "sha256": "515fc195dbafb11f8c367737ac38fd1e417ef5e85138872b90a82a7bac172bc4",
+      "size": 3994
+    },
+    {
+      "path": "shade-fin-repair/native/optional.json",
+      "git_blob": "ea0965ffb8ac5d47bfc5d0b31e389aa98786060f",
+      "sha256": "4e01127dadb3630ef7871e0a7e002bc5e2cb766ae780bf71cd39e981617aac06",
+      "size": 3418
+    },
+    {
+      "path": "shade-fin-repair/native/project.godot",
+      "git_blob": "7e9990ecf0b4b2bfd0e7f2304d3cdae6fe7e48a5",
+      "sha256": "b1944e6c33d3f310ddaec05feeee8bb2ea732fafeeca3fe14a987f953b3bb1d6",
+      "size": 183
+    },
+    {
+      "path": "shade-fin-repair/edit.py",
+      "git_blob": "d3916772e20f67e17df4dd2cea2ac97ab95ca286",
+      "sha256": "4f6a394d541c4a8bdc04766f1bc520442c36ac912e43c87350feba9889bcf3bc",
+      "size": 2500
+    },
+    {
+      "path": "shade-fin-repair/patch-glb.py",
+      "git_blob": "26452ad63d3e4ad0e13b6c1843bd7fb5efa8e586",
+      "sha256": "0fea6ec190e7fe8c2853db4cb91d406c732243de45487b5861e6475a0684e651",
+      "size": 2755
+    },
+    {
+      "path": "shade-fin-repair/render.py",
+      "git_blob": "f263da25b42e4475d7a129281076dde971ba5fb2",
+      "sha256": "e581dd6d97a62e0f4710e4c167935008868f0efc7f75b4bf4caa362fe1b842ad",
+      "size": 1736
+    },
+    {
+      "path": "shade-fin-repair/render-isolated.py",
+      "git_blob": "8a6794e9112652c84f5ebd64efdce66e09cbe987",
+      "sha256": "05add9e1d2da8056a755bc28134aa808514f2081213d5556450e6839839c4dfa",
+      "size": 1729
+    },
+    {
+      "path": "shade-fin-repair/compare-visual.py",
+      "git_blob": "d7c88d23614a6e92a53d49368fba29767691a2f3",
+      "sha256": "21075f78c9670055ebd5b34f54cdc6863a0559551e0c4b74f3b65715b1e8f9c0",
+      "size": 1182
+    },
+    {
+      "path": "shade-fin-repair/native/roof-original-front-core.log",
+      "git_blob": "b866b260c688338fb2520b12755fb2916854d5e0",
+      "sha256": "34111413e7a45d2be7d0601d65f5ad299f479d2137f11674b907bde1761fbfe1",
+      "size": 223
+    },
+    {
+      "path": "shade-fin-repair/native/roof-original-front-kit.log",
+      "git_blob": "3c7d3d1a63a5c941acad36b507e271463a3aa7ee",
+      "sha256": "90f6dee74e310c7877e2d1021748129c23ac1bf4a5bd044420eef59e5e1592aa",
+      "size": 222
+    },
+    {
+      "path": "shade-fin-repair/native/roof-original-front-missing.log",
+      "git_blob": "9afcdeb477835bc5cd7bffc218a9fb6cf3cc646a",
+      "sha256": "7f67c311b17040b0ced132927992067429c3320fd523e0900b990df1e07d2139",
+      "size": 187
+    },
+    {
+      "path": "shade-fin-repair/native/roof-original-rear-core.log",
+      "git_blob": "8232f4783dc12c2a5df854ba9cefb26064897607",
+      "sha256": "6dda95c59279caff43d5e80b9e70d62a0847b7e2e771bd4805ed58f2cf28791c",
+      "size": 221
+    },
+    {
+      "path": "shade-fin-repair/native/roof-original-rear-kit.log",
+      "git_blob": "49f75065456395d7f3454e50d73f2c3152478aad",
+      "sha256": "78525e3d276fb4e4ec8701446557bf897226856bb02a432fe88df902e9e1ac82",
+      "size": 220
+    },
+    {
+      "path": "shade-fin-repair/native/roof-original-rear-missing.log",
+      "git_blob": "a6437689a6bb352f6af38d9204c02625311fe0e1",
+      "sha256": "998e23d908f8f8ef363ac2bb6d364c206ea86052aafd1ef6efaf3a62a3c9982f",
+      "size": 186
+    },
+    {
+      "path": "shade-fin-repair/native/roof-candidate-front-core.log",
+      "git_blob": "b866b260c688338fb2520b12755fb2916854d5e0",
+      "sha256": "34111413e7a45d2be7d0601d65f5ad299f479d2137f11674b907bde1761fbfe1",
+      "size": 223
+    },
+    {
+      "path": "shade-fin-repair/native/roof-candidate-front-kit.log",
+      "git_blob": "3c7d3d1a63a5c941acad36b507e271463a3aa7ee",
+      "sha256": "90f6dee74e310c7877e2d1021748129c23ac1bf4a5bd044420eef59e5e1592aa",
+      "size": 222
+    },
+    {
+      "path": "shade-fin-repair/native/roof-candidate-front-missing.log",
+      "git_blob": "9afcdeb477835bc5cd7bffc218a9fb6cf3cc646a",
+      "sha256": "7f67c311b17040b0ced132927992067429c3320fd523e0900b990df1e07d2139",
+      "size": 187
+    },
+    {
+      "path": "shade-fin-repair/native/roof-candidate-rear-core.log",
+      "git_blob": "8232f4783dc12c2a5df854ba9cefb26064897607",
+      "sha256": "6dda95c59279caff43d5e80b9e70d62a0847b7e2e771bd4805ed58f2cf28791c",
+      "size": 221
+    },
+    {
+      "path": "shade-fin-repair/native/roof-candidate-rear-kit.log",
+      "git_blob": "49f75065456395d7f3454e50d73f2c3152478aad",
+      "sha256": "78525e3d276fb4e4ec8701446557bf897226856bb02a432fe88df902e9e1ac82",
+      "size": 220
+    },
+    {
+      "path": "shade-fin-repair/native/roof-candidate-rear-missing.log",
+      "git_blob": "a6437689a6bb352f6af38d9204c02625311fe0e1",
+      "sha256": "998e23d908f8f8ef363ac2bb6d364c206ea86052aafd1ef6efaf3a62a3c9982f",
+      "size": 186
+    },
+    {
+      "path": "shade-fin-repair/native/return-original-full.log",
+      "git_blob": "52349e1c594c30d750e8382c558a812dff8650ab",
+      "sha256": "72e37881c4f8d61713055c08b4eb748dea1d217ef5784dfc0ec0dbdb5031a989",
+      "size": 1177
+    },
+    {
+      "path": "shade-fin-repair/native/return-original-flat.log",
+      "git_blob": "5890deefe0e914b98cb0e0e76a06fa00e853c0cf",
+      "sha256": "3c1d7fb55dc723c6d5f1362131318326438e5cebd79c34632d35d0de85f1dd63",
+      "size": 257
+    },
+    {
+      "path": "shade-fin-repair/native/return-original-missing.log",
+      "git_blob": "3f6be6ba1acb1319d889cec4306e820a64acde01",
+      "sha256": "8cf477a138206e94cc1cd4103db1975f8a3b746fda331545a0ec79156550e891",
+      "size": 342
+    },
+    {
+      "path": "shade-fin-repair/native/return-candidate-full.log",
+      "git_blob": "52349e1c594c30d750e8382c558a812dff8650ab",
+      "sha256": "72e37881c4f8d61713055c08b4eb748dea1d217ef5784dfc0ec0dbdb5031a989",
+      "size": 1177
+    },
+    {
+      "path": "shade-fin-repair/native/return-candidate-flat.log",
+      "git_blob": "5890deefe0e914b98cb0e0e76a06fa00e853c0cf",
+      "sha256": "3c1d7fb55dc723c6d5f1362131318326438e5cebd79c34632d35d0de85f1dd63",
+      "size": 257
+    },
+    {
+      "path": "shade-fin-repair/native/return-candidate-missing.log",
+      "git_blob": "3f6be6ba1acb1319d889cec4306e820a64acde01",
+      "sha256": "8cf477a138206e94cc1cd4103db1975f8a3b746fda331545a0ec79156550e891",
+      "size": 342
+    },
+    {
+      "path": "shade-fin-repair/README.md",
+      "git_blob": "3602a353423679a2c205172c2095297a28bb3c3e",
+      "sha256": "8ec02b9d157e00d0cfe322181549f70d4ece68ddec5a5e7c16d631de5933fbc5",
+      "size": 2208
+    }
+  ],
+  "checks": {
+    "native_contacts_before": 0,
+    "native_contacts_after": 27,
+    "native_end_rays_per_arm": 54,
+    "native_omission_rays_per_arm": 54,
+    "protected_planes_per_arm": 81,
+    "route_log_pairs_exact": 9,
+    "standing_masks_exact": 4,
+    "standing_positions_per_mask": 2405,
+    "preserved_blender_objects": 606,
+    "original_glb_BIN_bytes_changed": 108,
+    "review": "3 independent scoped PASS; full approval pending"
+  }
+}

@@ -55,3 +55,7 @@ To replay, copy [the project configuration](return-project.godot) as `project.go
 ## Native level roof threshold crossings
 
 [Verified Godot fixture, six native logs and scope](roof-threshold/roof-threshold-results.md): four 6 m centerline round trips on the two upper roof level transitions, with/without optional colliders. 2,400 horizontal sweeps, 2,404 support checks and both omitted-deck center-support negatives; three independent scoped reviews. The original textured model and editable source are unchanged. This does not establish full stair access to either roof or whole-building approval.
+
+
+### Lower front stair shade-fin attachment
+Three existing fin lower ends now reach the original landing with a 1 mm modeled embed (0→27 native sampled contacts). All 9 paired native route/control logs and four 2,405-position standing masks match exactly. Three scoped reviewers passed. [Matched full and isolated renders, native proof and reproducible sources](../shade-fin-repair/README.md). [Current draft overview](../render/current-draft.png). The coincident lobby floor artifact and upper attachment gaps are unchanged. Draft, not approved; no structural or whole-building claim.
