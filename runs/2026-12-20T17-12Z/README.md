@@ -71,3 +71,9 @@ Exact unchanged exterior SHA-256 `6c6af5b8cf31d991f9d08e5175b9bd9b715f50389e1d0e
 ## Dining-bench timber support correction
 
 The editable source and optional core now ground all three previously floating dining benches with two timber trestles each (six supports, original 398 mm gap). Exact original 75 optional mesh owners and original binary data retained; unchanged exterior. Godot 4.8 0→72 named support ray hits; 17,775 sampled standing-position masks byte-identical, 1,032 supported route steps per arm. The six reopened Blender supports exactly match the appended GLB mesh attributes and indices. Three independent scoped reviews passed. [Actual before/after and proof](dining-supports/README.md). These are localized checks, not structural, whole-building or performance approval. **Draft · not approved.**
+
+## Localized upstairs balcony lounge aisle repair
+
+On both upper floors, 20 existing optional furnishing components have been moved inward by 0.90 m (sofas) and 0.80 m (table, feet and rug), with their local geometry and all exterior meshes unchanged. Both balcony leaves now report 0 of 185 sampled furniture intersections instead of 62. Two actual 16.86 m native open-door lounge-to-balcony round trips pass, with 1,687 support-checked movements each. The original furniture and the closed-door controls block on the expected geometry. Three independent scoped reviews passed.
+
+[Actual before/after layout, exact native proof and replay](balcony-aisle/README.md). **Draft · not approved.** This does not establish continuous door sweep, furniture grounding, all-room circulation, structural, Unity or whole-building approval.
