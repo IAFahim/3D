@@ -63,3 +63,7 @@ Three existing fin lower ends now reach the original landing with a 1 mm modeled
 
 ### Lobby landing coplanar surface correction
 The intended beige front landing is now visible instead of the original overlapping black surface. Only lobby support owner 283 is recessed around unchanged landing 288. All 608 other objects, the combined outer geometry, original palette/BIN prefix and prior fin/route/standing masks are protected. Native duplicate rays 117→0 top and 52→0 rear, four additional core/kit 3.6 m roundtrips pass. Three independent scoped reviewers passed. [Actual matched render, geometry and native evidence](../lobby-recess-repair/README.md). [Current overview](../render/current-draft.png). Separate owner000 seam still unchanged. Draft, not approved.
+
+
+### Remaining street-deck/lobby surface notch
+Closed notch in street deck owner000 removes the targeted remaining duplicate surface against the lobby while preserving both prior recess and fin repairs. Actual native 36→0 duplicate top hits, four new 2.8 m crossings passed, previous nine route logs exact and historical lobby route passed using the original importer. [Matched full and isolated details, source and proof](../street-deck-notch-repair/README.md). Three independent scoped reviewers passed. The unrelated black patch remains outside this repair. Draft, not approved.
