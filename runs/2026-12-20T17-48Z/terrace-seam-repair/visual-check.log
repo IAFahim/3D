@@ -1,0 +1,10 @@
+detail alpha exact
+seam ROI rows178–181 dark 947 0 brightened 947
+10 1801 (0, 1, 479, 338)
+50 1479 (0, 52, 479, 313)
+100 1307 (0, 178, 479, 181)
+full alpha exact
+10 35 (48, 187, 332, 260)
+50 1 (224, 232, 224, 232)
+100 0 None
+PASS localized visual repair; no image-wide equivalence claim

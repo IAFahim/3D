@@ -1,0 +1,146 @@
+{
+  "scope": "Localized upper terrace duplicated coplanar top correction only; draft not approved",
+  "base": {
+    "dated_branch": "runs/2026-12-20T17-48Z",
+    "commit": "441458e850c0da1626942c2003993a3de58616c0",
+    "main_parent_observed": "eb2ce37083676108fa236f0f0ed3e824b61798e9",
+    "source_sha256": "f5bb2be68e8fe26da7e0da52285fe581d21a27a3fa003adc8c860aa23bedd6b9",
+    "exterior_sha256": "ff532d595f9e65e3030b1c076c57ee70eb9b7ca2895f018cb77b73c38808752f",
+    "kit_sha256": "df40590f25a582d10b574b6174ea268d9371cc20df7090245c8e87f86703c110"
+  },
+  "candidate": {
+    "editable_source_sha256": "8abbb06021dec36dd69e1ee1bc5b1cc091ebf09d995c979fb930529c7470c1af",
+    "exterior_sha256": "20526be55f8348d736c768a2d9bcdc880caa28b47e252a22680191ccc83edaad",
+    "protected_other_exterior_owners": 778,
+    "protected_other_source_objects": 914,
+    "changed_source_vertices": 8,
+    "changed_glb_position_rows": 24,
+    "changed_bin_bytes": 48,
+    "changed_accessor_min_z": 2,
+    "same_existing_relative_packed_image_paths": 4,
+    "selected_export_sha256": "6a8f9037332abeef2c6af841f0a6062477586b0b2dbd56ca807a14432fec5da0",
+    "clean_regraft_exact": true
+  },
+  "geometry": {
+    "affected_owners": [
+      5,
+      6
+    ],
+    "existing_concourse_owner": 1,
+    "duplicate_top_area_m2": 0.3353756710066591,
+    "trim_m": 0.009999275207519531,
+    "union_outer_boundary_preserved": true
+  },
+  "native": {
+    "engine": "Godot 4.8",
+    "duplicate_top_before": 30,
+    "duplicate_top_after": 0,
+    "retained_concourse_hits_per_arm": 30,
+    "omission_checks_per_arm": 60,
+    "outside_controls_per_arm": 20,
+    "lower_step_hits_per_arm": 10,
+    "underside_controls_per_arm": 30,
+    "center_ramp_samples_per_arm": 5,
+    "local_round_trips": 8,
+    "horizontal_moves_each": 350,
+    "sweeps_each": 551,
+    "supported_samples_each": 199,
+    "explicit_rises_each": 2,
+    "explicit_descents_each": 2,
+    "prior_boarding_log_pairs_identical": 4,
+    "prior_boarding_floor_samples_each": 483,
+    "prior_boarding_first_hits_each": 78,
+    "prior_basin_log_pairs_identical": 4,
+    "prior_basin_support_each": 630,
+    "historical_628_route_replayed": false
+  },
+  "visual": {
+    "resolution": [
+      480,
+      360
+    ],
+    "samples": 16,
+    "seam_near_black_before": 947,
+    "seam_near_black_after": 0,
+    "all_public_png_pixels_equal_raw": true,
+    "images": {
+      "base-detail.png": {
+        "sha256": "fc7a5b2aefbf25ce8efd573b69615b3c73d34a9792535d42f22439b19f691fbe",
+        "raw_private_receipt_sha256": "e1f4dcce67c12cd6981953bd8208f9e46b60a468374fae7cbc7e704e9abeb3ce",
+        "pixel_sha256": "1e391d4ef79772e94dfab1c54ba4d83775950ad0f39169c8e3d90bd716b15dfd",
+        "width": 480,
+        "height": 360,
+        "metadata_removed": true
+      },
+      "candidate-detail.png": {
+        "sha256": "7f395e25f03079f7056ff56b75bd375fa1a043edbac1cdff1a8cc5cd8fcc928a",
+        "raw_private_receipt_sha256": "4ff41ed4f919ac3f74fa6a6db94aaaa278f5c2959f6f04d35bdb015a76ca7f37",
+        "pixel_sha256": "dc17923282cc6b64b67135327905dca36d456cab24a42097e789d04dc071b61b",
+        "width": 480,
+        "height": 360,
+        "metadata_removed": true
+      },
+      "base-full.png": {
+        "sha256": "e360c5f654230450f107caceb82e602b19c3eae80a356fdc9a132be63015abc9",
+        "raw_private_receipt_sha256": "fab6fd8d516e66bbfbaa4e7784334465f1f349f527a8e876135e4fd68cc36f29",
+        "pixel_sha256": "2dc1479fce5f455b827643f7488d389b9f11b0a74b1dce61b0d1f7c430bdee0f",
+        "width": 480,
+        "height": 360,
+        "metadata_removed": true
+      },
+      "candidate-full.png": {
+        "sha256": "65ed8e1ef9190b8c14eb210d45b10efadf11fa357a699a198b00005b82167939",
+        "raw_private_receipt_sha256": "9e34d01a147e96f9555074bdaa2d9fcff92cd6891c4ad7dfc216efb3dfba6e4a",
+        "pixel_sha256": "fc50d0d2188e7d03055e10288a2cf8adc1cb8f16a11417696debdd8bb9796b3e",
+        "width": 480,
+        "height": 360,
+        "metadata_removed": true
+      }
+    },
+    "scope": "Matched local and full views, not independent reference or whole-model review"
+  },
+  "review_status": "Three independent scoped reviews passed on exact cleaned source/GLB, native proof, and matched views; no full-model approval",
+  "files_sha256": {
+    "Dhaka-Turncourt-Concourse.blend": "8abbb06021dec36dd69e1ee1bc5b1cc091ebf09d995c979fb930529c7470c1af",
+    "README.md": "21c1db2154f9632f77aeae254dd24f225cad43ef8624626a61ad9e74b1140b18",
+    "Turncourt-Exterior.glb": "20526be55f8348d736c768a2d9bcdc880caa28b47e252a22680191ccc83edaad",
+    "base-detail.png": "fc7a5b2aefbf25ce8efd573b69615b3c73d34a9792535d42f22439b19f691fbe",
+    "base-full.png": "e360c5f654230450f107caceb82e602b19c3eae80a356fdc9a132be63015abc9",
+    "candidate-detail.png": "7f395e25f03079f7056ff56b75bd375fa1a043edbac1cdff1a8cc5cd8fcc928a",
+    "candidate-full.png": "65ed8e1ef9190b8c14eb210d45b10efadf11fa357a699a198b00005b82167939",
+    "native/basin-base-core-east.log": "32b7299275527b92013e61e68da61fdef39b866f9b933e0d917b0bca9f55e126",
+    "native/basin-base-core-west.log": "21e5d59c24191bb94890c700d4f2ea2af15fe96021da2917f889935c1ccc2d0f",
+    "native/basin-base-kit-east.log": "f4f48646d33634f5bbce5401f8e8dd5621691a04ec374004a74c953ff6d802a1",
+    "native/basin-base-kit-west.log": "9b4711a3ac53a95426b3cffa3ff2d577b79979eb7e6494b52afacd83a1e55563",
+    "native/basin-candidate-core-east.log": "32b7299275527b92013e61e68da61fdef39b866f9b933e0d917b0bca9f55e126",
+    "native/basin-candidate-core-west.log": "21e5d59c24191bb94890c700d4f2ea2af15fe96021da2917f889935c1ccc2d0f",
+    "native/basin-candidate-kit-east.log": "f4f48646d33634f5bbce5401f8e8dd5621691a04ec374004a74c953ff6d802a1",
+    "native/basin-candidate-kit-west.log": "9b4711a3ac53a95426b3cffa3ff2d577b79979eb7e6494b52afacd83a1e55563",
+    "native/basin-direct.gd": "9b25923a5124ecdbf49bbb8a297d546df49cb37e7786454ab14e697d37f09fb7",
+    "native/boarding-base-core-present.log": "961701a6d34d609b9c7f2c745b7ef4037898de82ae5be058061b90cb0b7d1acf",
+    "native/boarding-base-core-removed.log": "9a899a746f8baea0a897c77b73f1ed93875999f7e4bf157b6a93462d8b76e384",
+    "native/boarding-base-kit-present.log": "7cc49231678c1f0061fe7d08e4dc44b4ccb38cb99864f34a8d976580fea5342e",
+    "native/boarding-base-kit-removed.log": "e14a8340354aa13f67213ead4292b252e3898fcfdefcc538262a3779a6911fc0",
+    "native/boarding-candidate-core-present.log": "961701a6d34d609b9c7f2c745b7ef4037898de82ae5be058061b90cb0b7d1acf",
+    "native/boarding-candidate-core-removed.log": "9a899a746f8baea0a897c77b73f1ed93875999f7e4bf157b6a93462d8b76e384",
+    "native/boarding-candidate-kit-present.log": "7cc49231678c1f0061fe7d08e4dc44b4ccb38cb99864f34a8d976580fea5342e",
+    "native/boarding-candidate-kit-removed.log": "e14a8340354aa13f67213ead4292b252e3898fcfdefcc538262a3779a6911fc0",
+    "native/boarding-direct.gd": "a05ffe491723a5e968847b10a81140f8852c72436c517aedbab5b5f0353cf880",
+    "native/contact-base.log": "c53e219ddce752f9f439ea86bd20c6b256f6c7e298bb1b246361f8fbe8d668b1",
+    "native/contact-candidate.log": "81e7727735a101280f497064fc4ccd1c73732514337edd23457f796f516460c5",
+    "native/project.godot": "eab5e0a1bbfafd3e5e7cca7be0831b9e5a72111496c19cd85897d7d4aa78c2a6",
+    "native/route-base-east-core.log": "df8d23b919e492c1619ef23701e64d47cc1a54486b3494624c895b23ff1dd352",
+    "native/route-base-east-kit.log": "ecaf877db86cee279ba3ddeb861d0000be447f155326c8453cd09e748be96697",
+    "native/route-base-west-core.log": "7eb6e20bee4ea457f205a03bb42622e181752b90be221e1a1608d7d5390488a8",
+    "native/route-base-west-kit.log": "7e1f19910d5b7ff9b5d17c7383c34198f9d0b899797fed2bb030afebb0419fdb",
+    "native/route-candidate-east-core.log": "630436b0da7e3a5b6bf7cb3e961cb63971e618159a17f500713d9c661ca90c13",
+    "native/route-candidate-east-kit.log": "1b7298b5146ff68e69e53b2f25696f4129d7e6f8d82e1a49136b43bf20182684",
+    "native/route-candidate-west-core.log": "1be56211f5192d1c3dc056e643d50c9de7aae9999c5865cfee893f959d38fd66",
+    "native/route-candidate-west-kit.log": "2eea7f2c49e770d255f0be7a580f3336108846d80af7ceba7c71012466b61eec",
+    "native/terrace-contact.gd": "66554bbd8923be2488d18021dd1f890e06b2783e80c1a56b81d833ac5846bd78",
+    "native/terrace-route.gd": "e24fea0fa11ea780602bf4dd77a1ccc4db1ba1ee89a77facb084724a16a03688",
+    "render.py": "7bbb65bdc5cfea7f7c8ef2650ecfb5d01c808c275eded2c6ff16b2d48a04fe4e",
+    "visual-check.log": "e2e901d655f0c63fe366c2d57d1d4bdfcfd369a41e2e66737422d8e08f6e2b82",
+    "visual-check.py": "2a34b2b008cd2c7b3ceabc45ab7ac00c95d31ddc6ad10ce42b2ccae862ffc0eb"
+  }
+}

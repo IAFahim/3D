@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=false kit=false pos=(16.23, 1.075427, -1.749999) own= own_point=<null> cross=Native_Service pod solid partition_001 cross_point=(17.635, 1.201013, -2.105696)
+ROUNDTRIP east=false kit=false checks=630 max_foot=0.0004269361496 max_lateral=0.00000045776367 end=(16.23, 1.075427, 1.4)

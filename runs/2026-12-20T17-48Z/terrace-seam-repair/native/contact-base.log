@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RAMP 9.5 0.17234037816525
+RAMP 10.0 0.13404251635075
+RAMP 10.5 0.09574463963509
+RAMP 11.0 0.05744677782059
+RAMP 11.5 0.01914891600609
+PASS base duplicate=30 floor=30 omissions=60 outside=20 lower=10 underside=30 ramp=5

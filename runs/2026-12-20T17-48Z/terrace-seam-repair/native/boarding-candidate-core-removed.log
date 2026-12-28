@@ -1,0 +1,15 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE x=-12.6 eye=(-12.6, 1.730072, -5.5) glyphs=5 removed=true
+STANCE x=-12.6 eye=(-12.6, 1.730423, -6.0) glyphs=5 removed=true
+STANCE x=-12.6 eye=(-12.6, 1.730423, -6.3) glyphs=5 removed=true
+ROUNDTRIP x=-12.6 checks=161 metres=1.59999942779541 max_foot=0.00042538642883 hits=15
+STANCE x=0.0 eye=(0.0, 1.729984, -5.5) glyphs=11 removed=true
+STANCE x=0.0 eye=(0.0, 1.730412, -6.0) glyphs=11 removed=true
+STANCE x=0.0 eye=(0.0, 1.730416, -6.299998) glyphs=11 removed=true
+ROUNDTRIP x=0.0 checks=161 metres=1.59999513626099 max_foot=0.00042657852173 hits=33
+STANCE x=12.6 eye=(12.6, 1.730072, -5.5) glyphs=10 removed=true
+STANCE x=12.6 eye=(12.6, 1.730424, -6.0) glyphs=10 removed=true
+STANCE x=12.6 eye=(12.6, 1.730423, -6.3) glyphs=10 removed=true
+ROUNDTRIP x=12.6 checks=161 metres=1.60000038146973 max_foot=0.00460917949677 hits=30
+PASS kit=false removed=true floor_checks=483 firsthits=78 omitted_colliders=26

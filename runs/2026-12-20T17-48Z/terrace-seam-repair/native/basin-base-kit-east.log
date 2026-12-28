@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE east=true kit=true pos=(18.495, 1.075427, -1.749999) own=Native_Separate service ceramic basin_001 own_point=(18.585, 1.09, -2.264286) cross=Native_Service pod solid partition_001 cross_point=(17.825, 1.31568, -1.941885)
+ROUNDTRIP east=true kit=true checks=630 max_foot=0.0004269361496 max_lateral=0.0000008392334 end=(18.495, 1.075427, 1.4)
