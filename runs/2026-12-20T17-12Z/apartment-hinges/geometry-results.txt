@@ -1,0 +1,27 @@
+CONTACT Apartment 1 rain-lane door · low hinge gap 8.999824599999595 overlap 5.000114400000033 mm
+CONTACT Apartment 1 rain-lane door · high hinge gap 8.999824599999595 overlap 5.000114400000033 mm
+CONTACT Apartment 2 rain-lane door · low hinge gap 8.999824599999595 overlap 5.000114400000033 mm
+CONTACT Apartment 2 rain-lane door · high hinge gap 8.999824599999595 overlap 5.000114400000033 mm
+CONTACT Apartment 3 rain-lane door · low hinge gap 8.999824599999595 overlap 5.000114400000033 mm
+CONTACT Apartment 3 rain-lane door · high hinge gap 8.999824599999595 overlap 5.000114400000033 mm
+CONTINUOUS leaf bound margin 0.07637351207545606 mm
+CONTINUOUS leaf bound margin 0.07637351207545606 mm
+CONTINUOUS leaf bound margin 0.07637351207545606 mm
+{
+  "rays": 108,
+  "negative_removed": 108,
+  "gap_mm": [
+    8.999824599999595,
+    8.99982460000004
+  ],
+  "overlap_mm": [
+    5.000114400000033,
+    5.000114400000033
+  ],
+  "leaf_handle_posechecks": 1146,
+  "angle_checks": 573,
+  "min_sample_clear_mm": 0.0768460583251418,
+  "leaf_contact_checks": 573,
+  "min_leaf_contact_area_mm2": 1213.47925829296,
+  "protected_route_samples_per_arm": 846
+}
