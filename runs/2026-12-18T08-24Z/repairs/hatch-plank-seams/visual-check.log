@@ -1,0 +1,9 @@
+front alpha exact rgba changed 1071 max RGB 64
+2 932 (321, 356, 381, 467)
+8 609 (322, 357, 380, 467)
+20 334 (322, 357, 380, 467)
+25 331 (322, 357, 380, 467)
+base candidate reference column minima [[(322, 85.32865894736842), (354, 85.35739157894734), (381, 85.27001894736841)], [(322, 47.767922105263175), (351, 45.62031368421052), (380, 49.14317052631579)], [(323, 41.14353473684213), (352, 35.82058947368421), (380, 56.5084294736842)]]
+right alpha exact rgba changed 0 max RGB 0
+top alpha exact rgba changed 1 max RGB 2
+PASS local visual-only seam alignment; wider reference still HOLD

@@ -1,0 +1,142 @@
+{
+  "scope": "draft decorative H1 visual hatch seams only; no full review round or approval",
+  "base_commit": "cd7614aec02089bce822742ab7b4ddd95f058ec0",
+  "source_base_sha256": "02a198fca12ed7ac8e7a90e750166b7e9fd71981a88c3b67da20a4420959b331",
+  "glb_base_sha256": "21f526d652f08f8078c43abc475681cc7ec32f032d3eccde0957110c003e9a10",
+  "files": [
+    {
+      "path": "Barguna-Courtyard-Gola-Ghor.blend",
+      "git_blob": "b55b4a58f6bfde6a9d7e02883f83ffbd4a256403",
+      "sha256": "37b2fd231b13e76ee78631525c33254a29530848a29c245dee2aa8f1cf08f38d",
+      "size": 139010
+    },
+    {
+      "path": "Exterior.glb",
+      "git_blob": "b07ecfa7e6866bb919b123a8e79ab0e62f3d7fe8",
+      "sha256": "ba8c644db020b92d35d44cb6115e15d467d98530fe4140d4a97cfbb7bbc702a5",
+      "size": 109700
+    },
+    {
+      "path": "README.md",
+      "git_blob": "7b3a2adcbbe1ff002e1c28b0f4edfb1104451675",
+      "sha256": "0234defbc0c97b27ce96c9bf64bf8f4b642a21c8596364e5a9fef39b2b6d64f4",
+      "size": 3902
+    },
+    {
+      "path": "batten-base.log",
+      "git_blob": "6370771b4f4a62c0fa92af5d28fcb7451cd7bed8",
+      "sha256": "cf82fade68839db350f23a4230c50fe6c39dfc1c50ad5285301b780121cb14ec",
+      "size": 237
+    },
+    {
+      "path": "batten-candidate.log",
+      "git_blob": "25311eeb1f3c7a12ac17039c5a8b8d48d744bbf6",
+      "sha256": "4e00581ffdc4f0067380e3e4ed2a98bf04bb5f6519940097499c321e963fec93",
+      "size": 242
+    },
+    {
+      "path": "batten-regression.gd",
+      "git_blob": "d1527ba66a3d1a0164aa6bdd1252d4b19802b566",
+      "sha256": "741a76a0e1c511a88176d52bb126e7f6f56d8bd3623d86bcdc8f7d1c4de634e9",
+      "size": 4629
+    },
+    {
+      "path": "front-after.png",
+      "git_blob": "564dad8f0276b25de41621e4b0c8b398db524f4c",
+      "sha256": "54f86e71762f38dd45cf3d00e84234f394352f6d8d1923c177e5b3fc98e44177",
+      "size": 479195
+    },
+    {
+      "path": "hatch-base.log",
+      "git_blob": "39732921286f47a42d196365cc4303f7dec05eda",
+      "sha256": "375c33e31efd11753fa7f26e7e2c9ec8040ec67fb24ae2306d64e0079209d77c",
+      "size": 505
+    },
+    {
+      "path": "hatch-candidate.log",
+      "git_blob": "3c736353dafa585cb687f7b1239e3b0d61a8768a",
+      "sha256": "2dd64f597f057e3acf5212fee1bb8555cb613ea1fae9cb6dd77b854977029e5e",
+      "size": 508
+    },
+    {
+      "path": "hatch-seam.gd",
+      "git_blob": "21bbe6c2daad0381a66a9703ed38147b28220dd4",
+      "sha256": "1b8180fdf19515fb9df0bb57ce1fd9c53d601df5bcf50a8b54f4a9b6f7a57d57",
+      "size": 7271
+    },
+    {
+      "path": "project.godot",
+      "git_blob": "d475020f63d9b7b3d122079f44382f131a006dde",
+      "sha256": "0a369e61749658307c3d64469abe59b3711818d694b0a804fff7b344d94567b2",
+      "size": 139
+    },
+    {
+      "path": "right-after.png",
+      "git_blob": "63fc903dbfb00db14deda7e5440ff97c98cd3205",
+      "sha256": "e7a79a659a59cfad4ded4a82b5534a16aa57148c44dc392d0b6db847c77efee5",
+      "size": 408348
+    },
+    {
+      "path": "top-after.png",
+      "git_blob": "ec566a9b8489ea34c08645bffb0124bbf1740bb4",
+      "sha256": "ccb722bb5c3bcf2278a00b5bbb661d08db646eed55fb4237bb0ca0bb82b06038",
+      "size": 521358
+    },
+    {
+      "path": "visual-check.log",
+      "git_blob": "6646c1ff77278b5b7465ccecaf4b3ba92186ba3f",
+      "sha256": "b02e4f85212bed1858b5a45d1661549258b807f9b8ac0bfe70351849ccd8ec8c",
+      "size": 587
+    }
+  ],
+  "unchanged_public_inputs": [
+    {
+      "commit": "cd7614aec02089bce822742ab7b4ddd95f058ec0",
+      "path": "runs/2026-12-18T08-24Z/repairs/right-gable-batten/front-after.png",
+      "git_blob": "040ff747dcda59ce4f37eeeaebcedd57f46e424d",
+      "sha256": "72299a4f676626d7fe8cec1aefc320cd224a58d1b39331366176a39868c65cb8",
+      "size": 478949
+    },
+    {
+      "commit": "cd7614aec02089bce822742ab7b4ddd95f058ec0",
+      "path": "runs/2026-12-18T08-24Z/repairs/right-gable-batten/right-after.png",
+      "git_blob": "1ced5bc7e33be5cdc562e585b8aecbedf73f0f51",
+      "sha256": "9e9cbf5c30e544b0009be2e0808f7ea4c6173e0e947b208a9719ecbb923e7fe3",
+      "size": 408349
+    },
+    {
+      "commit": "cd7614aec02089bce822742ab7b4ddd95f058ec0",
+      "path": "runs/2026-12-18T08-24Z/repairs/right-gable-batten/top-after.png",
+      "git_blob": "4e07a1dc35468f28a71aa3d819e54d124a252d03",
+      "sha256": "11e1e315f45facdebf4f09aeabb4c7c7d5d4a5b14d142d3b1bd7601a047b645c",
+      "size": 521356
+    },
+    {
+      "commit": "8c1c737deaad606e14ba35f006f379c14670dd90",
+      "path": "runs/2026-12-18T08-24Z/reviews/round-01/collision/Barguna-Collision.glb",
+      "git_blob": "64c1b69cd2c05910cdb58bdd86f7321caf554b0f",
+      "sha256": "7e3860b37ea3a3dd067473600431641d2a754bac4917bc700cb999a5269764f8",
+      "size": 13440
+    }
+  ],
+  "checks": {
+    "preserved_glb_owners": 19,
+    "original_bin_bytes": 91764,
+    "added_bin_bytes": 420,
+    "preserved_blender_objects": 22,
+    "added_quads": 3,
+    "added_vertices": 12,
+    "added_triangles": 6,
+    "visual_centers_per_arm": 27,
+    "candidate_visual_omissions": 27,
+    "adjacent_per_arm": 54,
+    "handle_per_arm": 3,
+    "proxy_rays_per_arm": 84,
+    "max_child_pose_error": 0,
+    "child_physics_nodes": 0,
+    "front_rgb_gt8_pixels": 609,
+    "right_rgba_changes": 0,
+    "top_rgba_changes": 1,
+    "review": "scoped source/visual evidence PASS; full round1 remains Needs work"
+  }
+}

@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+POSE 0.0 pivot=(1.275, 0.993, 0.024) visual_proxy_match=true child_match=true
+POSE -45.0 pivot=(1.275, 0.993, 0.024) visual_proxy_match=true child_match=true
+POSE -90.0 pivot=(1.275, 0.993, 0.024) visual_proxy_match=true child_match=true
+PASS candidate poses=3 center_visual=27 visual_omissions=27 adjacent=54 handle=3 proxy_rays=84 max_child_pose_error=0.0 max_visual_ray_error=0.00000013023873 detached_reset=1 child_collision_nodes=0
