@@ -1,0 +1,30 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PAIR 0 -5.3 -3.642 roof=3.19683122634888 rail_low=none rail_high=none
+PAIR 0 -4.0 -3.642 roof=3.18215417861938 rail_low=none rail_high=none
+PAIR 0 -3.0 -3.642 roof=3.20918226242065 rail_low=none rail_high=none
+PAIR 0 -2.0 -3.642 roof=3.1810314655304 rail_low=none rail_high=none
+PAIR 0 -0.65 -3.642 roof=3.20805978775024 rail_low=none rail_high=none
+PAIR 0 1.0 -3.642 roof=3.1925482749939 rail_low=none rail_high=none
+PAIR 0 2.0 -3.642 roof=3.20805025100708 rail_low=none rail_high=none
+PAIR 0 3.0 -3.642 roof=3.18103122711182 rail_low=none rail_high=none
+PAIR 0 4.0 -3.642 roof=3.21053171157837 rail_low=none rail_high=none
+PAIR 1 4.362 -2.3 roof=3.1892409324646 rail_low=none rail_high=none
+PAIR 1 4.362 -1.0 roof=3.16720771789551 rail_low=none rail_high=none
+PAIR 1 4.362 0.0 roof=3.18525719642639 rail_low=none rail_high=none
+PAIR 1 4.362 1.14 roof=3.18795323371887 rail_low=none rail_high=none
+PAIR 1 4.362 2.0 roof=3.16386842727661 rail_low=none rail_high=none
+PAIR 1 4.362 3.0 roof=3.188796043396 rail_low=none rail_high=none
+PAIR 1 4.362 4.0 roof=3.16092443466187 rail_low=none rail_high=none
+PAIR 1 4.362 4.4 roof=3.18895673751831 rail_low=none rail_high=none
+PAIR 1 4.362 4.6 roof=3.17175245285034 rail_low=none rail_high=none
+PAIR 2 -4.662 -2.0 roof=2.89873075485229 rail_low=none rail_high=none
+PAIR 2 -4.662 -1.5 roof=2.91755390167236 rail_low=none rail_high=none
+PAIR 2 -4.662 -1.0 roof=2.92077374458313 rail_low=none rail_high=none
+PAIR 2 -4.662 0.0 roof=2.89089107513428 rail_low=none rail_high=none
+PAIR 2 -4.662 0.29 roof=2.89089155197144 rail_low=none rail_high=none
+PAIR 2 -4.662 1.0 roof=2.91897392272949 rail_low=none rail_high=none
+PAIR 2 -4.662 1.5 roof=2.91911268234253 rail_low=none rail_high=none
+PAIR 2 -4.662 2.0 roof=2.89089059829712 rail_low=none rail_high=none
+PAIR 2 -4.662 2.5 roof=2.89603662490845 rail_low=none rail_high=none
+PASS base roof=27 rail_contact=0 omit=0 remote=3 margin_m=0

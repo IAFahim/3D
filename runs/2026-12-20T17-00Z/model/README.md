@@ -62,3 +62,7 @@ Three adjacent tread pairs overlapped by 20 mm, duplicating coplanar external si
 | ![Three black side strips](../arrival-stair-repair/before.png) | ![Corrected side surfaces](../arrival-stair-repair/after.png) |
 
 Native Godot: 54 duplicate side-owner samples → 0; 36 adjacent controls per variant, 2,420 unchanged static support samples across original/corrected and core/furnished scenes. Four exploratory walking runs still stop on the existing mound facing after four step events; no complete stair traversal or accessibility claim. Three independent scoped repair reviews passed. [Exact repair, receipts and replay](../arrival-stair-repair/README.md). Draft, not approved; no structural or whole-building claim.
+
+
+### Court-side roof drip-edge attachment
+Three existing rails moved inward by 20 mm, closing the approximately 16 mm detached gaps and preserving the original geometry, UVs and embedded textures. Godot 4.8 native paired support: 0/27 before, 27/27 after; all 27 omission controls and three remote controls passed. Three independent scoped reviewers passed. [Matched north section, data and source check](../roof-drip-repair/README.md). Draft, not approved; no structural, drainage, whole-building or continuous-length certification.

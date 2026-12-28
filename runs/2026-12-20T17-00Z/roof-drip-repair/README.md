@@ -1,0 +1,10 @@
+# Ullahpara courtyard roof drip-edge attachment repair
+**Draft, not approved** — localized visual attachment only. Input dated branch `aca84655ac4c7edf07e4a90a21801a930b3159d1`.
+ 
+Three existing court-side roof trim rails were detached from their associated corrugated surfaces by approximately 16 mm. Shifted north rail 76 (world Z −20 mm), east rail 130 (X +20 mm) and west rail 184 (X −20 mm), preserving the actual mesh, material, texture, UV and animation data. This yields about 4 mm projected overlap, with no other owner or geometry changes. Original roof heights are unchanged. Blender source independently reopened: 285 protected objects and 3 transform-only changes; four packed images, 20 material node networks, eight actions and binding snapshots preserved. GLB 257 protected nodes, entire JSON except the three intended component fields and embedded BIN payload (465,316 bytes) identical.
+ 
+Native Godot 4.8: 27 roof ray hits each arm with unchanged heights; original rail top/bottom contacts 0/27, corrected 27/27, 27 omitted-owner negatives and 3 remote controls per arm. Minimum vertical margin 3.226 mm at the native sampled positions. An independent dense actual triangle scan at 73 probes per roof edge found 219/219 corrected contacts vs 0/219 original; minima 1.978, 2.083 and 2.826 mm across the three edges. The fixture only uses the six relevant named mesh colliders, not a full-building or gameplay test. It is not a continuous-length check, structural analysis, drainage or weatherproofing certification.
+ 
+[Original isolated north section](before-section.png) · [Corrected isolated north section](after-section.png) — same actual Blender camera, material, renderer, lighting, and sample seed, showing the gap closed. [Base native result](base-contact.log) · [Corrected native result](candidate-contact.log) · [Reopened-source check](reopen.log).
+ 
+Three independent scoped reviewers passed the exact candidate source and GLB. The representative north section demonstrates the gap closure; no whole-building or east/west visual claim. Independent references, full production interaction, LOD/GIF, timed benchmark and approvals remain open. 

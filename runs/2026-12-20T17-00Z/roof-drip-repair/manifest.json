@@ -1,0 +1,79 @@
+{
+  "scope": "roof drip-edge repair, draft only",
+  "base_commit": "aca84655ac4c7edf07e4a90a21801a930b3159d1",
+  "approved_scope": "three localized rail translations, non-structural",
+  "files": [
+    {
+      "path": "model/Ullahpara-Courtyard.blend",
+      "git_blob": "5329af0b01d51646d32ff74a41e1c873fd171866"
+    },
+    {
+      "path": "model/Ullahpara-Courtyard-Exterior.glb",
+      "git_blob": "b90393a83fa9c96d21572a265e017efb8260bac7"
+    },
+    {
+      "path": "model/current-draft.png",
+      "git_blob": "586527331be85bdfda3206a59e2918e9143cd865"
+    },
+    {
+      "path": "roof-drip-repair/before-section.png",
+      "git_blob": "8cbc171ddc66e3dbd66ec39eda522f7acdd510f2"
+    },
+    {
+      "path": "roof-drip-repair/after-section.png",
+      "git_blob": "efa4c7f9ff1bc9ef59c79ab3fd6d7a68c5f0b5f8"
+    },
+    {
+      "path": "roof-drip-repair/base-contact.log",
+      "git_blob": "a07baadef3693997f131126f0dc623c732e6add2"
+    },
+    {
+      "path": "roof-drip-repair/candidate-contact.log",
+      "git_blob": "f3f882db1cd0b202a7f8d567761d6a51f4e0a397"
+    },
+    {
+      "path": "roof-drip-repair/reopen.log",
+      "git_blob": "a480a4110ca5225df4473be0d93c09871a1ee28e"
+    },
+    {
+      "path": "roof-drip-repair/repair.py",
+      "git_blob": "0bd4b5be93ce13fa53d806ec1f6b9fa244d722da"
+    },
+    {
+      "path": "roof-drip-repair/reopen.py",
+      "git_blob": "65eed4da2876ee1bc10138962d4f0d96556f22f4"
+    },
+    {
+      "path": "roof-drip-repair/render-section.py",
+      "git_blob": "1d7378cdbfec42a079da569ab3f9e9af330f9714"
+    },
+    {
+      "path": "roof-drip-repair/render-full.py",
+      "git_blob": "0cfb622c967d736262196a59f8c1980ac0955448"
+    },
+    {
+      "path": "roof-drip-repair/roof-contact.gd",
+      "git_blob": "059fb0f63e75c43e4abf84783ae8d4becc0f20d2"
+    },
+    {
+      "path": "roof-drip-repair/project.godot",
+      "git_blob": "6623d96fcc907ce9af579f86c16e2f113ce390c4"
+    },
+    {
+      "path": "roof-drip-repair/README.md",
+      "git_blob": "c4a0486c832559f7f0376a6c6b0fab205c998c51"
+    }
+  ],
+  "checks": {
+    "native_before_contacts": 0,
+    "native_after_contacts": 27,
+    "native_omission": 27,
+    "native_remote_controls_per_arm": 3,
+    "independent_dense_before": 0,
+    "independent_dense_after": 219,
+    "independent_reviews": "3 scoped PASS",
+    "protected_glb_nodes": 257,
+    "protected_blender_objects": 285,
+    "bin_payload_bytes": 465316
+  }
+}
