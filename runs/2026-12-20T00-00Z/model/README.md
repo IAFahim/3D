@@ -21,3 +21,9 @@ Thirteen material roles use real texels from the repository’s [Imphenzia PixPa
 
 ### Modeled gable board closure
 Each of 60 existing upper/full board tops now follows the true roof underside; the eight intentional ventilation gaps remain open. Native 180/180 original slit openings → intended board hits, all omission and lower controls passed. All five earlier switchback logs are exact. Matched east/west actual renders close the visually repeated wedges while retaining the vents. Three independent scoped reviewers passed. [Matched views, exact source and native proof](../gable-closure-repair/README.md). [Current overview](../render/current-draft.png). Draft, not approved; no weatherproofing, structural, ventilation-engineering or whole-model claim.
+
+## Native veranda-to-both-rooms entry and return
+
+[Exact five-arm fixture, native logs and scoped checks](native-room/README.md). On the unchanged actual GLB, the existing sampled movement controller traverses the entry and internal sleeping-room partition at the permitted static 100° door pose: 1,632 native movements and 1,633 support observations, maximum floor-ray gap 1.823 mm, nominal 16.31 m round trip. The closed 0° leaf and guide 45° leaf block the tested direct route; omitted main deck loses center support and the solid partition blocks its tested shortcut. No model or source change, no additional render, no repeat of the earlier ramp test, no continuous door animation or production controller, no general 45° blockage or whole-building approval.
+
+Three independent scoped reviews passed.

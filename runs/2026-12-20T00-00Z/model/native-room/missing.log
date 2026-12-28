@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+POSE missing angle=100.0 pivot=(3.7, 1.48, -0.243) mesh=D00 Entry leaf · guide 45deg
+PASS missing missing center ray=false floor=true pos=(4.575, 2.33532, -0.010018) moves=147 prior_support=147 visited=["N_B002"]
