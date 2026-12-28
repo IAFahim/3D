@@ -1,0 +1,5 @@
+old right near-black patch 6209
+original corrected same old black-mask nearblack 0 full right ROI nearblack 0 mean masked RGB [148.25817361894025, 138.12723465936543, 127.93461104847802]
+candidate corrected same old black-mask nearblack 0 full right ROI nearblack 0 mean masked RGB [148.274762441617, 138.14752778225156, 127.94250281848929]
+old-seam pixels 4790 visible corrected original black seam 3479 and bright candidate 3479 bounds (158, 134, 293, 209)
+PASS exact corrected camera pair; no model edits

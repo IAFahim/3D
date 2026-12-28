@@ -1,0 +1,3 @@
+old black patch 6209 near-black pixels all inside actual 131 garden deck; corrected full-frame near-plane inside count 0
+old seam pixels 4790 predicted newly occluded by garden deck 1275 remaining 3515
+corrected Blender camera (np.float64(8.909935299685216), np.float64(-9.556951831623808), np.float64(2.456621134660274)) same view direction and scale

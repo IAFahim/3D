@@ -1,0 +1,36 @@
+{
+  "scope": "camera-only diagnostic on existing reviewed notch; no geometry changes",
+  "base_commit": "b42a58cef5ee863eef6e0e14350d1060069e3341",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2437,
+      "sha256": "a82a0908fcd64c5575e4969c149052e8839c87e18265ca8050168f319c8cca50",
+      "git_blob": "b71eff23454151b3bcab97f2d24c80428e8c4330"
+    },
+    {
+      "path": "candidate-corrected.png",
+      "bytes": 364212,
+      "sha256": "4af73d41166d27a9c06f1bb803f79d91965450551d38bd26035b281a3e179533",
+      "git_blob": "769afb5ec9de0a95e7a44855236e23abeb432b97"
+    },
+    {
+      "path": "near-plane.log",
+      "bytes": 352,
+      "sha256": "9c857c6c3a7bc25815a2d137c3d7666179ff71bf8f0f4134974fbaa0e0315c5c",
+      "git_blob": "dcae3afaac2a556b0eb2d0ba4d595b2bff422fbc"
+    },
+    {
+      "path": "original-corrected.png",
+      "bytes": 362125,
+      "sha256": "782d9e4a9a501b84442e251bee159a50d1e5abc2740fdb16c10c9d96d251feac",
+      "git_blob": "edb6e2ccd64b17336a62ab21080d2cd65ee90913"
+    },
+    {
+      "path": "visual-check.log",
+      "bytes": 508,
+      "sha256": "113d04a786c794412d6a74c1ac3c07f184852f92db811d81e3fd8ee3187f89fb",
+      "git_blob": "9fb9a319cd2f48e2b20e7678b75faed4fc666b68"
+    }
+  ]
+}
