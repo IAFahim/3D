@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 18267,
-      "sha256": "74e190b5feac9c4784b39073ab0d7be25bc71394f378a7656c853d50af910423",
-      "git_blob": "64ff73c711f4ae8dd06681d5c2623a8f29583022"
+      "bytes": 19007,
+      "sha256": "3b9ad294999d2bacc3431594125c5dff61d5aafdfe2dc1538366bbb2ccbd25ba",
+      "git_blob": "145353fb2b2f6f52a75e35d65a4b86a263c5abc0"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -18,14 +18,14 @@
       "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
     },
     "model/Chars-Exterior.glb": {
-      "bytes": 1088408,
-      "sha256": "c42b03e4d6f0ca34f517c98ac3ca504675fb26dfab5bd21af3fbf9c87bda5a18",
-      "git_blob": "7e33e73adbee2c398a94134b9841d38fe34d3d13"
+      "bytes": 1090108,
+      "sha256": "50a88d15c3e057a83a2c70af68515edd877d8f9545cd46a8c5b5a47a3c26b541",
+      "git_blob": "787d97ef508a7b988a88508239814e1b733416b3"
     },
     "model/Chars-Gallery-Shelter.blend": {
-      "bytes": 312633,
-      "sha256": "00b5876527431984e15427b58a855570a89658fa718a1f48480ce8a91619eeb8",
-      "git_blob": "c0cfe6644bdcd929227f90ee5d98ab136b8cc27f"
+      "bytes": 315027,
+      "sha256": "d582beec826be2896d8d8d437570b67ee00d01f2aedd8f960862a6534198b794",
+      "git_blob": "7112e4a6277ede585bfcf93be3b95a607cb987f1"
     },
     "interior/Chars-Optional-Classroom.glb": {
       "bytes": 137764,
@@ -391,6 +391,126 @@
       "bytes": 284385,
       "sha256": "be04560a7bc83734ed63908a0fc86d02e55809c58d886e29160b63a2993fb777",
       "git_blob": "3878dea453926ddddf034bd841b71737a50924e6"
+    },
+    "south-gutter-repair/room2-core-closed.log": {
+      "bytes": 154,
+      "sha256": "e5b08293fa05278f7b7a5ab203e66521648498df524cc2033009c2caaa73bb8e",
+      "git_blob": "476d15c7676094abba2b490408224dc69fa80cf7"
+    },
+    "south-gutter-repair/room2-kit-closed.log": {
+      "bytes": 153,
+      "sha256": "029bfc872fe033a1224f4570ddca4ba660f616569f12306fc2bb1d44b036019d",
+      "git_blob": "e4549bd79c99f2d19c9f00ebb17a38e21d909c0f"
+    },
+    "south-gutter-repair/repair-source.py": {
+      "bytes": 2369,
+      "sha256": "191090d6e28be24bdb91d4c572b5b0ffcf037cdda7a91d84bbc2df71f3635fb5",
+      "git_blob": "db2fea314eb0a71e5e56dd2d10b9e411f7e8799a"
+    },
+    "south-gutter-repair/README.md": {
+      "bytes": 5075,
+      "sha256": "d62cf950d1d5c475e57902d9c1067026f083ca5580c8df85f194571edb81f30c",
+      "git_blob": "c9eed010fb65a16d25bfdbfb3cfc4282190cd8b8"
+    },
+    "south-gutter-repair/original-isolated.png": {
+      "bytes": 210261,
+      "sha256": "d4b514b268bf96a33fe3405b3fa2211418f3a1e6d31a32871643206865a9bc0c",
+      "git_blob": "fa1e7d9d3428c6b7f0215b88949426f7089d6259"
+    },
+    "south-gutter-repair/north-candidate.log": {
+      "bytes": 407,
+      "sha256": "7745500dcba2472285fc09f7975b430884f89876dc7040439b25546ad16f2c2e",
+      "git_blob": "0ae1f2044bc6813848a569012072e02e0349215d"
+    },
+    "south-gutter-repair/room2-core-open.log": {
+      "bytes": 302,
+      "sha256": "8fd6a35544ad693c83efe3666b7da3432e317a7c89daa2c0003bd568ed1fa599",
+      "git_blob": "5147f87d67e510d157d1d4a93f06712df0c52238"
+    },
+    "south-gutter-repair/render.py": {
+      "bytes": 1405,
+      "sha256": "aff703a1d904b83bc63f3d800dc4b2b8ec8ef2a4c9f461c8b228b432375e0393",
+      "git_blob": "f5ac2f916a5a692adeb30fb176771a3fda8ece71"
+    },
+    "south-gutter-repair/south-gutter-contact.gd": {
+      "bytes": 4256,
+      "sha256": "7b582eedc9e081bbb93e69e11f1f11de00bcc1a59f900619db518703b7cab325",
+      "git_blob": "e3b8d6e42fec3866e83a9ec770f6cc3ae077210c"
+    },
+    "south-gutter-repair/reopen.py": {
+      "bytes": 1722,
+      "sha256": "c90a18b1944a3f10ff563761db55d1aa695825e1357789832947750fcfbcd751",
+      "git_blob": "4e2f9f32b2b35018e0053e7cda1cb6d6f6ce580a"
+    },
+    "south-gutter-repair/contact-review.png": {
+      "bytes": 580596,
+      "sha256": "f90a475b9c43fed30ab2e5f209dfe3ff963f47f9e8b1a8b4a02325ce7352180c",
+      "git_blob": "902dcc6a1f58c5c2c0ba38ebecceb2392891c1d0"
+    },
+    "south-gutter-repair/original-fingerprint.json.gz": {
+      "bytes": 50788,
+      "sha256": "be20caf2d055f3f5bc5ca07bb0960e7bc5166009a1fb8b0392987596bcb51adc",
+      "git_blob": "15f86f39d85b97677b8d8824d388fe9c96425d5d"
+    },
+    "south-gutter-repair/chalkboard-716-regression.gd": {
+      "bytes": 4762,
+      "sha256": "501458abe548730c5dfd0b9309fc531f54b9aac135b083ca268c097d12e3a0b4",
+      "git_blob": "4cb4d45223e55e6ac8b000ea53ae675881286759"
+    },
+    "south-gutter-repair/project.godot": {
+      "bytes": 185,
+      "sha256": "b3c34bcb5fd4f98b4a92ea3018a8f960908643b86a5a0cc18289d6d94aace1fb",
+      "git_blob": "add70e2f9dd68774999d6286fd4b3c27d988e22e"
+    },
+    "south-gutter-repair/candidate-green.log": {
+      "bytes": 231,
+      "sha256": "9c954c3a403b9a1eb0352dc9ac6e51d18b08fb0df573e5568a132bba8b5e027f",
+      "git_blob": "a7e72feb149001d1b88ce16903be1f80442b2064"
+    },
+    "south-gutter-repair/north-original.log": {
+      "bytes": 406,
+      "sha256": "d1517a4ab964d2971fda537aa808ee525dc634378ec5aff74c7af36f3b447513",
+      "git_blob": "939935ab72c324ffcc64affe794797b937a6cd84"
+    },
+    "south-gutter-repair/candidate-isolated.png": {
+      "bytes": 213827,
+      "sha256": "1c33672b63116ff302c2d21baf17d632752f6de362985cab8f3aa4ab8f2599e3",
+      "git_blob": "741e9b7cff73c6e3f5596e083c9fb107e450dbf4"
+    },
+    "south-gutter-repair/north-ties-regression.gd": {
+      "bytes": 4284,
+      "sha256": "9462da625287989f586091141ced915d71ffb875bb8f77532d4abef5a14ea97b",
+      "git_blob": "8422252de8b2e01c8a8dc5a3d52982f2e0113a5e"
+    },
+    "south-gutter-repair/candidate-fingerprint.json.gz": {
+      "bytes": 50929,
+      "sha256": "f4c6dd390d8ac98dfc3c8afd0d165f5b746cc0942285e7fcfd2acd4104009195",
+      "git_blob": "f8cae07bbd1d43229989856dba28433b8336f06f"
+    },
+    "south-gutter-repair/stock-red.log": {
+      "bytes": 205,
+      "sha256": "4ce44aee23b84d7b86fc78318db0f7c6173fc01d7d23066fc8997cb178f20178",
+      "git_blob": "d61637fd58f050ac4c06ece4fb08a7ad8b115187"
+    },
+    "south-gutter-repair/original-full.png": {
+      "bytes": 313132,
+      "sha256": "9719eb9f4503ed9ebd94ff60d400b5bf8450e1f3e9b2ac2c0f9722f2a6351910",
+      "git_blob": "aa9eec44b229db337d6b4e17a2e6bf41d074b68d"
+    },
+    "south-gutter-repair/room2-kit-open.log": {
+      "bytes": 300,
+      "sha256": "4f738a1ae3328e1e4e0ad2aa17ee59d13f1034fb891583a2b6b71406f4ea0717",
+      "git_blob": "dcacb797434cb98e44602e50e496bc5d9927329c"
+    },
+    "south-gutter-repair/candidate-full.png": {
+      "bytes": 314196,
+      "sha256": "c808ec2cce3cb285fc45b3f43e0b2e8b98652c1dd2a40befb5960acc04986bf7",
+      "git_blob": "a69b2ed52bb0d5862c66830fcbc62a3367be780e"
+    },
+    "south-gutter-repair/graft.py": {
+      "bytes": 3281,
+      "sha256": "00144d73469cddb3f689d4ba26dc6cfd47b7b7a40c626b7dec6580cfca4e3951",
+      "git_blob": "7603e428eade4ffe904dc52d0e4bf418306217e0"
     }
   },
   "typology": [
@@ -905,5 +1025,26 @@
     "independent_scoped_reviews_passed": 3,
     "proof": "downpipe-ties/README.md",
     "limits": "Visual attachment only, no structural or hydraulic approval."
+  },
+  "south_gutter_visual_attachment": {
+    "status": "Scoped PASS; draft not approved",
+    "parent_draft": "a4e9c657f006e622ab45ae6ecb6574ad9a51de66",
+    "original_gap_mm": 80.499928,
+    "native_required_contacts_before": 0,
+    "native_required_contacts_after": 18,
+    "native_contact_embed_mm": 6.00004196167,
+    "north_controls_per_arm": 9,
+    "south_original_controls_per_arm": 9,
+    "omissions_per_arm": 18,
+    "original_glb_owners_preserved": 715,
+    "original_source_object_records_preserved": 797,
+    "added_meshes": 1,
+    "added_triangles": 12,
+    "optional_classroom_unchanged": true,
+    "north_masks_exact": true,
+    "room2_native_regression": "exact prior core and kit open/closed outputs",
+    "independent_scoped_reviews_passed": 3,
+    "proof": "south-gutter-repair/README.md",
+    "limits": "Modeled visual attachment only; not hydraulic, structural, continuous-route, Unity or whole-building approval."
   }
 }

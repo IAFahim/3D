@@ -103,3 +103,7 @@ The north downpipe already contacted its gutter at the top, but had unsupported 
 | ![](downpipe-ties/lower-before.png) | ![](downpipe-ties/lower-after.png) |
 
 Native Godot: 0→54 tie-end first hits; 54 omitted-attachment controls per arm; unchanged 775 fixed-position capsule overlap samples per floor/arm (3,100 total); north roof-gutter and south gap regression checks unchanged. Candidate reruns both exact earlier Room 2 native routes and closed-door controls without differences. Three independent scoped reviews passed. [Actual lower and upper detail, native proof and replay](downpipe-ties/README.md). Draft, not approved. This is modeled visual attachment only, not functional drainage, physical clamp engineering, structural or whole-building approval.
+
+## South gutter visual attachment
+
+The south modeled gap of 80.50 mm is now bridged by one rooflight-material connector, with approximately 6.00 mm contact overlap per end. Actual native strict contact test 0/18 to 18/18, nine north and nine original south surface samples and 18 omission controls per arm. All 715 previous GLB owners and 797 recorded Blender object fields preserved; optional classroom unchanged. Earlier north ties, both standing masks, and Room 2 open/closed routes retain exact native evidence. Three independent scoped reviews passed. [Matched original/corrected detail and native replay](south-gutter-repair/README.md). Draft not approved; visual attachment only, no drainage, structural or whole-building approval.
