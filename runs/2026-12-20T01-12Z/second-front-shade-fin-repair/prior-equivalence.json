@@ -1,0 +1,103 @@
+{
+  "stock": "370e566458bde39474d7698cf5d21f27fa8ab92a50c2f4b78d77afcb7447a3fa",
+  "candidate": "f14a97bd3c1407188b3a8a6176ae8b0c4379a32a9f99eca734a35a3f84313069",
+  "tests": [
+    {
+      "test": "deck-route-core.log",
+      "stock_sha256": "3546b55a8dfa8ad80beaee17ad3b0bf3997a8a9f93a049e38e50755ba45194fc",
+      "candidate_sha256": "3546b55a8dfa8ad80beaee17ad3b0bf3997a8a9f93a049e38e50755ba45194fc",
+      "byte_identical": true
+    },
+    {
+      "test": "deck-route-kit.log",
+      "stock_sha256": "4fc6a0a5e39e3fb4dafd221bfb9902f35c8ee72b3d83da224fa64ee3ac26c482",
+      "candidate_sha256": "4fc6a0a5e39e3fb4dafd221bfb9902f35c8ee72b3d83da224fa64ee3ac26c482",
+      "byte_identical": true
+    },
+    {
+      "test": "fin-lower-latest.log",
+      "stock_sha256": "210cb324c475c12e6683a13e68d0e6010d0a4c970295477a74df7264ece2a939",
+      "candidate_sha256": "210cb324c475c12e6683a13e68d0e6010d0a4c970295477a74df7264ece2a939",
+      "byte_identical": true
+    },
+    {
+      "test": "notch.log",
+      "stock_sha256": "e4b47314ac72449371adb84faa9a17407c13fb17b9c969f427d522c6b96e0c03",
+      "candidate_sha256": "e4b47314ac72449371adb84faa9a17407c13fb17b9c969f427d522c6b96e0c03",
+      "byte_identical": true
+    },
+    {
+      "test": "recess-route-core.log",
+      "stock_sha256": "bc2f8043fc584fe49bfcdddffe1cc8e960be7a81c710d64ba991355c6b830b0f",
+      "candidate_sha256": "bc2f8043fc584fe49bfcdddffe1cc8e960be7a81c710d64ba991355c6b830b0f",
+      "byte_identical": true
+    },
+    {
+      "test": "recess-route-kit.log",
+      "stock_sha256": "d2b2ca64b25bb5e3cb3adc6d04032fed9de4b4144e0c7ce47bd0668e9ba150b1",
+      "candidate_sha256": "d2b2ca64b25bb5e3cb3adc6d04032fed9de4b4144e0c7ce47bd0668e9ba150b1",
+      "byte_identical": true
+    },
+    {
+      "test": "recess.log",
+      "stock_sha256": "35e4977b19be472d687af17384d047cd1875ae962cc3e6433964a0280fccdf91",
+      "candidate_sha256": "35e4977b19be472d687af17384d047cd1875ae962cc3e6433964a0280fccdf91",
+      "byte_identical": true
+    },
+    {
+      "test": "return-flat.log",
+      "stock_sha256": "3c1d7fb55dc723c6d5f1362131318326438e5cebd79c34632d35d0de85f1dd63",
+      "candidate_sha256": "3c1d7fb55dc723c6d5f1362131318326438e5cebd79c34632d35d0de85f1dd63",
+      "byte_identical": true
+    },
+    {
+      "test": "return-full.log",
+      "stock_sha256": "72e37881c4f8d61713055c08b4eb748dea1d217ef5784dfc0ec0dbdb5031a989",
+      "candidate_sha256": "72e37881c4f8d61713055c08b4eb748dea1d217ef5784dfc0ec0dbdb5031a989",
+      "byte_identical": true
+    },
+    {
+      "test": "return-missing.log",
+      "stock_sha256": "8cf477a138206e94cc1cd4103db1975f8a3b746fda331545a0ec79156550e891",
+      "candidate_sha256": "8cf477a138206e94cc1cd4103db1975f8a3b746fda331545a0ec79156550e891",
+      "byte_identical": true
+    },
+    {
+      "test": "roof-front-core.log",
+      "stock_sha256": "34111413e7a45d2be7d0601d65f5ad299f479d2137f11674b907bde1761fbfe1",
+      "candidate_sha256": "34111413e7a45d2be7d0601d65f5ad299f479d2137f11674b907bde1761fbfe1",
+      "byte_identical": true
+    },
+    {
+      "test": "roof-front-kit.log",
+      "stock_sha256": "90f6dee74e310c7877e2d1021748129c23ac1bf4a5bd044420eef59e5e1592aa",
+      "candidate_sha256": "90f6dee74e310c7877e2d1021748129c23ac1bf4a5bd044420eef59e5e1592aa",
+      "byte_identical": true
+    },
+    {
+      "test": "roof-front-missing.log",
+      "stock_sha256": "7f67c311b17040b0ced132927992067429c3320fd523e0900b990df1e07d2139",
+      "candidate_sha256": "7f67c311b17040b0ced132927992067429c3320fd523e0900b990df1e07d2139",
+      "byte_identical": true
+    },
+    {
+      "test": "roof-rear-core.log",
+      "stock_sha256": "6dda95c59279caff43d5e80b9e70d62a0847b7e2e771bd4805ed58f2cf28791c",
+      "candidate_sha256": "6dda95c59279caff43d5e80b9e70d62a0847b7e2e771bd4805ed58f2cf28791c",
+      "byte_identical": true
+    },
+    {
+      "test": "roof-rear-kit.log",
+      "stock_sha256": "78525e3d276fb4e4ec8701446557bf897226856bb02a432fe88df902e9e1ac82",
+      "candidate_sha256": "78525e3d276fb4e4ec8701446557bf897226856bb02a432fe88df902e9e1ac82",
+      "byte_identical": true
+    },
+    {
+      "test": "roof-rear-missing.log",
+      "stock_sha256": "998e23d908f8f8ef363ac2bb6d364c206ea86052aafd1ef6efaf3a62a3c9982f",
+      "candidate_sha256": "998e23d908f8f8ef363ac2bb6d364c206ea86052aafd1ef6efaf3a62a3c9982f",
+      "byte_identical": true
+    }
+  ],
+  "old_fixture_note": "The original pre-recess lower fixture fails on the current stock because the recess is already corrected. Replayed the later published exact post-recess fixture instead, in both arms."
+}
