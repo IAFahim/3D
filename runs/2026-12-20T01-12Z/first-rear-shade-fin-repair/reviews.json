@@ -1,0 +1,24 @@
+{
+  "scope": "first rear lower fin attachment only; draft not approved",
+  "candidate_glb_sha256": "d84edaa85c4ed403939fa9b38f2e15347ffce060b3e2eb4d26aea40cdc75a8dc",
+  "candidate_blend_sha256": "3801c8d9545ff517b49a44c035c6a8b805b8efb24a51963b16d654ede2b426c3",
+  "reviewers": [
+    {
+      "reviewer": 1,
+      "verdict": "PASS",
+      "checks": "All eight renders, exact owner source fingerprints and selected triangles, clean actual native red/green and all 17 regression logs, exact rights and scope."
+    },
+    {
+      "reviewer": 2,
+      "verdict": "PASS",
+      "checks": "All eight renders, separate Blender reopening/export and separate actual clean Godot import and four native runs; 17 exact historical logs, source and rights."
+    },
+    {
+      "reviewer": 3,
+      "verdict": "PASS",
+      "checks": "All eight renders, separate Blender reopening/export and clean native strict rerun; 17 logs, authored source/triangle and packed maps; scope and rights."
+    }
+  ],
+  "whole_building_approval": "HOLD",
+  "timed_benchmark": "not qualified"
+}

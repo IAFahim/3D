@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CONTACTS mode=original planes=54 fin_ends=54 contacts=0 omission=108 maxerr=0.00000015258789
+MASK core count=2405 blocked=1227 sha=00c70dc0f467bf52879f736cf3922119dea0434c07a798634b5458ef77b0ba15
+MASK kit count=2405 blocked=1227 sha=00c70dc0f467bf52879f736cf3922119dea0434c07a798634b5458ef77b0ba15
+FAIL required contact 0/27

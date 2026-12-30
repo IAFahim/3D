@@ -1,0 +1,109 @@
+{
+  "previous_commit": "3488186f6f62630c83c7c560bb0d0d06ff9d90b9",
+  "native_exit_each_arm": 0,
+  "positive_prior_moves_per_arm": 4389,
+  "cases": [
+    {
+      "case": "deck-route-core.log",
+      "sha256": "3546b55a8dfa8ad80beaee17ad3b0bf3997a8a9f93a049e38e50755ba45194fc",
+      "size": 255,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "deck-route-kit.log",
+      "sha256": "4fc6a0a5e39e3fb4dafd221bfb9902f35c8ee72b3d83da224fa64ee3ac26c482",
+      "size": 254,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "fin-lower-latest.log",
+      "sha256": "210cb324c475c12e6683a13e68d0e6010d0a4c970295477a74df7264ece2a939",
+      "size": 382,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "fin-upper-prior.log",
+      "sha256": "df2a1dd42569fd48349eef56a0290110ee54913f77fb199360a9606cbf9310d3",
+      "size": 400,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "notch.log",
+      "sha256": "e4b47314ac72449371adb84faa9a17407c13fb17b9c969f427d522c6b96e0c03",
+      "size": 172,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "recess-route-core.log",
+      "sha256": "bc2f8043fc584fe49bfcdddffe1cc8e960be7a81c710d64ba991355c6b830b0f",
+      "size": 243,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "recess-route-kit.log",
+      "sha256": "d2b2ca64b25bb5e3cb3adc6d04032fed9de4b4144e0c7ce47bd0668e9ba150b1",
+      "size": 242,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "recess.log",
+      "sha256": "35e4977b19be472d687af17384d047cd1875ae962cc3e6433964a0280fccdf91",
+      "size": 193,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "return-flat.log",
+      "sha256": "3c1d7fb55dc723c6d5f1362131318326438e5cebd79c34632d35d0de85f1dd63",
+      "size": 257,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "return-full.log",
+      "sha256": "72e37881c4f8d61713055c08b4eb748dea1d217ef5784dfc0ec0dbdb5031a989",
+      "size": 1177,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "return-missing.log",
+      "sha256": "8cf477a138206e94cc1cd4103db1975f8a3b746fda331545a0ec79156550e891",
+      "size": 342,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "roof-front-core.log",
+      "sha256": "34111413e7a45d2be7d0601d65f5ad299f479d2137f11674b907bde1761fbfe1",
+      "size": 223,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "roof-front-kit.log",
+      "sha256": "90f6dee74e310c7877e2d1021748129c23ac1bf4a5bd044420eef59e5e1592aa",
+      "size": 222,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "roof-front-missing.log",
+      "sha256": "7f67c311b17040b0ced132927992067429c3320fd523e0900b990df1e07d2139",
+      "size": 187,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "roof-rear-core.log",
+      "sha256": "6dda95c59279caff43d5e80b9e70d62a0847b7e2e771bd4805ed58f2cf28791c",
+      "size": 221,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "roof-rear-kit.log",
+      "sha256": "78525e3d276fb4e4ec8701446557bf897226856bb02a432fe88df902e9e1ac82",
+      "size": 220,
+      "original_candidate_historical_equal": true
+    },
+    {
+      "case": "roof-rear-missing.log",
+      "sha256": "998e23d908f8f8ef363ac2bb6d364c206ea86052aafd1ef6efaf3a62a3c9982f",
+      "size": 186,
+      "original_candidate_historical_equal": true
+    }
+  ]
+}
