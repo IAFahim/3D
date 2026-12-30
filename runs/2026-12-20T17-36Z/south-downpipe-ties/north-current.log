@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS contact arm=current original_surfaces=54 clear_gap_samples=27 tie_ends=54 absence_controls=54 max_error=0.00000020980835
+MASK floor=0 count=775 blocked=260 sha=c926697e4e72a57301dc8cfd64599a560e25e5449be64d992adb7c4c7cd3a1a3
+MASK floor=1 count=775 blocked=375 sha=df6fd970dad275e9c0b41c6173302baf7feb9766d6e37068bf40e1af7cbf04be

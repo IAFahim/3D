@@ -107,3 +107,8 @@ Native Godot: 0→54 tie-end first hits; 54 omitted-attachment controls per arm;
 ## South gutter visual attachment
 
 The south modeled gap of 80.50 mm is now bridged by one rooflight-material connector, with approximately 6.00 mm contact overlap per end. Actual native strict contact test 0/18 to 18/18, nine north and nine original south surface samples and 18 omission controls per arm. All 715 previous GLB owners and 797 recorded Blender object fields preserved; optional classroom unchanged. Earlier north ties, both standing masks, and Room 2 open/closed routes retain exact native evidence. Three independent scoped reviews passed. [Matched original/corrected detail and native replay](south-gutter-repair/README.md). Draft not approved; visual attachment only, no drainage, structural or whole-building approval.
+
+
+## December 30 south downpipe localized visual attachment
+
+Three short rooflight-material ties connect the south pipe to its lower pier and upper column. Actual Godot 4.8 required contact **0/54 → 54/54**, 54 omission controls per arm; approximately 5 mm overlap, both south and north standing masks (3,100 positions), earlier gutter/tie checks and exact Room 2 controls retained. All 716 original GLB owners and 798 editable-source records preserved; three independent **scoped** reviews passed on the exact revision. [Matched detail and native proof](south-downpipe-ties/README.md), [actual comparison](south-downpipe-ties/matched-details.png). Draft, not approved; no structural, hydraulic, performance or whole-building claim.

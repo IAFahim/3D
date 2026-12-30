@@ -8,9 +8,9 @@
   "game_asset_only": true,
   "public_files": {
     "README.md": {
-      "bytes": 19007,
-      "sha256": "3b9ad294999d2bacc3431594125c5dff61d5aafdfe2dc1538366bbb2ccbd25ba",
-      "git_blob": "145353fb2b2f6f52a75e35d65a4b86a263c5abc0"
+      "bytes": 19742,
+      "sha256": "22b11130c01a462bfc4217e003b525715ac2ff2e918876d89950a00ec9dc4b4d",
+      "git_blob": "67e7ab6cfcd6dfafc41caed3b7d43f02c26d63af"
     },
     "Chars-Preview.jpg": {
       "bytes": 166924,
@@ -18,14 +18,14 @@
       "git_blob": "e6fd3fac5f406a1042bf99d36d066eb90eb9d826"
     },
     "model/Chars-Exterior.glb": {
-      "bytes": 1090108,
-      "sha256": "50a88d15c3e057a83a2c70af68515edd877d8f9545cd46a8c5b5a47a3c26b541",
-      "git_blob": "787d97ef508a7b988a88508239814e1b733416b3"
+      "bytes": 1094812,
+      "sha256": "9fb167bb972ac7c0119ff57502e0400777067316458ef30b9d46bedee4ac92ee",
+      "git_blob": "a34ab15475b3da9739e761015b34991ddb0fe50d"
     },
     "model/Chars-Gallery-Shelter.blend": {
-      "bytes": 315027,
-      "sha256": "d582beec826be2896d8d8d437570b67ee00d01f2aedd8f960862a6534198b794",
-      "git_blob": "7112e4a6277ede585bfcf93be3b95a607cb987f1"
+      "bytes": 315583,
+      "sha256": "b44cfa96791f1ab614b417896bf43dd1a347e0f2b77d6c5d22937b6c04f697ed",
+      "git_blob": "72818964cd6888b51432d07e578dd206d87d74c6"
     },
     "interior/Chars-Optional-Classroom.glb": {
       "bytes": 137764,
@@ -511,6 +511,166 @@
       "bytes": 3281,
       "sha256": "00144d73469cddb3f689d4ba26dc6cfd47b7b7a40c626b7dec6580cfca4e3951",
       "git_blob": "7603e428eade4ffe904dc52d0e4bf418306217e0"
+    },
+    "south-downpipe-ties/README.md": {
+      "bytes": 5038,
+      "sha256": "01cb653c092583f0ff63bddf9c53f40196e8c2a966545b8fa09d37ab21ca8402",
+      "git_blob": "e979ccdc39b9fefb92cbfc43d7eb32130f400261"
+    },
+    "south-downpipe-ties/audit.gd": {
+      "bytes": 2274,
+      "sha256": "ff9be3a626b61f3437190486cadff493d27e140f1ad007320bdae14c3af6d407",
+      "git_blob": "b11f9ac4401e903f22ffb19fedecd5fd7a6be0c3"
+    },
+    "south-downpipe-ties/audit.log": {
+      "bytes": 4224,
+      "sha256": "737e32442fd8371bfea19fd7bcbcf43c5696ebfba7277e23d49b20c80f5fc153",
+      "git_blob": "18f17f8a77806972e6655a23bc8a53fcf00c98c6"
+    },
+    "south-downpipe-ties/audit.py": {
+      "bytes": 582,
+      "sha256": "4e34ac8d411ab890000eaf0a0f0df3c4d049a68204e2ed1f7698a30e8862daee",
+      "git_blob": "fb1a46666655ded653ca91acc9b6a8779ae52fb9"
+    },
+    "south-downpipe-ties/candidate-fingerprint.json.gz": {
+      "bytes": 51128,
+      "sha256": "08d0cda3cd1bfd2802e23b608c5299a8aad253fdb8c63db343034cca41dd9c24",
+      "git_blob": "1c83493b8d05ce58d08b77bbcf147ef096bc1219"
+    },
+    "south-downpipe-ties/candidate-green.log": {
+      "bytes": 455,
+      "sha256": "387f5a04ff68bb7aed760facbf446e905590868f28c53b6e2391a3b507c14c3d",
+      "git_blob": "acad6baa1617346ebec522a1331ca0ec8ec588da"
+    },
+    "south-downpipe-ties/candidate-lower.png": {
+      "bytes": 369136,
+      "sha256": "0e44de677f2d8b7b627d9f43800ed92fd5bbfcff634433e7a3337be1d2492c3e",
+      "git_blob": "f0e70063c0c3da5540cd887323317c46e48f0b3c"
+    },
+    "south-downpipe-ties/candidate-upper.png": {
+      "bytes": 440305,
+      "sha256": "3c2fd59f618a2b42bdf346dfe482a14b4be2fc450b621b38322d51e655214a8b",
+      "git_blob": "cc738b6925facb8d8de9f595333972f371fe8098"
+    },
+    "south-downpipe-ties/chalkboard-719-regression.gd": {
+      "bytes": 4762,
+      "sha256": "7c131c1e41b6f20d16c4d62b602f67bfaaffad19611876f5a32c0fb99332d821",
+      "git_blob": "3396c1189a7da6a4abaf339bd5068b8bc3d15bfc"
+    },
+    "south-downpipe-ties/graft.py": {
+      "bytes": 3308,
+      "sha256": "477a18781abc6c0d3c54c8eccb76947d0f64e784a04ae92ef819c7ad2aebabc4",
+      "git_blob": "a52e36c91ee5ae0ea3d1776f64fb2a9e3c91010e"
+    },
+    "south-downpipe-ties/gutter-candidate.log": {
+      "bytes": 231,
+      "sha256": "9c954c3a403b9a1eb0352dc9ac6e51d18b08fb0df573e5568a132bba8b5e027f",
+      "git_blob": "a7e72feb149001d1b88ce16903be1f80442b2064"
+    },
+    "south-downpipe-ties/gutter-current.log": {
+      "bytes": 227,
+      "sha256": "73a7363839fb678a94f2899c31486580ee87061ba44ffb46237372c542702097",
+      "git_blob": "3409c2802a726770d98a2e2736bc6ae07df21cd9"
+    },
+    "south-downpipe-ties/gutter-regression.gd": {
+      "bytes": 4255,
+      "sha256": "277a05eca602e050e399ee7cca9b1fd0cdfce3408f50a65b6ec203719b30d0d5",
+      "git_blob": "13b92833374121cb5c5f684a3409582e38cf8039"
+    },
+    "south-downpipe-ties/matched-details.png": {
+      "bytes": 863070,
+      "sha256": "caae651dbfc8e6ae21d4c4beb5c40428d8a12ffa243186399f3bb2dfea9739d8",
+      "git_blob": "c05fd6715c03c0a9bd454ebbf23fc40ee522101c"
+    },
+    "south-downpipe-ties/north-candidate.log": {
+      "bytes": 407,
+      "sha256": "7745500dcba2472285fc09f7975b430884f89876dc7040439b25546ad16f2c2e",
+      "git_blob": "0ae1f2044bc6813848a569012072e02e0349215d"
+    },
+    "south-downpipe-ties/north-current.log": {
+      "bytes": 405,
+      "sha256": "65d5d1759448ee2967ee12827d55f2f70878295c17484bcbeede8dc3444a3b5a",
+      "git_blob": "42e480a6b169b8382cbc686c8b313ad7617b5c09"
+    },
+    "south-downpipe-ties/north-ties-regression.gd": {
+      "bytes": 4284,
+      "sha256": "a79aef744d4a46efad563bf3a7fe9c91d2bf8e06cb4137b02e69d9bb848083bc",
+      "git_blob": "075f0d45e245d8665c4bff840d99841b95383c75"
+    },
+    "south-downpipe-ties/original-fingerprint.json.gz": {
+      "bytes": 50929,
+      "sha256": "f4c6dd390d8ac98dfc3c8afd0d165f5b746cc0942285e7fcfd2acd4104009195",
+      "git_blob": "f8cae07bbd1d43229989856dba28433b8336f06f"
+    },
+    "south-downpipe-ties/original-lower.png": {
+      "bytes": 369903,
+      "sha256": "8768dc0fc7891432ef2a4488f9d91ba5cba40b03bfc31c1beb4f76a5973490e1",
+      "git_blob": "d3f23f32715681540f5e8f374a26fc94b3e07367"
+    },
+    "south-downpipe-ties/original-upper.png": {
+      "bytes": 439596,
+      "sha256": "763e79b76fccf73b7d0f6496e65a0cec187136e84b49ee302220ba41209bc1d9",
+      "git_blob": "7a0635b3623a3c26e2b009cbbf450efd21012fae"
+    },
+    "south-downpipe-ties/project.godot": {
+      "bytes": 185,
+      "sha256": "b3c34bcb5fd4f98b4a92ea3018a8f960908643b86a5a0cc18289d6d94aace1fb",
+      "git_blob": "add70e2f9dd68774999d6286fd4b3c27d988e22e"
+    },
+    "south-downpipe-ties/render.py": {
+      "bytes": 1238,
+      "sha256": "3488af0415cbe9b0ea6bfa8f07a353688c01b922fe1f1a90daedd422644f045b",
+      "git_blob": "de59c7759de33bdb43ee7cc7a5632e7f83504aee"
+    },
+    "south-downpipe-ties/reopen.py": {
+      "bytes": 1761,
+      "sha256": "e0e116a7a6eaaaafca85d54cdb544d90b53ecf6a6e7f41d3764c3916dcdc217f",
+      "git_blob": "891b106497e61519a2123c63905a311421f56e8e"
+    },
+    "south-downpipe-ties/repair-source.py": {
+      "bytes": 2263,
+      "sha256": "6953add29da649d1ac1d4fc3f789d0a120c0f2332a3d77efabb8df6ba0ba54ae",
+      "git_blob": "014dcbc3e160fbeb1dc71ca3b83fbd7c054ff762"
+    },
+    "south-downpipe-ties/room2-core-closed.log": {
+      "bytes": 154,
+      "sha256": "e5b08293fa05278f7b7a5ab203e66521648498df524cc2033009c2caaa73bb8e",
+      "git_blob": "476d15c7676094abba2b490408224dc69fa80cf7"
+    },
+    "south-downpipe-ties/room2-core-open.log": {
+      "bytes": 302,
+      "sha256": "8fd6a35544ad693c83efe3666b7da3432e317a7c89daa2c0003bd568ed1fa599",
+      "git_blob": "5147f87d67e510d157d1d4a93f06712df0c52238"
+    },
+    "south-downpipe-ties/room2-kit-closed.log": {
+      "bytes": 153,
+      "sha256": "029bfc872fe033a1224f4570ddca4ba660f616569f12306fc2bb1d44b036019d",
+      "git_blob": "e4549bd79c99f2d19c9f00ebb17a38e21d909c0f"
+    },
+    "south-downpipe-ties/room2-kit-open.log": {
+      "bytes": 300,
+      "sha256": "4f738a1ae3328e1e4e0ad2aa17ee59d13f1034fb891583a2b6b71406f4ea0717",
+      "git_blob": "dcacb797434cb98e44602e50e496bc5d9927329c"
+    },
+    "south-downpipe-ties/selected-reopened.glb": {
+      "bytes": 27308,
+      "sha256": "a1c43fb4e60ccd75c25afc9d12c2239b40a404e660e673d92103d92ab2ef09ee",
+      "git_blob": "6c9ac6cab72ae22783766343634a55e374592b74"
+    },
+    "south-downpipe-ties/south-ties.gd": {
+      "bytes": 4693,
+      "sha256": "03c5310facdf2e248f9d094e49f0ff777ed3bb07035fe9ff6e86fcd7f14f34bf",
+      "git_blob": "758abafdf0e24bf147dbc06ca74694c2a028525c"
+    },
+    "south-downpipe-ties/stock-red.log": {
+      "bytes": 432,
+      "sha256": "848cf298c6f5df5bc2664513fe1e6efbee26db8ee5461036c7c20ea4f8a1179f",
+      "git_blob": "9d1db66ff08f2d3383cdb54f7cffda8b0f768331"
+    },
+    "south-downpipe-ties/verified-core-hashes.txt": {
+      "bytes": 1426,
+      "sha256": "f6c050bc84b8cedcc80b20b27de3163cbd647d45fc14295aabe15fb98160ede6",
+      "git_blob": "45e35461622750ca5717d745eddf06532324f28b"
     }
   },
   "typology": [
@@ -1046,5 +1206,20 @@
     "independent_scoped_reviews_passed": 3,
     "proof": "south-gutter-repair/README.md",
     "limits": "Modeled visual attachment only; not hydraulic, structural, continuous-route, Unity or whole-building approval."
+  },
+  "south_downpipe_visual_ties": {
+    "parent": "d12624608f01cd43378f8d0af9433fb201584264",
+    "scope": "visual attachment only; draft not approved",
+    "original_surface_hits": 54,
+    "original_clear_gaps": 27,
+    "stock_required_tie_contacts": 0,
+    "candidate_tie_contacts": 54,
+    "omissions_each": 54,
+    "standing_positions_preserved": 3100,
+    "original_glb_owners_preserved": 716,
+    "original_editable_records_preserved": 798,
+    "new_ties": 3,
+    "reviews": "3/3 scoped PASS, full model HOLD",
+    "proof": "south-downpipe-ties/README.md"
   }
 }

@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CONTACT arm=candidate original_surfaces=54 clear_gap_samples=27 tie_ends=54 omission_controls=54 min_max_embed=0.00499987602234/0.00500011444092
+MASK floor=0 count=775 blocked=392 sha=981b4b541800b22f18b9226bba107b433c7bb9a8814cfe09c67beea37207ac3c
+MASK floor=1 count=775 blocked=398 sha=ab6d683424228e535000ebc2ebd701d70b2123c1a4716092bad17de3a8be4a32
+PASS candidate require-contact
