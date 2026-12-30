@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STANCE mode=omit_piers body=(9.949988, 1.095423, -4.05) horizontal_checks=23 attachment_samples=72
+PASS mode=omit_piers support_checks=50 path_m=0.49999642372131 max_foot=0.00046220302582 horizontal=23 attachment=72 omitted=2

@@ -1,0 +1,86 @@
+{
+  "scope": "sampled native eye-height shelf sightline evidence; unchanged model; draft not approved",
+  "base_commit": "7703e77dee7674867f8c0355631a5bba26d24146",
+  "unchanged_exterior_sha256": "94483fee4b2ad25d0b0aa3c9ca1862970375a956b2d0845563b9a5acea808945",
+  "unchanged_kit_sha256": "2ac96d6be46e65a429aa94ad39d73081d6350e927b99d7c19921b8b6fa0cb36c",
+  "independent_scoped_reviews": [
+    {
+      "reviewer": 1,
+      "verdict": "PASS",
+      "scope": "Own exact source reopen, clean imports and eight matched native runs"
+    },
+    {
+      "reviewer": 2,
+      "verdict": "PASS",
+      "scope": "Independent exact model, source, rights, triangle and retained native log audit"
+    },
+    {
+      "reviewer": 3,
+      "verdict": "PASS",
+      "scope": "Own clean imports and eight matched native runs, triangle and rights audit"
+    }
+  ],
+  "whole_approval": "HOLD",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2ccc39b1a12968cd902434a409ba59142d8bc4c48f8d705d7577cf9e813cfb8d",
+      "git_blob": "a5fa0eee4a2590eaaee643f95c9b8a62c8d5c160",
+      "size": 2116
+    },
+    {
+      "path": "original-core.log",
+      "sha256": "161f237a7774eeea3934cb4f3468b6dd4401e751ad514d46d06690c97bef90d3",
+      "git_blob": "3080e888b9c312ab1bd612af820be949363a6251",
+      "size": 285
+    },
+    {
+      "path": "original-full.log",
+      "sha256": "34f1626e37bf9d613775d205374e8c6aa15da7a4d32d6edd996ad6b3935188d2",
+      "git_blob": "ddffb5c7cc5be6e5d3be9ff142b967878c81199e",
+      "size": 285
+    },
+    {
+      "path": "original-omit_piers.log",
+      "sha256": "d3bf695507dfe91d5a7c7283712cc052e072024cf782e56099302b6bc3f34c46",
+      "git_blob": "98d0f58bcc36af989cd079b25ac509533f93d116",
+      "size": 297
+    },
+    {
+      "path": "original-omit_shelf.log",
+      "sha256": "fc81351db9e9fcf3fc95e844b02169190976d6b12d92f9c529e3bc3d94cb9a47",
+      "git_blob": "3486309c30a45695f8e1002ed8449051f5bf1b87",
+      "size": 297
+    },
+    {
+      "path": "wash-shelf-eye-core.log",
+      "sha256": "2064e50e9b5736050b7e50ddad21fb82dae046731956c7c2de6abacb974fad4e",
+      "git_blob": "88efcc8b57f4ea72a31c763fd0eb4d3a7679f562",
+      "size": 424
+    },
+    {
+      "path": "wash-shelf-eye-full.log",
+      "sha256": "b2e00b2356054b924ff3af145777edabbc2e68afbf19097891bcec379dfc1d0f",
+      "git_blob": "4b4ab8ed2f2325bf0718eee4ffc194ef1760b9d9",
+      "size": 437
+    },
+    {
+      "path": "wash-shelf-eye-omit_piers.log",
+      "sha256": "675dee76a9e74ed3f5cdff0a7e47bc456ef364375147616cc9f2c3850abfd2ea",
+      "git_blob": "53670dabd0c2658630be74f23b4b6e16988dd881",
+      "size": 455
+    },
+    {
+      "path": "wash-shelf-eye-omit_shelf.log",
+      "sha256": "7818f311d1df3ea8bd91dcc626335a93fbaa1f9f86ba84076a79230af6ddb019",
+      "git_blob": "d93f5117c5c715ab1e70540c755558f911679204",
+      "size": 442
+    },
+    {
+      "path": "wash-shelf-eye.gd",
+      "sha256": "4e8c1d7d8d1a438544874d39d3900ff8f0732ebdeadafb5fcdc7743a88823489",
+      "git_blob": "a8465258d3ae3612346fbc2fdfa5f52ec8b79be4",
+      "size": 6922
+    }
+  ]
+}
