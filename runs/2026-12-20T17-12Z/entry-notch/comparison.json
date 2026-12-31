@@ -1,0 +1,62 @@
+{
+  "scope": "Actual Godot static localized support/capsule shape cast; explicit step lifts, not full controller/continuous whole-route or building safety.",
+  "raw_stock_sha": "b145ff3050e1811293e3f7a0d6fc9de0d649a9b07b749c4f5122d193b38b946f",
+  "raw_corrected_sha": "99993f81fed11d5392c1a0a0736b7feca217915517a55e0baa9cdef72c8efee5",
+  "original_exterior_sha": "75a289105ddfb6fbaa240651f2deff9eb403b0ead7407be6d0602ad5bd1ffdc7",
+  "corrected_exterior_sha": "6d97d054eee36b2f103083c63663fe4148e7b731902e3f8e62e507d2f7ddc3d1",
+  "unchanged_kit_sha": "d1661b50031c8e552bb59fe96e59ff70035b507550ad508652fc7bdafa0d5d5a",
+  "native_script_sha": "877357800bf04be3f641a3d2cfa26b09780fdea21602d210c6175b2934a12178",
+  "dual_top_stock": 25,
+  "dual_top_corrected": 0,
+  "upper_support_retained": 25,
+  "boundary_controls_retained": 5,
+  "identical_sampled_grid_masks": 2695,
+  "grid_counts": {
+    "blocked": 1115,
+    "clear": 1580,
+    "missing": 0
+  },
+  "max_support_height_delta_m": 0.0,
+  "max_boundary_height_delta_m": 2.9802321999117254e-08,
+  "endpoint_exact_owner_pair": [
+    {
+      "deck": {
+        "normal_y": 1.0,
+        "owner": "Rain lane clear deck 0",
+        "y": 0.219999998807907
+      },
+      "plinth": {
+        "normal_y": 1.0,
+        "owner": "Lightwell plinth",
+        "y": 0.220000028610229
+      }
+    },
+    {
+      "deck": {
+        "normal_y": 1.0,
+        "owner": "Rain lane clear deck 0",
+        "y": 0.220000028610229
+      },
+      "plinth": {
+        "normal_y": 1.0,
+        "owner": "Lightwell plinth",
+        "y": 0.220000028610229
+      }
+    }
+  ],
+  "max_endpoint_owner_height_delta_m": 2.9802321999117254e-08,
+  "numerical_height_tolerance_m": 1e-06,
+  "matched_waypoint_supports": 4,
+  "matched_clear_forward_reverse_casts": 10,
+  "godot": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  }
+}
